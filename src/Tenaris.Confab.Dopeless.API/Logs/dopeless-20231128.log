@@ -1,0 +1,182 @@
+[2023-11-28 22:23:22.607 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-11-28 22:23:23.188 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-11-28 22:23:23.188 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-11-28 22:23:23.190 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-11-28 22:23:23.190 -03:00  INF]  Hosting environment: Development
+[2023-11-28 22:23:23.190 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-11-28 22:23:25.683 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger - -
+[2023-11-28 22:23:25.755 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger - - - 301 0 - 73.5709ms
+[2023-11-28 22:23:25.761 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-11-28 22:23:25.931 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui.css - -
+[2023-11-28 22:23:25.936 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui-bundle.js - -
+[2023-11-28 22:23:25.937 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui-standalone-preset.js - -
+[2023-11-28 22:23:25.986 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-11-28 22:23:25.986 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-11-28 22:23:26.002 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 241.0550ms
+[2023-11-28 22:23:26.008 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12386 application/javascript;+charset=utf-8 43.1860ms
+[2023-11-28 22:23:26.026 -03:00  INF]  Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+[2023-11-28 22:23:26.026 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui.css - - - 200 144929 text/css 94.7628ms
+[2023-11-28 22:23:26.039 -03:00  INF]  Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+[2023-11-28 22:23:26.039 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui-standalone-preset.js - - - 200 312163 text/javascript 102.6265ms
+[2023-11-28 22:23:26.050 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 64.1397ms
+[2023-11-28 22:23:26.082 -03:00  INF]  Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+[2023-11-28 22:23:26.083 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui-bundle.js - - - 200 1061536 text/javascript 148.8875ms
+[2023-11-28 22:23:26.220 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-11-28 22:23:26.478 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 258.3957ms
+[2023-11-28 22:23:51.614 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 247
+[2023-11-28 22:23:52.625 -03:00  INF]  Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo: '25/10/2023 01:20:29', Current time: '29/11/2023 01:23:52'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateTokenPayload(JwtSecurityToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateJWS(String token, TokenValidationParameters validationParameters, BaseConfiguration currentConfiguration, SecurityToken& signatureValidatedToken, ExceptionDispatchInfo& exceptionThrown)
+--- End of stack trace from previous location ---
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, JwtSecurityToken outerToken, TokenValidationParameters validationParameters, SecurityToken& signatureValidatedToken)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+[2023-11-28 22:23:52.665 -03:00  INF]  Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo: '25/10/2023 01:20:29', Current time: '29/11/2023 01:23:52'.
+[2023-11-28 22:23:52.670 -03:00  INF]  Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+[2023-11-28 22:23:52.673 -03:00  INF]  AuthenticationScheme: Bearer was challenged.
+[2023-11-28 22:23:52.691 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 247 - 401 0 - 1076.1074ms
+[2023-11-28 22:23:55.995 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/login application/json 66
+[2023-11-28 22:23:55.999 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-11-28 22:23:56.018 -03:00  INF]  Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO] Login(Tenaris.Confab.Dopeless.Application.DTO.RequestUserDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2023-11-28 22:23:57.084 -03:00  INF]  Valida_Login: {
+  "Cod": 20000.0,
+  "Msg": "Gravação realizada com sucesso !"
+}. 
+[2023-11-28 22:23:57.131 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO'.
+[2023-11-28 22:23:57.144 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API) in 1122.4606ms
+[2023-11-28 22:23:57.145 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-11-28 22:23:57.146 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/login application/json 66 - 200 - application/json;+charset=utf-8 1150.5798ms
+[2023-11-28 22:24:03.178 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 247
+[2023-11-28 22:24:03.185 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2023-11-28 22:24:03.186 -03:00  INF]  Route matched with {action = "PieceReaded", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceReaded(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-11-28 22:24:03.349 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 28432,
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-11-28 22:24:03.364 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "PIPJ",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-11-28 22:24:03.398 -03:00  INF]  CheckTrackingMTE -> PR_VERIFICA_PASSAGEM_COM_MTE: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "PIPJ",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 28432,
+  "p_ret_cod": 0.0,
+  "p_ret_msg": null
+}. 
+[2023-11-28 22:24:03.486 -03:00  INF]  GetPIE -> PR_BUSCAR_DOC_PIE_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_tipr_cd": "DOPEL",
+  "p_lopr_cd": "",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "LOTE": null,
+      "PIE_CD": "LU-000001/23",
+      "PIE_CD_REV": 1,
+      "EMPR_CD": "COIN",
+      "FABR_CD": "LU",
+      "TIPO_PIE": "PIE DA OBRA",
+      "LINK_PIE": null,
+      "PIE_SEQ": 3037,
+      "APLI_NR_OBRA": "49978",
+      "APLI_NR_LINHA": "29",
+      "APLI_CT_ENTRE": "001"
+    }
+  ]
+}. 
+[2023-11-28 22:24:51.769 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 247
+[2023-11-28 22:24:51.770 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2023-11-28 22:24:51.771 -03:00  INF]  Route matched with {action = "PieceReaded", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceReaded(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-11-28 22:25:02.218 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 28432,
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-11-28 22:25:03.503 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "PIPJ",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-11-28 22:25:06.297 -03:00  INF]  CheckTrackingMTE -> PR_VERIFICA_PASSAGEM_COM_MTE: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "PIPJ",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 28432,
+  "p_ret_cod": 0.0,
+  "p_ret_msg": null
+}. 
+[2023-11-28 22:25:10.532 -03:00  INF]  GetPIE -> PR_BUSCAR_DOC_PIE_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_tipr_cd": "DOPEL",
+  "p_lopr_cd": "",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "LOTE": null,
+      "PIE_CD": "LU-000001/23",
+      "PIE_CD_REV": 1,
+      "EMPR_CD": "COIN",
+      "FABR_CD": "LU",
+      "TIPO_PIE": "PIE DA OBRA",
+      "LINK_PIE": null,
+      "PIE_SEQ": 3037,
+      "APLI_NR_OBRA": "49978",
+      "APLI_NR_LINHA": "29",
+      "APLI_CT_ENTRE": "001"
+    }
+  ]
+}. 

@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "Tenaris.Confab.Dopeless.Repositories/1.0.0": {
+        "dependencies": {
+          "Tenaris.Confab.Dopeless.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Tenaris.Confab.Dopeless.Repositories.dll": {}
+        }
+      },
+      "Tenaris.Confab.Dopeless.Domain/1.0.0": {
+        "runtime": {
+          "Tenaris.Confab.Dopeless.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Tenaris.Confab.Dopeless.Repositories/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Tenaris.Confab.Dopeless.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

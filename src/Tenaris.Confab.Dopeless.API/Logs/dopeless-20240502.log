@@ -1,0 +1,127 @@
+[2024-05-02 15:27:19.986 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-05-02 15:27:20.802 -03:00  INF]  Now listening on: https://localhost:5001
+[2024-05-02 15:27:20.802 -03:00  INF]  Now listening on: http://localhost:5000
+[2024-05-02 15:27:20.807 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2024-05-02 15:27:20.814 -03:00  INF]  Hosting environment: Development
+[2024-05-02 15:27:20.814 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2024-05-02 15:27:21.986 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger - -
+[2024-05-02 15:27:22.109 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger - - - 301 0 - 129.6108ms
+[2024-05-02 15:27:22.119 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2024-05-02 15:27:22.440 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui.css - -
+[2024-05-02 15:27:22.441 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 322.0045ms
+[2024-05-02 15:27:22.443 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui-standalone-preset.js - -
+[2024-05-02 15:27:22.443 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui-bundle.js - -
+[2024-05-02 15:27:22.445 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2024-05-02 15:27:22.445 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2024-05-02 15:27:22.476 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12386 application/javascript;+charset=utf-8 31.3789ms
+[2024-05-02 15:27:22.505 -03:00  INF]  Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+[2024-05-02 15:27:22.506 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui.css - - - 200 144929 text/css 65.4946ms
+[2024-05-02 15:27:22.508 -03:00  INF]  Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+[2024-05-02 15:27:22.510 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui-standalone-preset.js - - - 200 312163 text/javascript 67.1096ms
+[2024-05-02 15:27:22.527 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 82.8387ms
+[2024-05-02 15:27:22.561 -03:00  INF]  Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+[2024-05-02 15:27:22.561 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui-bundle.js - - - 200 1061536 text/javascript 118.2799ms
+[2024-05-02 15:27:22.762 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2024-05-02 15:27:22.781 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/favicon-32x32.png - -
+[2024-05-02 15:27:22.782 -03:00  INF]  Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+[2024-05-02 15:27:22.782 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/favicon-32x32.png - - - 200 628 image/png 1.2787ms
+[2024-05-02 15:27:22.979 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 217.2491ms
+[2024-05-02 15:28:56.189 -03:00  INF]  Request starting HTTP/2 POST https://localhost:5001/login application/json 53
+[2024-05-02 15:28:57.240 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2024-05-02 15:28:57.261 -03:00  INF]  Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO] Login(Tenaris.Confab.Dopeless.Application.DTO.RequestUserDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2024-05-02 15:28:58.972 -03:00  INF]  Valida_Login: {
+  "Cod": 20000.0,
+  "Msg": "Gravação realizada com sucesso !"
+}. 
+[2024-05-02 15:28:59.341 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO'.
+[2024-05-02 15:28:59.364 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API) in 2091.5639ms
+[2024-05-02 15:28:59.366 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2024-05-02 15:28:59.366 -03:00  INF]  Request finished HTTP/2 POST https://localhost:5001/login application/json 53 - 200 - application/json;+charset=utf-8 3177.1516ms
+[2024-05-02 15:30:04.033 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-05-02 15:30:04.634 -03:00  INF]  Now listening on: https://localhost:5001
+[2024-05-02 15:30:04.635 -03:00  INF]  Now listening on: http://localhost:5000
+[2024-05-02 15:30:04.636 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2024-05-02 15:30:04.636 -03:00  INF]  Hosting environment: Development
+[2024-05-02 15:30:04.637 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2024-05-02 15:30:05.156 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2024-05-02 15:30:05.568 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2024-05-02 15:30:05.568 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 415.7415ms
+[2024-05-02 15:30:05.585 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12386 application/javascript;+charset=utf-8 16.5869ms
+[2024-05-02 15:30:05.598 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2024-05-02 15:30:05.628 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 30.0986ms
+[2024-05-02 15:30:06.179 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2024-05-02 15:30:06.557 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 378.0578ms
+[2024-05-02 15:30:25.584 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2024-05-02 15:30:25.594 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 10.5522ms
+[2024-05-02 15:30:25.603 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2024-05-02 15:30:25.604 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2024-05-02 15:30:25.606 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12386 application/javascript;+charset=utf-8 2.5292ms
+[2024-05-02 15:30:25.623 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 19.1976ms
+[2024-05-02 15:30:25.652 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2024-05-02 15:30:25.676 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 23.6738ms
+[2024-05-02 15:30:26.371 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2024-05-02 15:30:26.383 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 12.4548ms
+[2024-05-02 15:30:26.413 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2024-05-02 15:30:26.414 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2024-05-02 15:30:26.415 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12386 application/javascript;+charset=utf-8 1.5066ms
+[2024-05-02 15:30:26.425 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 11.0815ms
+[2024-05-02 15:30:26.447 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2024-05-02 15:30:26.480 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 33.0900ms
+[2024-05-02 15:30:26.624 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2024-05-02 15:30:26.639 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 14.2157ms
+[2024-05-02 15:30:26.645 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2024-05-02 15:30:26.646 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2024-05-02 15:30:26.647 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12386 application/javascript;+charset=utf-8 0.8488ms
+[2024-05-02 15:30:26.661 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 15.6026ms
+[2024-05-02 15:30:26.699 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2024-05-02 15:30:26.726 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 27.3610ms
+[2024-05-02 15:30:41.269 -03:00  INF]  Request starting HTTP/2 POST https://localhost:5001/login application/json 53
+[2024-05-02 15:30:41.925 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2024-05-02 15:30:41.941 -03:00  INF]  Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO] Login(Tenaris.Confab.Dopeless.Application.DTO.RequestUserDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2024-05-02 15:31:35.056 -03:00  INF]  Valida_Login: {
+  "Cod": 20000.0,
+  "Msg": "Gravação realizada com sucesso !"
+}. 
+[2024-05-02 15:31:55.246 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO'.
+[2024-05-02 15:31:55.264 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API) in 73314.2998ms
+[2024-05-02 15:31:55.265 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2024-05-02 15:31:55.265 -03:00  INF]  Request finished HTTP/2 POST https://localhost:5001/login application/json 53 - 200 - application/json;+charset=utf-8 73996.6313ms
+[2024-05-02 15:46:39.879 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-05-02 15:46:40.373 -03:00  INF]  Now listening on: https://localhost:5001
+[2024-05-02 15:46:40.374 -03:00  INF]  Now listening on: http://localhost:5000
+[2024-05-02 15:46:40.376 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2024-05-02 15:46:40.376 -03:00  INF]  Hosting environment: Development
+[2024-05-02 15:46:40.376 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2024-05-02 15:46:41.176 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2024-05-02 15:46:41.477 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2024-05-02 15:46:41.481 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2024-05-02 15:46:41.500 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 322.1707ms
+[2024-05-02 15:46:41.502 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12386 application/javascript;+charset=utf-8 24.1076ms
+[2024-05-02 15:46:41.521 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 40.0075ms
+[2024-05-02 15:46:41.634 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2024-05-02 15:46:41.845 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 211.4966ms
+[2024-05-02 15:47:07.402 -03:00  INF]  Request starting HTTP/2 POST https://localhost:5001/login application/json 53
+[2024-05-02 15:47:07.505 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2024-05-02 15:47:07.517 -03:00  INF]  Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO] Login(Tenaris.Confab.Dopeless.Application.DTO.RequestUserDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2024-05-02 15:47:25.075 -03:00  INF]  Valida_Login: {
+  "Cod": 20000.0,
+  "Msg": "Gravação realizada com sucesso !"
+}. 
+[2024-05-02 15:47:30.828 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO'.
+[2024-05-02 15:47:30.856 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API) in 23325.6876ms
+[2024-05-02 15:47:30.857 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2024-05-02 15:47:30.858 -03:00  INF]  Request finished HTTP/2 POST https://localhost:5001/login application/json 53 - 200 - application/json;+charset=utf-8 23456.0084ms
+[2024-05-02 16:06:37.976 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-05-02 16:06:38.619 -03:00  INF]  Now listening on: https://localhost:5001
+[2024-05-02 16:06:38.620 -03:00  INF]  Now listening on: http://localhost:5000
+[2024-05-02 16:06:38.622 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2024-05-02 16:06:38.623 -03:00  INF]  Hosting environment: Development
+[2024-05-02 16:06:38.628 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2024-05-02 16:06:39.159 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2024-05-02 16:06:39.519 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 361.3684ms
+[2024-05-02 16:06:39.528 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2024-05-02 16:06:39.528 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2024-05-02 16:06:39.547 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12385 application/javascript;+charset=utf-8 19.5826ms
+[2024-05-02 16:06:39.581 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 52.9939ms
+[2024-05-02 16:06:39.661 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2024-05-02 16:06:39.830 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 168.5290ms

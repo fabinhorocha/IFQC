@@ -1,0 +1,14 @@
+[2023-09-16 08:03:10.011 -03:00  INF]  User profile is available. Using 'C:\Users\fabin\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-09-16 08:03:12.374 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-09-16 08:03:12.375 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-09-16 08:03:12.375 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-09-16 08:03:12.376 -03:00  INF]  Hosting environment: Development
+[2023-09-16 08:03:12.376 -03:00  INF]  Content root path: C:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-09-16 08:03:13.392 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-09-16 08:03:13.764 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-09-16 08:03:13.764 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-09-16 08:03:13.779 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 389.0720ms
+[2023-09-16 08:03:13.779 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12386 application/javascript;+charset=utf-8 13.6391ms
+[2023-09-16 08:03:13.814 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 49.8751ms
+[2023-09-16 08:03:13.963 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-09-16 08:03:14.094 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 131.0074ms

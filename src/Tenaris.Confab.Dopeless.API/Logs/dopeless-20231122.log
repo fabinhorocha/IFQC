@@ -1,0 +1,26 @@
+[2023-11-22 18:54:28.484 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-11-22 18:54:29.051 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-11-22 18:54:29.051 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-11-22 18:54:29.052 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-11-22 18:54:29.053 -03:00  INF]  Hosting environment: Development
+[2023-11-22 18:54:29.053 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-11-22 18:54:31.237 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-11-22 18:54:31.557 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui-standalone-preset.js - -
+[2023-11-22 18:54:31.557 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-11-22 18:54:31.557 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui.css - -
+[2023-11-22 18:54:31.557 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-11-22 18:54:31.557 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui-bundle.js - -
+[2023-11-22 18:54:31.568 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 329.6825ms
+[2023-11-22 18:54:31.583 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12385 application/javascript;+charset=utf-8 25.4751ms
+[2023-11-22 18:54:31.585 -03:00  INF]  The file /swagger-ui-bundle.js was not modified
+[2023-11-22 18:54:31.585 -03:00  INF]  The file /swagger-ui.css was not modified
+[2023-11-22 18:54:31.585 -03:00  INF]  The file /swagger-ui-standalone-preset.js was not modified
+[2023-11-22 18:54:31.586 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui.css - - - 304 - text/css 28.8904ms
+[2023-11-22 18:54:31.586 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui-bundle.js - - - 304 - text/javascript 28.8908ms
+[2023-11-22 18:54:31.586 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui-standalone-preset.js - - - 304 - text/javascript 28.8909ms
+[2023-11-22 18:54:31.616 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 58.9862ms
+[2023-11-22 18:54:31.767 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-11-22 18:54:31.783 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/favicon-32x32.png - -
+[2023-11-22 18:54:31.785 -03:00  INF]  The file /favicon-32x32.png was not modified
+[2023-11-22 18:54:31.785 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/favicon-32x32.png - - - 304 - image/png 1.6670ms
+[2023-11-22 18:54:31.915 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 147.6155ms

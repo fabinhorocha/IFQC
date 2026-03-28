@@ -1,0 +1,48 @@
+[2023-07-27 08:07:26.929 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-27 08:07:27.502 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-27 08:07:27.502 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-27 08:07:27.504 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-27 08:07:27.504 -03:00  INF]  Hosting environment: Development
+[2023-07-27 08:07:27.504 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-27 08:07:29.300 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-27 08:07:29.590 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-27 08:07:29.590 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 291.7924ms
+[2023-07-27 08:07:29.596 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 6.2012ms
+[2023-07-27 08:07:30.283 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-27 08:07:30.408 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 125.1999ms
+[2023-07-27 08:07:30.520 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-27 08:07:30.654 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 134.1349ms
+[2023-07-27 08:11:37.174 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-27 08:11:37.576 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-27 08:11:37.576 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-27 08:11:37.578 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-27 08:11:37.578 -03:00  INF]  Hosting environment: Development
+[2023-07-27 08:11:37.578 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-27 08:11:38.872 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-27 08:11:39.100 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 225.6074ms
+[2023-07-27 08:11:39.101 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-27 08:11:39.107 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 6.1982ms
+[2023-07-27 08:11:39.572 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-27 08:11:39.616 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 43.5667ms
+[2023-07-27 08:11:39.814 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-27 08:11:39.940 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 125.5987ms
+[2023-07-27 08:12:14.514 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-27 08:12:14.766 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-27 08:12:14.766 -03:00  INF]  Hosting environment: Development
+[2023-07-27 08:12:14.766 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-27 08:12:14.800 -03:00  INF]  Request starting HTTP/2 GET https://localhost:44334/weatherforecast - -
+[2023-07-27 08:12:15.718 -03:00  INF]  Request finished HTTP/2 GET https://localhost:44334/weatherforecast - - - 404 - - 918.1372ms
+[2023-07-27 08:13:11.071 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-27 08:13:11.527 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-27 08:13:11.528 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-27 08:13:11.529 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-27 08:13:11.530 -03:00  INF]  Hosting environment: Development
+[2023-07-27 08:13:11.530 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-27 08:13:12.914 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-27 08:13:13.149 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 234.5785ms
+[2023-07-27 08:13:13.152 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-27 08:13:13.158 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 5.7222ms
+[2023-07-27 08:13:13.585 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-27 08:13:13.636 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 51.5186ms
+[2023-07-27 08:13:13.691 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-27 08:13:13.840 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 149.0142ms

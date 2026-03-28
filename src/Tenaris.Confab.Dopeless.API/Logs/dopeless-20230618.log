@@ -1,0 +1,4013 @@
+[2023-06-18 09:05:25.592 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-18 09:05:26.010 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-18 09:05:26.011 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-18 09:05:26.012 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-18 09:05:26.013 -03:00  INF]  Hosting environment: Development
+[2023-06-18 09:05:26.040 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-18 09:05:27.951 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-18 09:05:28.185 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-18 09:05:28.185 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 234.3468ms
+[2023-06-18 09:05:28.190 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 5.3151ms
+[2023-06-18 09:05:28.636 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-18 09:05:28.714 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 78.1637ms
+[2023-06-18 09:05:28.760 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-18 09:05:28.862 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 101.4076ms
+[2023-06-18 09:07:35.064 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 1822
+[2023-06-18 09:07:36.256 -03:00  INF]  Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo: '16/06/2023 11:14:58', Current time: '18/06/2023 12:07:36'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateTokenPayload(JwtSecurityToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateJWS(String token, TokenValidationParameters validationParameters, BaseConfiguration currentConfiguration, SecurityToken& signatureValidatedToken, ExceptionDispatchInfo& exceptionThrown)
+--- End of stack trace from previous location ---
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, JwtSecurityToken outerToken, TokenValidationParameters validationParameters, SecurityToken& signatureValidatedToken)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+[2023-06-18 09:07:36.311 -03:00  INF]  Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo: '16/06/2023 11:14:58', Current time: '18/06/2023 12:07:36'.
+[2023-06-18 09:07:36.326 -03:00  INF]  Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+[2023-06-18 09:07:36.334 -03:00  INF]  AuthenticationScheme: Bearer was challenged.
+[2023-06-18 09:07:36.343 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 1822 - 401 0 - 1278.8073ms
+[2023-06-18 09:07:50.809 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/login application/json 66
+[2023-06-18 09:07:50.813 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 09:07:50.836 -03:00  INF]  Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO] Login(Tenaris.Confab.Dopeless.Application.DTO.RequestUserDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2023-06-18 09:07:51.979 -03:00  INF]  Valida_Login: {
+  "Cod": 20000.0,
+  "Msg": "Gravação realizada com sucesso !"
+}. 
+[2023-06-18 09:07:52.046 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO'.
+[2023-06-18 09:07:52.063 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API) in 1220.2838ms
+[2023-06-18 09:07:52.064 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 09:07:52.064 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/login application/json 66 - 200 - application/json;+charset=utf-8 1255.0167ms
+[2023-06-18 09:07:54.694 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 1822
+[2023-06-18 09:07:54.710 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 09:07:54.712 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-18 09:07:58.566 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 022003",
+  "OrderName": "49901 02 001",
+  "Plant": "F",
+  "ProductType": "C",
+  "Thread": "CASIN",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": false,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251925,
+      "InfrSeq": 197393,
+      "QtyVerify": null,
+      "InResult": "O",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EXISTENCIA DE TAMPÃO",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251927,
+      "InfrSeq": 197394,
+      "QtyVerify": 3.0,
+      "InResult": "",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "INSPEÇÃO VISUAL - LUVA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "LEAAS",
+          "DitsDefectPos": 12,
+          "DitsDefectExt": 12,
+          "DitsDefectDescr": "Teste pulmão",
+          "DitsDefectProf": 12,
+          "Reason": "A",
+          "TypeSolder": "F",
+          "IntuNr": 251927
+        }
+      ]
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": {
+    "Code": "SAIF6",
+    "Courtyard": "ACEXCL",
+    "Court": 1,
+    "Part": 1.0
+  },
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2023-06-18 09:08:22.711 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22003,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-06-18 09:08:24.944 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-18 09:08:31.442 -03:00  INF]  CheckNewInput -> PR_VERIFICA_NOVA_ENTRADA: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22003,
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 0.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-18 09:08:50.269 -03:00  INF]  RegisterInspections -> PR_MANTER_H_INSP_EXEC_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22003,
+  "p_pie_cd": "F-000004/23",
+  "p_pie_cd_rev": 10,
+  "p_inpr_seq": 251925.0,
+  "p_infr_seq": 197393.0,
+  "p_ietu_qt_verificada": null,
+  "p_ietu_in_result": "O",
+  "p_ignorar_valor": "",
+  "p_hiex_anexo": "",
+  "p_hiex_seq": 25496282.0,
+  "p_hiex_anexo_out": null
+}. 
+[2023-06-18 09:09:04.971 -03:00  INF]  RegisterInspections -> PR_MANTER_H_INSP_EXEC_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22003,
+  "p_pie_cd": "F-000004/23",
+  "p_pie_cd_rev": 10,
+  "p_inpr_seq": 251927.0,
+  "p_infr_seq": 197394.0,
+  "p_ietu_qt_verificada": 3.0,
+  "p_ietu_in_result": "",
+  "p_ignorar_valor": "",
+  "p_hiex_anexo": "",
+  "p_hiex_seq": 25496283.0,
+  "p_hiex_anexo_out": null
+}. 
+[2023-06-18 09:09:06.049 -03:00  INF]  RegisterDefects -> PR_MANTER_DEFEITO_IDENT_SRQ: {
+  "p_dits_nr": null,
+  "p_potr_cd_detec": "ENTFB",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22003,
+  "p_otde_cd": "LEAAS",
+  "p_dits_pos_def": 12,
+  "p_dits_ext_def": 12,
+  "p_dits_descr_def": "Teste pulmão",
+  "p_dits_prof_def": 12,
+  "p_rpef_seq": 69273.0,
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_cada_cd_motivo": "A",
+  "p_cada_cd_tp_solda": "F",
+  "p_intu_nr": 251927
+}. 
+[2023-06-18 09:09:17.310 -03:00  INF]  GetPIE -> PR_BUSCAR_DOC_PIE_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_tipr_cd": "CASIN",
+  "p_lopr_cd": "",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "LOTE": null,
+      "PIE_CD": "F-000004/23",
+      "PIE_CD_REV": 10,
+      "EMPR_CD": "COIN",
+      "FABR_CD": "F",
+      "TIPO_PIE": "PIE DA OBRA",
+      "LINK_PIE": "F00000423_4__11875_759_TENARIS_TN110HS.pdf",
+      "PIE_SEQ": 2738,
+      "APLI_NR_OBRA": "49901",
+      "APLI_NR_LINHA": "02",
+      "APLI_CT_ENTRE": "001"
+    }
+  ]
+}. 
+[2023-06-18 09:09:27.666 -03:00  INF]  RegisterTracking -> PR_BUSCAR_UDT_SRQ: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22003,
+  "p_empr_cd_atual": null,
+  "p_centro_cd_atual": null,
+  "p_deposito_cd_atual": null,
+  "p_tubo_qt_kg": -1,
+  "p_tubo_qt_mm_co": -1,
+  "p_tubo_qt_diam": -1.0,
+  "p_tume_cd1_diam": null,
+  "p_tubo_qt_mm_espes": -1.0,
+  "p_tume_cd2_espes": null,
+  "p_olar_patio": null,
+  "p_olar_quadra": -1,
+  "p_olar_lote": -1,
+  "p_tubo_org_fabric": null,
+  "p_pali_nr": -1.0,
+  "p_pali_rev": -1,
+  "p_tdca_cd_tp_udt": -1,
+  "p_cada_cd_tp_udt": null,
+  "p_tdca_cd_subtipo": -1,
+  "p_cada_cd_subtipo": null,
+  "p_tubo_nr_tb_terc": null,
+  "p_nctu_cd": null,
+  "p_gctu_cd": null,
+  "p_tubo_ordem_fabric_terc": null,
+  "p_dt_emissao_nf_inicio": null,
+  "p_dt_emissao_nf_final": null,
+  "p_tubo_nr_nf": -1,
+  "p_dt_recebe_inicio": null,
+  "p_dt_recebe_final": null,
+  "p_tubo_lote_sap": null,
+  "p_cod_material_sap": null,
+  "p_pali_nr_terc": null,
+  "p_pali_rev_terc": null,
+  "p_cequ_cd_terc": null,
+  "p_cequ_rev_terc": null,
+  "p_corr_cd_terc": null,
+  "p_usin_cd_terc": null,
+  "p_dt_nasc_inicio": null,
+  "p_dt_nasc_final": null,
+  "p_codigo_operacao_tipo": null,
+  "p_codigo_operacao": null,
+  "p_dt_operacao_tipo": null,
+  "p_dt_operacao_inicio": null,
+  "p_dt_operacao_final": null,
+  "p_tdca_cd_caixa": -1,
+  "p_cada_cd_caixa": null,
+  "p_tubo_dt_aa_orig": -1,
+  "p_tubo_cd_fa_orig": null,
+  "p_tubo_nr_se_orig": -1,
+  "p_tubo_qt_diam_coup": -1.0,
+  "p_tume_cd3_diam_coup": null,
+  "p_tubo_qt_espes_coup": -1.0,
+  "p_tume_cd4_espes_coup": null,
+  "p_tdca_cd_tp_extremi": -1,
+  "p_cada_cd_tp_extremi": null,
+  "p_cada_cd_sit_tubo": null,
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "TUBO_DT_AA": 23,
+      "TUBO_CD_FA": "T",
+      "TUBO_NR_SE": 22003,
+      "EMPR_CD_ATUAL": "COIN",
+      "CENTRO_CD_ATUAL": "CT10",
+      "CODIGO_INCLUSAO": "606228",
+      "DATA_INCLUSAO": "2023-03-10T11:03:35",
+      "CODIGO_ALTERACAO": "2000",
+      "DATA_ALTERACAO": "2023-06-13T19:34:03",
+      "CODIGO_EXCLUSAO": null,
+      "DATA_EXCLUSAO": "0001-01-01T00:00:00",
+      "TUBO_DT_NASC": "2023-03-10T11:03:35",
+      "TUBO_QT_KG": 1836,
+      "TUBO_QT_MM_CO": 13260,
+      "TUBO_QT_DIAM": 0.0,
+      "TUME_CD1_DIAM": null,
+      "TUBO_QT_MM_ESPES": 0.0,
+      "TUME_CD2_ESPES": null,
+      "OLAR_PATIO": "PW",
+      "OLAR_QUADRA": 99,
+      "OLAR_LOTE": 999,
+      "TUBO_ORG_FABRIC": null,
+      "PALI_NR": 0,
+      "PALI_REV": 0,
+      "TDCA_CD_TP_UDT": 123,
+      "CADA_CD_TP_UDT": "T",
+      "TDCA_CD_SUBTIPO": 0,
+      "CADA_CD_SUBTIPO": null,
+      "TUBO_NR_TB_TERC": "10713",
+      "NCTU_CD": null,
+      "GCTU_CD": null,
+      "TUBO_ORDEM_FABRIC_TERC": null,
+      "DEPOSITO_CD_ATUAL": null,
+      "TUBO_DT_EMISSAO_NF": "2023-01-30T00:00:00",
+      "TUBO_NR_NF": 39255,
+      "TUBO_DT_RECEBE": "0001-01-01T00:00:00",
+      "TUBO_LOTE_SAP": null,
+      "COD_MATERIAL_SAP": null,
+      "PALI_NR_TERC": null,
+      "PALI_REV_TERC": null,
+      "CEQU_CD_TERC": null,
+      "CEQU_REV_TERC": null,
+      "CORR_CD_TERC": null,
+      "USIN_CD_TERC": null,
+      "TDCA_CD_CAIXA": 0,
+      "CADA_CD_CAIXA": null,
+      "TUBO_DT_AA_ORIG": 0,
+      "TUBO_CD_FA_ORIG": null,
+      "TUBO_NR_SE_ORIG": 0,
+      "TUBO_QT_DIAM_COUP": 0.0,
+      "TUME_CD3_DIAM_COUP": null,
+      "TUBO_QT_ESPES_COUP": 0.0,
+      "TUME_CD4_ESPES_COUP": null,
+      "TDCA_CD_TP_EXTREMI": 0,
+      "CADA_CD_TP_EXTREMI": null,
+      "QTD": 0.0,
+      "TDCA_CD_SIT_TUBO": 29,
+      "CADA_CD_SIT_TUBO": "EB"
+    },
+    {
+      "TUBO_DT_AA": 23,
+      "TUBO_CD_FA": "T",
+      "TUBO_NR_SE": 22003,
+      "EMPR_CD_ATUAL": "COIN",
+      "CENTRO_CD_ATUAL": "CT10",
+      "CODIGO_INCLUSAO": "606228",
+      "DATA_INCLUSAO": "2023-03-10T11:03:35",
+      "CODIGO_ALTERACAO": "2000",
+      "DATA_ALTERACAO": "2023-06-13T19:34:03",
+      "CODIGO_EXCLUSAO": null,
+      "DATA_EXCLUSAO": "0001-01-01T00:00:00",
+      "TUBO_DT_NASC": "2023-03-10T11:03:35",
+      "TUBO_QT_KG": 1836,
+      "TUBO_QT_MM_CO": 13260,
+      "TUBO_QT_DIAM": 0.0,
+      "TUME_CD1_DIAM": null,
+      "TUBO_QT_MM_ESPES": 0.0,
+      "TUME_CD2_ESPES": null,
+      "OLAR_PATIO": "PW",
+      "OLAR_QUADRA": 99,
+      "OLAR_LOTE": 999,
+      "TUBO_ORG_FABRIC": null,
+      "PALI_NR": 0,
+      "PALI_REV": 0,
+      "TDCA_CD_TP_UDT": 123,
+      "CADA_CD_TP_UDT": "T",
+      "TDCA_CD_SUBTIPO": 0,
+      "CADA_CD_SUBTIPO": null,
+      "TUBO_NR_TB_TERC": "10713",
+      "NCTU_CD": null,
+      "GCTU_CD": null,
+      "TUBO_ORDEM_FABRIC_TERC": null,
+      "DEPOSITO_CD_ATUAL": null,
+      "TUBO_DT_EMISSAO_NF": "2023-01-30T00:00:00",
+      "TUBO_NR_NF": 39255,
+      "TUBO_DT_RECEBE": "0001-01-01T00:00:00",
+      "TUBO_LOTE_SAP": null,
+      "COD_MATERIAL_SAP": null,
+      "PALI_NR_TERC": null,
+      "PALI_REV_TERC": null,
+      "CEQU_CD_TERC": null,
+      "CEQU_REV_TERC": null,
+      "CORR_CD_TERC": null,
+      "USIN_CD_TERC": null,
+      "TDCA_CD_CAIXA": 0,
+      "CADA_CD_CAIXA": null,
+      "TUBO_DT_AA_ORIG": 0,
+      "TUBO_CD_FA_ORIG": null,
+      "TUBO_NR_SE_ORIG": 0,
+      "TUBO_QT_DIAM_COUP": 0.0,
+      "TUME_CD3_DIAM_COUP": null,
+      "TUBO_QT_ESPES_COUP": 0.0,
+      "TUME_CD4_ESPES_COUP": null,
+      "TDCA_CD_TP_EXTREMI": 0,
+      "CADA_CD_TP_EXTREMI": null,
+      "QTD": 0.0,
+      "TDCA_CD_SIT_TUBO": 29,
+      "CADA_CD_SIT_TUBO": "PU"
+    }
+  ]
+}. 
+[2023-06-18 09:10:13.536 -03:00  INF]  RegisterPulmao -> PR_REGISTRAR_TUBO_PULMAO: {
+  "p_empr_cd": null,
+  "p_fabr_cd": null,
+  "p_tubo_dt_aa": 0,
+  "p_tubo_cd_fa": null,
+  "p_tubo_nr_se": 0,
+  "p_pulm_cd": "SAIF6",
+  "p_cada_pendencia": null,
+  "p_olar_patio": "ACEXCL",
+  "p_olar_quadra": 1,
+  "p_olar_lote": 1,
+  "p_ret_cod": null,
+  "p_ret_msg": null
+}. 
+[2023-06-18 09:20:17.728 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2023-06-18 09:20:17.735 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API) in 743022.8674ms
+[2023-06-18 09:20:17.737 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 09:20:17.737 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 1822 - 400 - application/json;+charset=utf-8 743043.5473ms
+[2023-06-18 09:25:35.563 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-18 09:25:35.927 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-18 09:25:35.927 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-18 09:25:35.928 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-18 09:25:35.928 -03:00  INF]  Hosting environment: Development
+[2023-06-18 09:25:35.928 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-18 09:25:36.989 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-18 09:25:37.158 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 169.4319ms
+[2023-06-18 09:25:37.161 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-18 09:25:37.166 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 4.8518ms
+[2023-06-18 09:25:37.541 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-18 09:25:37.574 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 32.6792ms
+[2023-06-18 09:25:37.634 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-18 09:25:37.737 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 102.5147ms
+[2023-06-18 09:26:13.653 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 1822
+[2023-06-18 09:26:13.968 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 09:26:13.979 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-18 09:26:17.249 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 022023",
+  "OrderName": "49901 09 001",
+  "Plant": "F",
+  "ProductType": "C",
+  "Thread": "CASIN",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": false,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251925,
+      "InfrSeq": 197393,
+      "QtyVerify": null,
+      "InResult": "O",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EXISTENCIA DE TAMPÃO",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251927,
+      "InfrSeq": 197394,
+      "QtyVerify": 3.0,
+      "InResult": "",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "INSPEÇÃO VISUAL - LUVA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "LEAAS",
+          "DitsDefectPos": 12,
+          "DitsDefectExt": 12,
+          "DitsDefectDescr": "Teste pulmão",
+          "DitsDefectProf": 12,
+          "Reason": "A",
+          "TypeSolder": "F",
+          "IntuNr": 251927
+        }
+      ]
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": {
+    "Code": "SAIF6",
+    "Courtyard": "ACEXCL",
+    "Court": 1,
+    "Part": 1.0
+  },
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2023-06-18 09:26:40.016 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-06-18 09:26:42.371 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-18 09:26:45.377 -03:00  ERR]  CheckNewInput -> PR_VERIFICA_NOVA_ENTRADA: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "UDT já passou por esta etapa.\n\nDeseja continuar?"
+}. UDT já passou por esta etapa.
+
+Deseja continuar?
+[2023-06-18 09:26:58.771 -03:00  INF]  GetPIE -> PR_BUSCAR_DOC_PIE_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_tipr_cd": "CASIN",
+  "p_lopr_cd": "",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "LOTE": null,
+      "PIE_CD": "F-000001/22",
+      "PIE_CD_REV": 4,
+      "EMPR_CD": "COIN",
+      "FABR_CD": "F",
+      "TIPO_PIE": "PIE DA OBRA",
+      "LINK_PIE": "\\\\CFBPIAP2\\SISDATA\\PIE\\PIE-F\\PIE-23\\F00000122_4__1075_797_TENARIS_TN110HS.pdf",
+      "PIE_SEQ": 2403,
+      "APLI_NR_OBRA": "49901",
+      "APLI_NR_LINHA": "09",
+      "APLI_CT_ENTRE": "001"
+    }
+  ]
+}. 
+[2023-06-18 09:27:05.264 -03:00  INF]  RegisterTracking -> PR_BUSCAR_UDT_SRQ: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_empr_cd_atual": null,
+  "p_centro_cd_atual": null,
+  "p_deposito_cd_atual": null,
+  "p_tubo_qt_kg": -1,
+  "p_tubo_qt_mm_co": -1,
+  "p_tubo_qt_diam": -1.0,
+  "p_tume_cd1_diam": null,
+  "p_tubo_qt_mm_espes": -1.0,
+  "p_tume_cd2_espes": null,
+  "p_olar_patio": null,
+  "p_olar_quadra": -1,
+  "p_olar_lote": -1,
+  "p_tubo_org_fabric": null,
+  "p_pali_nr": -1.0,
+  "p_pali_rev": -1,
+  "p_tdca_cd_tp_udt": -1,
+  "p_cada_cd_tp_udt": null,
+  "p_tdca_cd_subtipo": -1,
+  "p_cada_cd_subtipo": null,
+  "p_tubo_nr_tb_terc": null,
+  "p_nctu_cd": null,
+  "p_gctu_cd": null,
+  "p_tubo_ordem_fabric_terc": null,
+  "p_dt_emissao_nf_inicio": null,
+  "p_dt_emissao_nf_final": null,
+  "p_tubo_nr_nf": -1,
+  "p_dt_recebe_inicio": null,
+  "p_dt_recebe_final": null,
+  "p_tubo_lote_sap": null,
+  "p_cod_material_sap": null,
+  "p_pali_nr_terc": null,
+  "p_pali_rev_terc": null,
+  "p_cequ_cd_terc": null,
+  "p_cequ_rev_terc": null,
+  "p_corr_cd_terc": null,
+  "p_usin_cd_terc": null,
+  "p_dt_nasc_inicio": null,
+  "p_dt_nasc_final": null,
+  "p_codigo_operacao_tipo": null,
+  "p_codigo_operacao": null,
+  "p_dt_operacao_tipo": null,
+  "p_dt_operacao_inicio": null,
+  "p_dt_operacao_final": null,
+  "p_tdca_cd_caixa": -1,
+  "p_cada_cd_caixa": null,
+  "p_tubo_dt_aa_orig": -1,
+  "p_tubo_cd_fa_orig": null,
+  "p_tubo_nr_se_orig": -1,
+  "p_tubo_qt_diam_coup": -1.0,
+  "p_tume_cd3_diam_coup": null,
+  "p_tubo_qt_espes_coup": -1.0,
+  "p_tume_cd4_espes_coup": null,
+  "p_tdca_cd_tp_extremi": -1,
+  "p_cada_cd_tp_extremi": null,
+  "p_cada_cd_sit_tubo": null,
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "TUBO_DT_AA": 23,
+      "TUBO_CD_FA": "T",
+      "TUBO_NR_SE": 22023,
+      "EMPR_CD_ATUAL": "COIN",
+      "CENTRO_CD_ATUAL": "CT10",
+      "CODIGO_INCLUSAO": "606228",
+      "DATA_INCLUSAO": "2023-03-10T11:56:54",
+      "CODIGO_ALTERACAO": "AUTINV",
+      "DATA_ALTERACAO": "2023-04-13T11:03:59",
+      "CODIGO_EXCLUSAO": null,
+      "DATA_EXCLUSAO": "0001-01-01T00:00:00",
+      "TUBO_DT_NASC": "2023-03-10T11:56:54",
+      "TUBO_QT_KG": 1745,
+      "TUBO_QT_MM_CO": 13450,
+      "TUBO_QT_DIAM": 0.0,
+      "TUME_CD1_DIAM": null,
+      "TUBO_QT_MM_ESPES": 0.0,
+      "TUME_CD2_ESPES": null,
+      "OLAR_PATIO": "PW",
+      "OLAR_QUADRA": 3,
+      "OLAR_LOTE": 1,
+      "TUBO_ORG_FABRIC": null,
+      "PALI_NR": 0,
+      "PALI_REV": 0,
+      "TDCA_CD_TP_UDT": 123,
+      "CADA_CD_TP_UDT": "T",
+      "TDCA_CD_SUBTIPO": 0,
+      "CADA_CD_SUBTIPO": null,
+      "TUBO_NR_TB_TERC": "20831",
+      "NCTU_CD": null,
+      "GCTU_CD": null,
+      "TUBO_ORDEM_FABRIC_TERC": null,
+      "DEPOSITO_CD_ATUAL": null,
+      "TUBO_DT_EMISSAO_NF": "2023-01-30T00:00:00",
+      "TUBO_NR_NF": 39255,
+      "TUBO_DT_RECEBE": "0001-01-01T00:00:00",
+      "TUBO_LOTE_SAP": null,
+      "COD_MATERIAL_SAP": null,
+      "PALI_NR_TERC": null,
+      "PALI_REV_TERC": null,
+      "CEQU_CD_TERC": null,
+      "CEQU_REV_TERC": null,
+      "CORR_CD_TERC": null,
+      "USIN_CD_TERC": null,
+      "TDCA_CD_CAIXA": 0,
+      "CADA_CD_CAIXA": null,
+      "TUBO_DT_AA_ORIG": 0,
+      "TUBO_CD_FA_ORIG": null,
+      "TUBO_NR_SE_ORIG": 0,
+      "TUBO_QT_DIAM_COUP": 0.0,
+      "TUME_CD3_DIAM_COUP": null,
+      "TUBO_QT_ESPES_COUP": 0.0,
+      "TUME_CD4_ESPES_COUP": null,
+      "TDCA_CD_TP_EXTREMI": 0,
+      "CADA_CD_TP_EXTREMI": null,
+      "QTD": 0.0,
+      "TDCA_CD_SIT_TUBO": 29,
+      "CADA_CD_SIT_TUBO": "PPE"
+    }
+  ]
+}. 
+[2023-06-18 09:28:08.881 -03:00  ERR]  RegisterPulmao: {
+  "p_empr_cd": null,
+  "p_fabr_cd": null,
+  "p_tubo_dt_aa": 0,
+  "p_tubo_cd_fa": null,
+  "p_tubo_nr_se": 0,
+  "p_pulm_cd": "SAIF6",
+  "p_cada_pendencia": null,
+  "p_olar_patio": "ACEXCL",
+  "p_olar_quadra": 1,
+  "p_olar_lote": 1,
+  "p_ret_cod": null,
+  "p_ret_msg": null
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-06502: PL/SQL: erro: character string buffer too small numérico ou de valor
+ORA-06512: em "SRQF1.PR_GERAR_DADOS_ETIQUETA_SRQ", line 1514
+ORA-06512: em line 1
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\BaseRepository.cs:line 190
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1Repository.PR_GERAR_DADOS_ETIQUETA_SRQ(GerarDadosEtiquetaSRQModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1Repository.cs:line 73
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1_BeneficiamentosService.RegisterPulmao(String pPlant, String pProductType, String pThread, RecuperarAplicXTuboModel application, RegistrarTuboPulmaoModel model, OracleConnection dbConn, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1_BeneficiamentosService.cs:line 1408
+[2023-06-18 09:34:29.648 -03:00  ERR]  RegisterPulmao: {
+  "p_empr_cd": null,
+  "p_fabr_cd": null,
+  "p_tubo_dt_aa": 0,
+  "p_tubo_cd_fa": null,
+  "p_tubo_nr_se": 0,
+  "p_pulm_cd": "SAIF6",
+  "p_cada_pendencia": null,
+  "p_olar_patio": "ACEXCL",
+  "p_olar_quadra": 1,
+  "p_olar_lote": 1,
+  "p_ret_cod": null,
+  "p_ret_msg": null
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-06502: PL/SQL: erro: character string buffer too small numérico ou de valor
+ORA-06512: em "SRQF1.PR_GERAR_DADOS_ETIQUETA_SRQ", line 1514
+ORA-06512: em line 1
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\BaseRepository.cs:line 190
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1Repository.PR_GERAR_DADOS_ETIQUETA_SRQ(GerarDadosEtiquetaSRQModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1Repository.cs:line 73
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1_BeneficiamentosService.RegisterPulmao(String pPlant, String pProductType, String pThread, RecuperarAplicXTuboModel application, RegistrarTuboPulmaoModel model, OracleConnection dbConn, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1_BeneficiamentosService.cs:line 1408
+[2023-06-18 09:35:21.139 -03:00  ERR]  RegisterPulmao: {
+  "p_empr_cd": null,
+  "p_fabr_cd": null,
+  "p_tubo_dt_aa": 0,
+  "p_tubo_cd_fa": null,
+  "p_tubo_nr_se": 0,
+  "p_pulm_cd": "SAIF6",
+  "p_cada_pendencia": null,
+  "p_olar_patio": "ACEXCL",
+  "p_olar_quadra": 1,
+  "p_olar_lote": 1,
+  "p_ret_cod": null,
+  "p_ret_msg": null
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-06502: PL/SQL: erro: character string buffer too small numérico ou de valor
+ORA-06512: em "SRQF1.PR_GERAR_DADOS_ETIQUETA_SRQ", line 1514
+ORA-06512: em line 1
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\BaseRepository.cs:line 190
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1Repository.PR_GERAR_DADOS_ETIQUETA_SRQ(GerarDadosEtiquetaSRQModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1Repository.cs:line 73
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1_BeneficiamentosService.RegisterPulmao(String pPlant, String pProductType, String pThread, RecuperarAplicXTuboModel application, RegistrarTuboPulmaoModel model, OracleConnection dbConn, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1_BeneficiamentosService.cs:line 1408
+[2023-06-18 09:36:13.561 -03:00  ERR]  RegisterPulmao: {
+  "p_empr_cd": null,
+  "p_fabr_cd": null,
+  "p_tubo_dt_aa": 0,
+  "p_tubo_cd_fa": null,
+  "p_tubo_nr_se": 0,
+  "p_pulm_cd": "SAIF6",
+  "p_cada_pendencia": null,
+  "p_olar_patio": "ACEXCL",
+  "p_olar_quadra": 1,
+  "p_olar_lote": 1,
+  "p_ret_cod": null,
+  "p_ret_msg": null
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-06502: PL/SQL: erro: character string buffer too small numérico ou de valor
+ORA-06512: em "SRQF1.PR_GERAR_DADOS_ETIQUETA_SRQ", line 1514
+ORA-06512: em line 1
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\BaseRepository.cs:line 190
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1Repository.PR_GERAR_DADOS_ETIQUETA_SRQ(GerarDadosEtiquetaSRQModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1Repository.cs:line 73
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1_BeneficiamentosService.RegisterPulmao(String pPlant, String pProductType, String pThread, RecuperarAplicXTuboModel application, RegistrarTuboPulmaoModel model, OracleConnection dbConn, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1_BeneficiamentosService.cs:line 1408
+[2023-06-18 09:37:10.459 -03:00  ERR]  RegisterPulmao: {
+  "p_empr_cd": null,
+  "p_fabr_cd": null,
+  "p_tubo_dt_aa": 0,
+  "p_tubo_cd_fa": null,
+  "p_tubo_nr_se": 0,
+  "p_pulm_cd": "SAIF6",
+  "p_cada_pendencia": null,
+  "p_olar_patio": "ACEXCL",
+  "p_olar_quadra": 1,
+  "p_olar_lote": 1,
+  "p_ret_cod": null,
+  "p_ret_msg": null
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-06502: PL/SQL: erro: character string buffer too small numérico ou de valor
+ORA-06512: em "SRQF1.PR_GERAR_DADOS_ETIQUETA_SRQ", line 1514
+ORA-06512: em line 1
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\BaseRepository.cs:line 190
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1Repository.PR_GERAR_DADOS_ETIQUETA_SRQ(GerarDadosEtiquetaSRQModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1Repository.cs:line 73
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1_BeneficiamentosService.RegisterPulmao(String pPlant, String pProductType, String pThread, RecuperarAplicXTuboModel application, RegistrarTuboPulmaoModel model, OracleConnection dbConn, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1_BeneficiamentosService.cs:line 1408
+[2023-06-18 09:37:22.424 -03:00  ERR]  RegisterPulmao: {
+  "p_empr_cd": null,
+  "p_fabr_cd": null,
+  "p_tubo_dt_aa": 0,
+  "p_tubo_cd_fa": null,
+  "p_tubo_nr_se": 0,
+  "p_pulm_cd": "SAIF6",
+  "p_cada_pendencia": null,
+  "p_olar_patio": "ACEXCL",
+  "p_olar_quadra": 1,
+  "p_olar_lote": 1,
+  "p_ret_cod": null,
+  "p_ret_msg": null
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-06502: PL/SQL: erro: character string buffer too small numérico ou de valor
+ORA-06512: em "SRQF1.PR_GERAR_DADOS_ETIQUETA_SRQ", line 1514
+ORA-06512: em line 1
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\BaseRepository.cs:line 190
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1Repository.PR_GERAR_DADOS_ETIQUETA_SRQ(GerarDadosEtiquetaSRQModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1Repository.cs:line 73
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1_BeneficiamentosService.RegisterPulmao(String pPlant, String pProductType, String pThread, RecuperarAplicXTuboModel application, RegistrarTuboPulmaoModel model, OracleConnection dbConn, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1_BeneficiamentosService.cs:line 1408
+[2023-06-18 09:37:24.970 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2023-06-18 09:37:25.007 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API) in 671015.8655ms
+[2023-06-18 09:37:25.008 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 09:37:25.008 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 1822 - 400 - application/json;+charset=utf-8 671355.0579ms
+[2023-06-18 09:40:15.361 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-18 09:40:15.641 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-18 09:40:15.642 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-18 09:40:15.643 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-18 09:40:15.644 -03:00  INF]  Hosting environment: Development
+[2023-06-18 09:40:15.644 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-18 09:40:16.592 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-18 09:40:16.763 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 171.4086ms
+[2023-06-18 09:40:16.766 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-18 09:40:16.771 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 5.1488ms
+[2023-06-18 09:40:17.143 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-18 09:40:17.180 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 36.5860ms
+[2023-06-18 09:40:17.237 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-18 09:40:17.337 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 100.6176ms
+[2023-06-18 09:40:23.965 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 1822
+[2023-06-18 09:40:24.257 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 09:40:24.272 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-18 09:40:27.354 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 022023",
+  "OrderName": "49901 09 001",
+  "Plant": "F",
+  "ProductType": "C",
+  "Thread": "CASIN",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": false,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251925,
+      "InfrSeq": 197393,
+      "QtyVerify": null,
+      "InResult": "O",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EXISTENCIA DE TAMPÃO",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251927,
+      "InfrSeq": 197394,
+      "QtyVerify": 3.0,
+      "InResult": "",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "INSPEÇÃO VISUAL - LUVA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "LEAAS",
+          "DitsDefectPos": 12,
+          "DitsDefectExt": 12,
+          "DitsDefectDescr": "Teste pulmão",
+          "DitsDefectProf": 12,
+          "Reason": "A",
+          "TypeSolder": "F",
+          "IntuNr": 251927
+        }
+      ]
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": {
+    "Code": "SAIF6",
+    "Courtyard": "ACEXCL",
+    "Court": 1,
+    "Part": 1.0
+  },
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2023-06-18 09:40:49.281 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-06-18 09:40:50.466 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-18 09:40:54.580 -03:00  ERR]  CheckNewInput -> PR_VERIFICA_NOVA_ENTRADA: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "UDT já passou por esta etapa.\n\nDeseja continuar?"
+}. UDT já passou por esta etapa.
+
+Deseja continuar?
+[2023-06-18 09:41:01.701 -03:00  INF]  GetPIE -> PR_BUSCAR_DOC_PIE_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_tipr_cd": "CASIN",
+  "p_lopr_cd": "",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "LOTE": null,
+      "PIE_CD": "F-000001/22",
+      "PIE_CD_REV": 4,
+      "EMPR_CD": "COIN",
+      "FABR_CD": "F",
+      "TIPO_PIE": "PIE DA OBRA",
+      "LINK_PIE": "\\\\CFBPIAP2\\SISDATA\\PIE\\PIE-F\\PIE-23\\F00000122_4__1075_797_TENARIS_TN110HS.pdf",
+      "PIE_SEQ": 2403,
+      "APLI_NR_OBRA": "49901",
+      "APLI_NR_LINHA": "09",
+      "APLI_CT_ENTRE": "001"
+    }
+  ]
+}. 
+[2023-06-18 09:41:05.669 -03:00  INF]  RegisterTracking -> PR_BUSCAR_UDT_SRQ: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_empr_cd_atual": null,
+  "p_centro_cd_atual": null,
+  "p_deposito_cd_atual": null,
+  "p_tubo_qt_kg": -1,
+  "p_tubo_qt_mm_co": -1,
+  "p_tubo_qt_diam": -1.0,
+  "p_tume_cd1_diam": null,
+  "p_tubo_qt_mm_espes": -1.0,
+  "p_tume_cd2_espes": null,
+  "p_olar_patio": null,
+  "p_olar_quadra": -1,
+  "p_olar_lote": -1,
+  "p_tubo_org_fabric": null,
+  "p_pali_nr": -1.0,
+  "p_pali_rev": -1,
+  "p_tdca_cd_tp_udt": -1,
+  "p_cada_cd_tp_udt": null,
+  "p_tdca_cd_subtipo": -1,
+  "p_cada_cd_subtipo": null,
+  "p_tubo_nr_tb_terc": null,
+  "p_nctu_cd": null,
+  "p_gctu_cd": null,
+  "p_tubo_ordem_fabric_terc": null,
+  "p_dt_emissao_nf_inicio": null,
+  "p_dt_emissao_nf_final": null,
+  "p_tubo_nr_nf": -1,
+  "p_dt_recebe_inicio": null,
+  "p_dt_recebe_final": null,
+  "p_tubo_lote_sap": null,
+  "p_cod_material_sap": null,
+  "p_pali_nr_terc": null,
+  "p_pali_rev_terc": null,
+  "p_cequ_cd_terc": null,
+  "p_cequ_rev_terc": null,
+  "p_corr_cd_terc": null,
+  "p_usin_cd_terc": null,
+  "p_dt_nasc_inicio": null,
+  "p_dt_nasc_final": null,
+  "p_codigo_operacao_tipo": null,
+  "p_codigo_operacao": null,
+  "p_dt_operacao_tipo": null,
+  "p_dt_operacao_inicio": null,
+  "p_dt_operacao_final": null,
+  "p_tdca_cd_caixa": -1,
+  "p_cada_cd_caixa": null,
+  "p_tubo_dt_aa_orig": -1,
+  "p_tubo_cd_fa_orig": null,
+  "p_tubo_nr_se_orig": -1,
+  "p_tubo_qt_diam_coup": -1.0,
+  "p_tume_cd3_diam_coup": null,
+  "p_tubo_qt_espes_coup": -1.0,
+  "p_tume_cd4_espes_coup": null,
+  "p_tdca_cd_tp_extremi": -1,
+  "p_cada_cd_tp_extremi": null,
+  "p_cada_cd_sit_tubo": null,
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "TUBO_DT_AA": 23,
+      "TUBO_CD_FA": "T",
+      "TUBO_NR_SE": 22023,
+      "EMPR_CD_ATUAL": "COIN",
+      "CENTRO_CD_ATUAL": "CT10",
+      "CODIGO_INCLUSAO": "606228",
+      "DATA_INCLUSAO": "2023-03-10T11:56:54",
+      "CODIGO_ALTERACAO": "AUTINV",
+      "DATA_ALTERACAO": "2023-04-13T11:03:59",
+      "CODIGO_EXCLUSAO": null,
+      "DATA_EXCLUSAO": "0001-01-01T00:00:00",
+      "TUBO_DT_NASC": "2023-03-10T11:56:54",
+      "TUBO_QT_KG": 1745,
+      "TUBO_QT_MM_CO": 13450,
+      "TUBO_QT_DIAM": 0.0,
+      "TUME_CD1_DIAM": null,
+      "TUBO_QT_MM_ESPES": 0.0,
+      "TUME_CD2_ESPES": null,
+      "OLAR_PATIO": "PW",
+      "OLAR_QUADRA": 3,
+      "OLAR_LOTE": 1,
+      "TUBO_ORG_FABRIC": null,
+      "PALI_NR": 0,
+      "PALI_REV": 0,
+      "TDCA_CD_TP_UDT": 123,
+      "CADA_CD_TP_UDT": "T",
+      "TDCA_CD_SUBTIPO": 0,
+      "CADA_CD_SUBTIPO": null,
+      "TUBO_NR_TB_TERC": "20831",
+      "NCTU_CD": null,
+      "GCTU_CD": null,
+      "TUBO_ORDEM_FABRIC_TERC": null,
+      "DEPOSITO_CD_ATUAL": null,
+      "TUBO_DT_EMISSAO_NF": "2023-01-30T00:00:00",
+      "TUBO_NR_NF": 39255,
+      "TUBO_DT_RECEBE": "0001-01-01T00:00:00",
+      "TUBO_LOTE_SAP": null,
+      "COD_MATERIAL_SAP": null,
+      "PALI_NR_TERC": null,
+      "PALI_REV_TERC": null,
+      "CEQU_CD_TERC": null,
+      "CEQU_REV_TERC": null,
+      "CORR_CD_TERC": null,
+      "USIN_CD_TERC": null,
+      "TDCA_CD_CAIXA": 0,
+      "CADA_CD_CAIXA": null,
+      "TUBO_DT_AA_ORIG": 0,
+      "TUBO_CD_FA_ORIG": null,
+      "TUBO_NR_SE_ORIG": 0,
+      "TUBO_QT_DIAM_COUP": 0.0,
+      "TUME_CD3_DIAM_COUP": null,
+      "TUBO_QT_ESPES_COUP": 0.0,
+      "TUME_CD4_ESPES_COUP": null,
+      "TDCA_CD_TP_EXTREMI": 0,
+      "CADA_CD_TP_EXTREMI": null,
+      "QTD": 0.0,
+      "TDCA_CD_SIT_TUBO": 29,
+      "CADA_CD_SIT_TUBO": "PPE"
+    }
+  ]
+}. 
+[2023-06-18 09:42:13.139 -03:00  ERR]  RegisterPulmao: {
+  "p_empr_cd": null,
+  "p_fabr_cd": null,
+  "p_tubo_dt_aa": 0,
+  "p_tubo_cd_fa": null,
+  "p_tubo_nr_se": 0,
+  "p_pulm_cd": "SAIF6",
+  "p_cada_pendencia": null,
+  "p_olar_patio": "ACEXCL",
+  "p_olar_quadra": 1,
+  "p_olar_lote": 1,
+  "p_ret_cod": null,
+  "p_ret_msg": null
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-06502: PL/SQL: erro: character string buffer too small numérico ou de valor
+ORA-06512: em "SRQF1.PR_GERAR_DADOS_ETIQUETA_SRQ", line 1514
+ORA-06512: em line 1
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\BaseRepository.cs:line 190
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1Repository.PR_GERAR_DADOS_ETIQUETA_SRQ(GerarDadosEtiquetaSRQModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1Repository.cs:line 73
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1_BeneficiamentosService.RegisterPulmao(String pPlant, String pProductType, String pThread, RecuperarAplicXTuboModel application, RegistrarTuboPulmaoModel model, OracleConnection dbConn, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1_BeneficiamentosService.cs:line 1408
+[2023-06-18 09:42:13.207 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2023-06-18 09:42:13.232 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API) in 108950.8883ms
+[2023-06-18 09:42:13.234 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 09:42:13.235 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 1822 - 400 - application/json;+charset=utf-8 109269.4483ms
+[2023-06-18 09:43:02.368 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-18 09:43:02.653 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-18 09:43:02.653 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-18 09:43:02.654 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-18 09:43:02.654 -03:00  INF]  Hosting environment: Development
+[2023-06-18 09:43:02.654 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-18 09:43:03.702 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-18 09:43:03.871 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 168.7242ms
+[2023-06-18 09:43:03.872 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-18 09:43:03.876 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 3.9081ms
+[2023-06-18 09:43:04.245 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-18 09:43:04.281 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 35.4151ms
+[2023-06-18 09:43:04.343 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-18 09:43:04.450 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 106.9036ms
+[2023-06-18 09:43:09.162 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 1822
+[2023-06-18 09:43:09.457 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 09:43:09.476 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-18 09:43:18.438 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 022023",
+  "OrderName": "49901 09 001",
+  "Plant": "F",
+  "ProductType": "C",
+  "Thread": "CASIN",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": false,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251925,
+      "InfrSeq": 197393,
+      "QtyVerify": null,
+      "InResult": "O",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EXISTENCIA DE TAMPÃO",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251927,
+      "InfrSeq": 197394,
+      "QtyVerify": 3.0,
+      "InResult": "",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "INSPEÇÃO VISUAL - LUVA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "LEAAS",
+          "DitsDefectPos": 12,
+          "DitsDefectExt": 12,
+          "DitsDefectDescr": "Teste pulmão",
+          "DitsDefectProf": 12,
+          "Reason": "A",
+          "TypeSolder": "F",
+          "IntuNr": 251927
+        }
+      ]
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": {
+    "Code": "SAIF6",
+    "Courtyard": "ACEXCL",
+    "Court": 1,
+    "Part": 1.0
+  },
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2023-06-18 09:43:37.531 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-06-18 09:43:41.226 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-18 09:43:52.466 -03:00  INF]  GetPIE -> PR_BUSCAR_DOC_PIE_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_tipr_cd": "CASIN",
+  "p_lopr_cd": "",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "LOTE": null,
+      "PIE_CD": "F-000001/22",
+      "PIE_CD_REV": 4,
+      "EMPR_CD": "COIN",
+      "FABR_CD": "F",
+      "TIPO_PIE": "PIE DA OBRA",
+      "LINK_PIE": "\\\\CFBPIAP2\\SISDATA\\PIE\\PIE-F\\PIE-23\\F00000122_4__1075_797_TENARIS_TN110HS.pdf",
+      "PIE_SEQ": 2403,
+      "APLI_NR_OBRA": "49901",
+      "APLI_NR_LINHA": "09",
+      "APLI_CT_ENTRE": "001"
+    }
+  ]
+}. 
+[2023-06-18 09:43:58.391 -03:00  INF]  RegisterTracking -> PR_BUSCAR_UDT_SRQ: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_empr_cd_atual": null,
+  "p_centro_cd_atual": null,
+  "p_deposito_cd_atual": null,
+  "p_tubo_qt_kg": -1,
+  "p_tubo_qt_mm_co": -1,
+  "p_tubo_qt_diam": -1.0,
+  "p_tume_cd1_diam": null,
+  "p_tubo_qt_mm_espes": -1.0,
+  "p_tume_cd2_espes": null,
+  "p_olar_patio": null,
+  "p_olar_quadra": -1,
+  "p_olar_lote": -1,
+  "p_tubo_org_fabric": null,
+  "p_pali_nr": -1.0,
+  "p_pali_rev": -1,
+  "p_tdca_cd_tp_udt": -1,
+  "p_cada_cd_tp_udt": null,
+  "p_tdca_cd_subtipo": -1,
+  "p_cada_cd_subtipo": null,
+  "p_tubo_nr_tb_terc": null,
+  "p_nctu_cd": null,
+  "p_gctu_cd": null,
+  "p_tubo_ordem_fabric_terc": null,
+  "p_dt_emissao_nf_inicio": null,
+  "p_dt_emissao_nf_final": null,
+  "p_tubo_nr_nf": -1,
+  "p_dt_recebe_inicio": null,
+  "p_dt_recebe_final": null,
+  "p_tubo_lote_sap": null,
+  "p_cod_material_sap": null,
+  "p_pali_nr_terc": null,
+  "p_pali_rev_terc": null,
+  "p_cequ_cd_terc": null,
+  "p_cequ_rev_terc": null,
+  "p_corr_cd_terc": null,
+  "p_usin_cd_terc": null,
+  "p_dt_nasc_inicio": null,
+  "p_dt_nasc_final": null,
+  "p_codigo_operacao_tipo": null,
+  "p_codigo_operacao": null,
+  "p_dt_operacao_tipo": null,
+  "p_dt_operacao_inicio": null,
+  "p_dt_operacao_final": null,
+  "p_tdca_cd_caixa": -1,
+  "p_cada_cd_caixa": null,
+  "p_tubo_dt_aa_orig": -1,
+  "p_tubo_cd_fa_orig": null,
+  "p_tubo_nr_se_orig": -1,
+  "p_tubo_qt_diam_coup": -1.0,
+  "p_tume_cd3_diam_coup": null,
+  "p_tubo_qt_espes_coup": -1.0,
+  "p_tume_cd4_espes_coup": null,
+  "p_tdca_cd_tp_extremi": -1,
+  "p_cada_cd_tp_extremi": null,
+  "p_cada_cd_sit_tubo": null,
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "TUBO_DT_AA": 23,
+      "TUBO_CD_FA": "T",
+      "TUBO_NR_SE": 22023,
+      "EMPR_CD_ATUAL": "COIN",
+      "CENTRO_CD_ATUAL": "CT10",
+      "CODIGO_INCLUSAO": "606228",
+      "DATA_INCLUSAO": "2023-03-10T11:56:54",
+      "CODIGO_ALTERACAO": "AUTINV",
+      "DATA_ALTERACAO": "2023-04-13T11:03:59",
+      "CODIGO_EXCLUSAO": null,
+      "DATA_EXCLUSAO": "0001-01-01T00:00:00",
+      "TUBO_DT_NASC": "2023-03-10T11:56:54",
+      "TUBO_QT_KG": 1745,
+      "TUBO_QT_MM_CO": 13450,
+      "TUBO_QT_DIAM": 0.0,
+      "TUME_CD1_DIAM": null,
+      "TUBO_QT_MM_ESPES": 0.0,
+      "TUME_CD2_ESPES": null,
+      "OLAR_PATIO": "PW",
+      "OLAR_QUADRA": 3,
+      "OLAR_LOTE": 1,
+      "TUBO_ORG_FABRIC": null,
+      "PALI_NR": 0,
+      "PALI_REV": 0,
+      "TDCA_CD_TP_UDT": 123,
+      "CADA_CD_TP_UDT": "T",
+      "TDCA_CD_SUBTIPO": 0,
+      "CADA_CD_SUBTIPO": null,
+      "TUBO_NR_TB_TERC": "20831",
+      "NCTU_CD": null,
+      "GCTU_CD": null,
+      "TUBO_ORDEM_FABRIC_TERC": null,
+      "DEPOSITO_CD_ATUAL": null,
+      "TUBO_DT_EMISSAO_NF": "2023-01-30T00:00:00",
+      "TUBO_NR_NF": 39255,
+      "TUBO_DT_RECEBE": "0001-01-01T00:00:00",
+      "TUBO_LOTE_SAP": null,
+      "COD_MATERIAL_SAP": null,
+      "PALI_NR_TERC": null,
+      "PALI_REV_TERC": null,
+      "CEQU_CD_TERC": null,
+      "CEQU_REV_TERC": null,
+      "CORR_CD_TERC": null,
+      "USIN_CD_TERC": null,
+      "TDCA_CD_CAIXA": 0,
+      "CADA_CD_CAIXA": null,
+      "TUBO_DT_AA_ORIG": 0,
+      "TUBO_CD_FA_ORIG": null,
+      "TUBO_NR_SE_ORIG": 0,
+      "TUBO_QT_DIAM_COUP": 0.0,
+      "TUME_CD3_DIAM_COUP": null,
+      "TUBO_QT_ESPES_COUP": 0.0,
+      "TUME_CD4_ESPES_COUP": null,
+      "TDCA_CD_TP_EXTREMI": 0,
+      "CADA_CD_TP_EXTREMI": null,
+      "QTD": 0.0,
+      "TDCA_CD_SIT_TUBO": 29,
+      "CADA_CD_SIT_TUBO": "PPE"
+    }
+  ]
+}. 
+[2023-06-18 09:45:31.329 -03:00  ERR]  RegisterPulmao: {
+  "p_empr_cd": null,
+  "p_fabr_cd": null,
+  "p_tubo_dt_aa": 0,
+  "p_tubo_cd_fa": null,
+  "p_tubo_nr_se": 0,
+  "p_pulm_cd": "SAIF6",
+  "p_cada_pendencia": null,
+  "p_olar_patio": "ACEXCL",
+  "p_olar_quadra": 1,
+  "p_olar_lote": 1,
+  "p_ret_cod": null,
+  "p_ret_msg": null
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-06502: PL/SQL: erro: character string buffer too small numérico ou de valor
+ORA-06512: em "SRQF1.PR_GERAR_DADOS_ETIQUETA_SRQ", line 1514
+ORA-06512: em line 1
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\BaseRepository.cs:line 190
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1Repository.PR_GERAR_DADOS_ETIQUETA_SRQ(GerarDadosEtiquetaSRQModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1Repository.cs:line 73
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1_BeneficiamentosService.RegisterPulmao(String pPlant, String pProductType, String pThread, RecuperarAplicXTuboModel application, RegistrarTuboPulmaoModel model, OracleConnection dbConn, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1_BeneficiamentosService.cs:line 1408
+[2023-06-18 09:46:36.632 -03:00  ERR]  RegisterPulmao: {
+  "p_empr_cd": null,
+  "p_fabr_cd": null,
+  "p_tubo_dt_aa": 0,
+  "p_tubo_cd_fa": null,
+  "p_tubo_nr_se": 0,
+  "p_pulm_cd": "SAIF6",
+  "p_cada_pendencia": null,
+  "p_olar_patio": "ACEXCL",
+  "p_olar_quadra": 1,
+  "p_olar_lote": 1,
+  "p_ret_cod": null,
+  "p_ret_msg": null
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-06502: PL/SQL: erro: character string buffer too small numérico ou de valor
+ORA-06512: em "SRQF1.PR_GERAR_DADOS_ETIQUETA_SRQ", line 1514
+ORA-06512: em line 1
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\BaseRepository.cs:line 190
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1Repository.PR_GERAR_DADOS_ETIQUETA_SRQ(GerarDadosEtiquetaSRQModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1Repository.cs:line 73
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1_BeneficiamentosService.RegisterPulmao(String pPlant, String pProductType, String pThread, RecuperarAplicXTuboModel application, RegistrarTuboPulmaoModel model, OracleConnection dbConn, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1_BeneficiamentosService.cs:line 1408
+[2023-06-18 09:49:47.691 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-18 09:49:47.969 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-18 09:49:47.969 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-18 09:49:47.970 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-18 09:49:47.970 -03:00  INF]  Hosting environment: Development
+[2023-06-18 09:49:47.970 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-18 09:49:48.899 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-18 09:49:49.078 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-18 09:49:49.078 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 179.2517ms
+[2023-06-18 09:49:49.083 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 5.3921ms
+[2023-06-18 09:49:49.512 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-18 09:49:49.543 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 30.4580ms
+[2023-06-18 09:49:49.600 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-18 09:49:49.704 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 104.2693ms
+[2023-06-18 09:50:11.187 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 1822
+[2023-06-18 09:50:11.438 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 09:50:11.462 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-18 09:50:13.723 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 022023",
+  "OrderName": "49901 09 001",
+  "Plant": "F",
+  "ProductType": "C",
+  "Thread": "CASIN",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": false,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251925,
+      "InfrSeq": 197393,
+      "QtyVerify": null,
+      "InResult": "O",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EXISTENCIA DE TAMPÃO",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251927,
+      "InfrSeq": 197394,
+      "QtyVerify": 3.0,
+      "InResult": "",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "INSPEÇÃO VISUAL - LUVA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "LEAAS",
+          "DitsDefectPos": 12,
+          "DitsDefectExt": 12,
+          "DitsDefectDescr": "Teste pulmão",
+          "DitsDefectProf": 12,
+          "Reason": "A",
+          "TypeSolder": "F",
+          "IntuNr": 251927
+        }
+      ]
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": {
+    "Code": "SAIF6",
+    "Courtyard": "ACEXCL",
+    "Court": 1,
+    "Part": 1.0
+  },
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2023-06-18 09:50:27.819 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-06-18 09:50:29.909 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-18 09:50:38.455 -03:00  INF]  GetPIE -> PR_BUSCAR_DOC_PIE_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_tipr_cd": "CASIN",
+  "p_lopr_cd": "",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "LOTE": null,
+      "PIE_CD": "F-000001/22",
+      "PIE_CD_REV": 4,
+      "EMPR_CD": "COIN",
+      "FABR_CD": "F",
+      "TIPO_PIE": "PIE DA OBRA",
+      "LINK_PIE": "\\\\CFBPIAP2\\SISDATA\\PIE\\PIE-F\\PIE-23\\F00000122_4__1075_797_TENARIS_TN110HS.pdf",
+      "PIE_SEQ": 2403,
+      "APLI_NR_OBRA": "49901",
+      "APLI_NR_LINHA": "09",
+      "APLI_CT_ENTRE": "001"
+    }
+  ]
+}. 
+[2023-06-18 09:50:42.192 -03:00  INF]  RegisterTracking -> PR_BUSCAR_UDT_SRQ: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_empr_cd_atual": null,
+  "p_centro_cd_atual": null,
+  "p_deposito_cd_atual": null,
+  "p_tubo_qt_kg": -1,
+  "p_tubo_qt_mm_co": -1,
+  "p_tubo_qt_diam": -1.0,
+  "p_tume_cd1_diam": null,
+  "p_tubo_qt_mm_espes": -1.0,
+  "p_tume_cd2_espes": null,
+  "p_olar_patio": null,
+  "p_olar_quadra": -1,
+  "p_olar_lote": -1,
+  "p_tubo_org_fabric": null,
+  "p_pali_nr": -1.0,
+  "p_pali_rev": -1,
+  "p_tdca_cd_tp_udt": -1,
+  "p_cada_cd_tp_udt": null,
+  "p_tdca_cd_subtipo": -1,
+  "p_cada_cd_subtipo": null,
+  "p_tubo_nr_tb_terc": null,
+  "p_nctu_cd": null,
+  "p_gctu_cd": null,
+  "p_tubo_ordem_fabric_terc": null,
+  "p_dt_emissao_nf_inicio": null,
+  "p_dt_emissao_nf_final": null,
+  "p_tubo_nr_nf": -1,
+  "p_dt_recebe_inicio": null,
+  "p_dt_recebe_final": null,
+  "p_tubo_lote_sap": null,
+  "p_cod_material_sap": null,
+  "p_pali_nr_terc": null,
+  "p_pali_rev_terc": null,
+  "p_cequ_cd_terc": null,
+  "p_cequ_rev_terc": null,
+  "p_corr_cd_terc": null,
+  "p_usin_cd_terc": null,
+  "p_dt_nasc_inicio": null,
+  "p_dt_nasc_final": null,
+  "p_codigo_operacao_tipo": null,
+  "p_codigo_operacao": null,
+  "p_dt_operacao_tipo": null,
+  "p_dt_operacao_inicio": null,
+  "p_dt_operacao_final": null,
+  "p_tdca_cd_caixa": -1,
+  "p_cada_cd_caixa": null,
+  "p_tubo_dt_aa_orig": -1,
+  "p_tubo_cd_fa_orig": null,
+  "p_tubo_nr_se_orig": -1,
+  "p_tubo_qt_diam_coup": -1.0,
+  "p_tume_cd3_diam_coup": null,
+  "p_tubo_qt_espes_coup": -1.0,
+  "p_tume_cd4_espes_coup": null,
+  "p_tdca_cd_tp_extremi": -1,
+  "p_cada_cd_tp_extremi": null,
+  "p_cada_cd_sit_tubo": null,
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "TUBO_DT_AA": 23,
+      "TUBO_CD_FA": "T",
+      "TUBO_NR_SE": 22023,
+      "EMPR_CD_ATUAL": "COIN",
+      "CENTRO_CD_ATUAL": "CT10",
+      "CODIGO_INCLUSAO": "606228",
+      "DATA_INCLUSAO": "2023-03-10T11:56:54",
+      "CODIGO_ALTERACAO": "AUTINV",
+      "DATA_ALTERACAO": "2023-04-13T11:03:59",
+      "CODIGO_EXCLUSAO": null,
+      "DATA_EXCLUSAO": "0001-01-01T00:00:00",
+      "TUBO_DT_NASC": "2023-03-10T11:56:54",
+      "TUBO_QT_KG": 1745,
+      "TUBO_QT_MM_CO": 13450,
+      "TUBO_QT_DIAM": 0.0,
+      "TUME_CD1_DIAM": null,
+      "TUBO_QT_MM_ESPES": 0.0,
+      "TUME_CD2_ESPES": null,
+      "OLAR_PATIO": "PW",
+      "OLAR_QUADRA": 3,
+      "OLAR_LOTE": 1,
+      "TUBO_ORG_FABRIC": null,
+      "PALI_NR": 0,
+      "PALI_REV": 0,
+      "TDCA_CD_TP_UDT": 123,
+      "CADA_CD_TP_UDT": "T",
+      "TDCA_CD_SUBTIPO": 0,
+      "CADA_CD_SUBTIPO": null,
+      "TUBO_NR_TB_TERC": "20831",
+      "NCTU_CD": null,
+      "GCTU_CD": null,
+      "TUBO_ORDEM_FABRIC_TERC": null,
+      "DEPOSITO_CD_ATUAL": null,
+      "TUBO_DT_EMISSAO_NF": "2023-01-30T00:00:00",
+      "TUBO_NR_NF": 39255,
+      "TUBO_DT_RECEBE": "0001-01-01T00:00:00",
+      "TUBO_LOTE_SAP": null,
+      "COD_MATERIAL_SAP": null,
+      "PALI_NR_TERC": null,
+      "PALI_REV_TERC": null,
+      "CEQU_CD_TERC": null,
+      "CEQU_REV_TERC": null,
+      "CORR_CD_TERC": null,
+      "USIN_CD_TERC": null,
+      "TDCA_CD_CAIXA": 0,
+      "CADA_CD_CAIXA": null,
+      "TUBO_DT_AA_ORIG": 0,
+      "TUBO_CD_FA_ORIG": null,
+      "TUBO_NR_SE_ORIG": 0,
+      "TUBO_QT_DIAM_COUP": 0.0,
+      "TUME_CD3_DIAM_COUP": null,
+      "TUBO_QT_ESPES_COUP": 0.0,
+      "TUME_CD4_ESPES_COUP": null,
+      "TDCA_CD_TP_EXTREMI": 0,
+      "CADA_CD_TP_EXTREMI": null,
+      "QTD": 0.0,
+      "TDCA_CD_SIT_TUBO": 29,
+      "CADA_CD_SIT_TUBO": "PPE"
+    }
+  ]
+}. 
+[2023-06-18 09:51:10.266 -03:00  ERR]  RegisterPulmao: {
+  "p_empr_cd": null,
+  "p_fabr_cd": null,
+  "p_tubo_dt_aa": 0,
+  "p_tubo_cd_fa": null,
+  "p_tubo_nr_se": 0,
+  "p_pulm_cd": "SAIF6",
+  "p_cada_pendencia": null,
+  "p_olar_patio": "ACEXCL",
+  "p_olar_quadra": 1,
+  "p_olar_lote": 1,
+  "p_ret_cod": null,
+  "p_ret_msg": null
+}
+[2023-06-18 09:51:12.911 -03:00  ERR]  RegisterTracking: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001"
+}
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at Tenaris.Confab.Core.Log.Services.LogService.RegistrarExcecao(String pContext, Exception pException, Object pRequest, Error& pErrorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.Log\Domain\Services\LogService.cs:line 54
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1_BeneficiamentosService.RegisterPulmao(String pPlant, String pProductType, String pThread, RecuperarAplicXTuboModel application, RegistrarTuboPulmaoModel model, OracleConnection dbConn, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1_BeneficiamentosService.cs:line 1427
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1_BeneficiamentosService.RegisterTracking(RecuperarAplicXTuboModel application, List`1 accessories, GerarMTEModel gerarMTEModel, RegistrarTuboPulmaoModel registrarTuboPulmaoModel, String pPlant, String pProductType, String pThread, String pStation, String pCourtyard, String pCourt, String pPart, DateTime pDateInput, OracleConnection dbConn, Boolean& askConfirmTransfAplic, Boolean& askConfirmTransfTuboXAplic, RegistrarPassagemModel& registrarPassagemModel, SituacaoLiberacaoModel& situacaoLiberacao, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1_BeneficiamentosService.cs:line 1106
+[2023-06-18 09:55:28.825 -03:00  ERR]  RegisterPulmao: {
+  "p_empr_cd": null,
+  "p_fabr_cd": null,
+  "p_tubo_dt_aa": 0,
+  "p_tubo_cd_fa": null,
+  "p_tubo_nr_se": 0,
+  "p_pulm_cd": "SAIF6",
+  "p_cada_pendencia": null,
+  "p_olar_patio": "ACEXCL",
+  "p_olar_quadra": 1,
+  "p_olar_lote": 1,
+  "p_ret_cod": null,
+  "p_ret_msg": null
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-06502: PL/SQL: erro: character string buffer too small numérico ou de valor
+ORA-06512: em "SRQF1.PR_GERAR_DADOS_ETIQUETA_SRQ", line 1514
+ORA-06512: em line 1
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\BaseRepository.cs:line 190
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1Repository.PR_GERAR_DADOS_ETIQUETA_SRQ(GerarDadosEtiquetaSRQModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1Repository.cs:line 73
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1_BeneficiamentosService.RegisterPulmao(String pPlant, String pProductType, String pThread, RecuperarAplicXTuboModel application, RegistrarTuboPulmaoModel model, OracleConnection dbConn, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1_BeneficiamentosService.cs:line 1409
+[2023-06-18 09:55:42.497 -03:00  INF]  RegisterPulmao -> PR_GERAR_DADOS_ETIQUETA_SRQ: {
+  "p_obra": "49901",
+  "p_linha": "09",
+  "p_entre": "001",
+  "p_subitem": null,
+  "p_tire_cd": "CASIN",
+  "p_tire_tp_rev": "C",
+  "p_dtaa": 22,
+  "p_cdfa": "T",
+  "p_nrse": 22023,
+  "p_peso": 0,
+  "p_comp": 0,
+  "p_tume_pe": null,
+  "p_tume_co": null,
+  "p_dt_rev": "2023-06-18T09:55:33.3335321-03:00",
+  "p_etiq": 100.0,
+  "p_dados": "49901 09 001,22 T 022023,34241 -,0 (),0 (),22T02202300000,10030, -,,,,10.750 \" X 0.797 \",TENARIS- / TN 110HS,W:\\FABRICA\\SRQ\\ETIQUETA\\I.jpg,,22T02202300000;4990109001;34241;-;0,,986220312538,,,,,,,,,,,,,,,,,,,,,,,,,,,,",
+  "p_caminho": "W:\\FABRICA\\SRQ\\ETIQUETA"
+}. 
+[2023-06-18 10:01:05.288 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-18 10:01:05.565 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-18 10:01:05.565 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-18 10:01:05.566 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-18 10:01:05.567 -03:00  INF]  Hosting environment: Development
+[2023-06-18 10:01:05.567 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-18 10:01:06.632 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-18 10:01:06.798 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 166.6313ms
+[2023-06-18 10:01:06.802 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-18 10:01:06.808 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 5.6146ms
+[2023-06-18 10:01:07.183 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-18 10:01:07.215 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 32.3266ms
+[2023-06-18 10:01:07.277 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-18 10:01:07.383 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 106.6332ms
+[2023-06-18 10:01:12.399 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 1822
+[2023-06-18 10:01:12.669 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 10:01:12.694 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-18 10:01:15.909 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 022023",
+  "OrderName": "49901 09 001",
+  "Plant": "F",
+  "ProductType": "C",
+  "Thread": "CASIN",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": false,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251925,
+      "InfrSeq": 197393,
+      "QtyVerify": null,
+      "InResult": "O",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EXISTENCIA DE TAMPÃO",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251927,
+      "InfrSeq": 197394,
+      "QtyVerify": 3.0,
+      "InResult": "",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "INSPEÇÃO VISUAL - LUVA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "LEAAS",
+          "DitsDefectPos": 12,
+          "DitsDefectExt": 12,
+          "DitsDefectDescr": "Teste pulmão",
+          "DitsDefectProf": 12,
+          "Reason": "A",
+          "TypeSolder": "F",
+          "IntuNr": 251927
+        }
+      ]
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": {
+    "Code": "SAIF6",
+    "Courtyard": "ACEXCL",
+    "Court": 1,
+    "Part": 1.0
+  },
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2023-06-18 10:01:27.072 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-06-18 10:01:29.851 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-18 10:01:38.304 -03:00  INF]  GetPIE -> PR_BUSCAR_DOC_PIE_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_tipr_cd": "CASIN",
+  "p_lopr_cd": "",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "LOTE": null,
+      "PIE_CD": "F-000001/22",
+      "PIE_CD_REV": 4,
+      "EMPR_CD": "COIN",
+      "FABR_CD": "F",
+      "TIPO_PIE": "PIE DA OBRA",
+      "LINK_PIE": "\\\\CFBPIAP2\\SISDATA\\PIE\\PIE-F\\PIE-23\\F00000122_4__1075_797_TENARIS_TN110HS.pdf",
+      "PIE_SEQ": 2403,
+      "APLI_NR_OBRA": "49901",
+      "APLI_NR_LINHA": "09",
+      "APLI_CT_ENTRE": "001"
+    }
+  ]
+}. 
+[2023-06-18 10:01:43.805 -03:00  INF]  RegisterTracking -> PR_BUSCAR_UDT_SRQ: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_empr_cd_atual": null,
+  "p_centro_cd_atual": null,
+  "p_deposito_cd_atual": null,
+  "p_tubo_qt_kg": -1,
+  "p_tubo_qt_mm_co": -1,
+  "p_tubo_qt_diam": -1.0,
+  "p_tume_cd1_diam": null,
+  "p_tubo_qt_mm_espes": -1.0,
+  "p_tume_cd2_espes": null,
+  "p_olar_patio": null,
+  "p_olar_quadra": -1,
+  "p_olar_lote": -1,
+  "p_tubo_org_fabric": null,
+  "p_pali_nr": -1.0,
+  "p_pali_rev": -1,
+  "p_tdca_cd_tp_udt": -1,
+  "p_cada_cd_tp_udt": null,
+  "p_tdca_cd_subtipo": -1,
+  "p_cada_cd_subtipo": null,
+  "p_tubo_nr_tb_terc": null,
+  "p_nctu_cd": null,
+  "p_gctu_cd": null,
+  "p_tubo_ordem_fabric_terc": null,
+  "p_dt_emissao_nf_inicio": null,
+  "p_dt_emissao_nf_final": null,
+  "p_tubo_nr_nf": -1,
+  "p_dt_recebe_inicio": null,
+  "p_dt_recebe_final": null,
+  "p_tubo_lote_sap": null,
+  "p_cod_material_sap": null,
+  "p_pali_nr_terc": null,
+  "p_pali_rev_terc": null,
+  "p_cequ_cd_terc": null,
+  "p_cequ_rev_terc": null,
+  "p_corr_cd_terc": null,
+  "p_usin_cd_terc": null,
+  "p_dt_nasc_inicio": null,
+  "p_dt_nasc_final": null,
+  "p_codigo_operacao_tipo": null,
+  "p_codigo_operacao": null,
+  "p_dt_operacao_tipo": null,
+  "p_dt_operacao_inicio": null,
+  "p_dt_operacao_final": null,
+  "p_tdca_cd_caixa": -1,
+  "p_cada_cd_caixa": null,
+  "p_tubo_dt_aa_orig": -1,
+  "p_tubo_cd_fa_orig": null,
+  "p_tubo_nr_se_orig": -1,
+  "p_tubo_qt_diam_coup": -1.0,
+  "p_tume_cd3_diam_coup": null,
+  "p_tubo_qt_espes_coup": -1.0,
+  "p_tume_cd4_espes_coup": null,
+  "p_tdca_cd_tp_extremi": -1,
+  "p_cada_cd_tp_extremi": null,
+  "p_cada_cd_sit_tubo": null,
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "TUBO_DT_AA": 23,
+      "TUBO_CD_FA": "T",
+      "TUBO_NR_SE": 22023,
+      "EMPR_CD_ATUAL": "COIN",
+      "CENTRO_CD_ATUAL": "CT10",
+      "CODIGO_INCLUSAO": "606228",
+      "DATA_INCLUSAO": "2023-03-10T11:56:54",
+      "CODIGO_ALTERACAO": "AUTINV",
+      "DATA_ALTERACAO": "2023-04-13T11:03:59",
+      "CODIGO_EXCLUSAO": null,
+      "DATA_EXCLUSAO": "0001-01-01T00:00:00",
+      "TUBO_DT_NASC": "2023-03-10T11:56:54",
+      "TUBO_QT_KG": 1745,
+      "TUBO_QT_MM_CO": 13450,
+      "TUBO_QT_DIAM": 0.0,
+      "TUME_CD1_DIAM": null,
+      "TUBO_QT_MM_ESPES": 0.0,
+      "TUME_CD2_ESPES": null,
+      "OLAR_PATIO": "PW",
+      "OLAR_QUADRA": 3,
+      "OLAR_LOTE": 1,
+      "TUBO_ORG_FABRIC": null,
+      "PALI_NR": 0,
+      "PALI_REV": 0,
+      "TDCA_CD_TP_UDT": 123,
+      "CADA_CD_TP_UDT": "T",
+      "TDCA_CD_SUBTIPO": 0,
+      "CADA_CD_SUBTIPO": null,
+      "TUBO_NR_TB_TERC": "20831",
+      "NCTU_CD": null,
+      "GCTU_CD": null,
+      "TUBO_ORDEM_FABRIC_TERC": null,
+      "DEPOSITO_CD_ATUAL": null,
+      "TUBO_DT_EMISSAO_NF": "2023-01-30T00:00:00",
+      "TUBO_NR_NF": 39255,
+      "TUBO_DT_RECEBE": "0001-01-01T00:00:00",
+      "TUBO_LOTE_SAP": null,
+      "COD_MATERIAL_SAP": null,
+      "PALI_NR_TERC": null,
+      "PALI_REV_TERC": null,
+      "CEQU_CD_TERC": null,
+      "CEQU_REV_TERC": null,
+      "CORR_CD_TERC": null,
+      "USIN_CD_TERC": null,
+      "TDCA_CD_CAIXA": 0,
+      "CADA_CD_CAIXA": null,
+      "TUBO_DT_AA_ORIG": 0,
+      "TUBO_CD_FA_ORIG": null,
+      "TUBO_NR_SE_ORIG": 0,
+      "TUBO_QT_DIAM_COUP": 0.0,
+      "TUME_CD3_DIAM_COUP": null,
+      "TUBO_QT_ESPES_COUP": 0.0,
+      "TUME_CD4_ESPES_COUP": null,
+      "TDCA_CD_TP_EXTREMI": 0,
+      "CADA_CD_TP_EXTREMI": null,
+      "QTD": 0.0,
+      "TDCA_CD_SIT_TUBO": 29,
+      "CADA_CD_SIT_TUBO": "PPE"
+    }
+  ]
+}. 
+[2023-06-18 10:02:25.291 -03:00  ERR]  RegisterPulmao: {
+  "p_empr_cd": null,
+  "p_fabr_cd": null,
+  "p_tubo_dt_aa": 0,
+  "p_tubo_cd_fa": null,
+  "p_tubo_nr_se": 0,
+  "p_pulm_cd": "SAIF6",
+  "p_cada_pendencia": null,
+  "p_olar_patio": "ACEXCL",
+  "p_olar_quadra": 1,
+  "p_olar_lote": 1,
+  "p_ret_cod": null,
+  "p_ret_msg": null
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-06550: linha 1, coluna 7:
+PLS-00306: wrong number or types of arguments in call to 'PR_GERAR_DADOS_ETIQUETA_SRQ'
+ORA-06550: linha 1, coluna 7:
+PL/SQL: Statement ignored
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\BaseRepository.cs:line 190
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1Repository.PR_GERAR_DADOS_ETIQUETA_SRQ(GerarDadosEtiquetaSRQModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1Repository.cs:line 73
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1_BeneficiamentosService.RegisterPulmao(String pPlant, String pProductType, String pThread, RecuperarAplicXTuboModel application, RegistrarTuboPulmaoModel model, OracleConnection dbConn, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1_BeneficiamentosService.cs:line 1409
+[2023-06-18 10:02:25.327 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2023-06-18 10:02:25.353 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API) in 72649.7589ms
+[2023-06-18 10:02:25.355 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 10:02:25.355 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 1822 - 400 - application/json;+charset=utf-8 72956.2631ms
+[2023-06-18 10:03:15.417 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-18 10:03:15.726 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-18 10:03:15.726 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-18 10:03:15.728 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-18 10:03:15.728 -03:00  INF]  Hosting environment: Development
+[2023-06-18 10:03:15.728 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-18 10:03:16.748 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-18 10:03:16.921 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 173.0155ms
+[2023-06-18 10:03:16.921 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-18 10:03:16.925 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 4.0838ms
+[2023-06-18 10:03:17.293 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-18 10:03:17.322 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 28.9188ms
+[2023-06-18 10:03:17.382 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-18 10:03:17.484 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 102.1884ms
+[2023-06-18 10:03:24.768 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 1822
+[2023-06-18 10:03:25.092 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 10:03:25.110 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-18 10:03:28.124 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 022023",
+  "OrderName": "49901 09 001",
+  "Plant": "F",
+  "ProductType": "C",
+  "Thread": "CASIN",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": false,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251925,
+      "InfrSeq": 197393,
+      "QtyVerify": null,
+      "InResult": "O",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EXISTENCIA DE TAMPÃO",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251927,
+      "InfrSeq": 197394,
+      "QtyVerify": 3.0,
+      "InResult": "",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "INSPEÇÃO VISUAL - LUVA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "LEAAS",
+          "DitsDefectPos": 12,
+          "DitsDefectExt": 12,
+          "DitsDefectDescr": "Teste pulmão",
+          "DitsDefectProf": 12,
+          "Reason": "A",
+          "TypeSolder": "F",
+          "IntuNr": 251927
+        }
+      ]
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": {
+    "Code": "SAIF6",
+    "Courtyard": "ACEXCL",
+    "Court": 1,
+    "Part": 1.0
+  },
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2023-06-18 10:03:38.648 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-06-18 10:03:39.964 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-18 10:03:48.184 -03:00  INF]  GetPIE -> PR_BUSCAR_DOC_PIE_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_tipr_cd": "CASIN",
+  "p_lopr_cd": "",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "LOTE": null,
+      "PIE_CD": "F-000001/22",
+      "PIE_CD_REV": 4,
+      "EMPR_CD": "COIN",
+      "FABR_CD": "F",
+      "TIPO_PIE": "PIE DA OBRA",
+      "LINK_PIE": "\\\\CFBPIAP2\\SISDATA\\PIE\\PIE-F\\PIE-23\\F00000122_4__1075_797_TENARIS_TN110HS.pdf",
+      "PIE_SEQ": 2403,
+      "APLI_NR_OBRA": "49901",
+      "APLI_NR_LINHA": "09",
+      "APLI_CT_ENTRE": "001"
+    }
+  ]
+}. 
+[2023-06-18 10:03:51.789 -03:00  INF]  RegisterTracking -> PR_BUSCAR_UDT_SRQ: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_empr_cd_atual": null,
+  "p_centro_cd_atual": null,
+  "p_deposito_cd_atual": null,
+  "p_tubo_qt_kg": -1,
+  "p_tubo_qt_mm_co": -1,
+  "p_tubo_qt_diam": -1.0,
+  "p_tume_cd1_diam": null,
+  "p_tubo_qt_mm_espes": -1.0,
+  "p_tume_cd2_espes": null,
+  "p_olar_patio": null,
+  "p_olar_quadra": -1,
+  "p_olar_lote": -1,
+  "p_tubo_org_fabric": null,
+  "p_pali_nr": -1.0,
+  "p_pali_rev": -1,
+  "p_tdca_cd_tp_udt": -1,
+  "p_cada_cd_tp_udt": null,
+  "p_tdca_cd_subtipo": -1,
+  "p_cada_cd_subtipo": null,
+  "p_tubo_nr_tb_terc": null,
+  "p_nctu_cd": null,
+  "p_gctu_cd": null,
+  "p_tubo_ordem_fabric_terc": null,
+  "p_dt_emissao_nf_inicio": null,
+  "p_dt_emissao_nf_final": null,
+  "p_tubo_nr_nf": -1,
+  "p_dt_recebe_inicio": null,
+  "p_dt_recebe_final": null,
+  "p_tubo_lote_sap": null,
+  "p_cod_material_sap": null,
+  "p_pali_nr_terc": null,
+  "p_pali_rev_terc": null,
+  "p_cequ_cd_terc": null,
+  "p_cequ_rev_terc": null,
+  "p_corr_cd_terc": null,
+  "p_usin_cd_terc": null,
+  "p_dt_nasc_inicio": null,
+  "p_dt_nasc_final": null,
+  "p_codigo_operacao_tipo": null,
+  "p_codigo_operacao": null,
+  "p_dt_operacao_tipo": null,
+  "p_dt_operacao_inicio": null,
+  "p_dt_operacao_final": null,
+  "p_tdca_cd_caixa": -1,
+  "p_cada_cd_caixa": null,
+  "p_tubo_dt_aa_orig": -1,
+  "p_tubo_cd_fa_orig": null,
+  "p_tubo_nr_se_orig": -1,
+  "p_tubo_qt_diam_coup": -1.0,
+  "p_tume_cd3_diam_coup": null,
+  "p_tubo_qt_espes_coup": -1.0,
+  "p_tume_cd4_espes_coup": null,
+  "p_tdca_cd_tp_extremi": -1,
+  "p_cada_cd_tp_extremi": null,
+  "p_cada_cd_sit_tubo": null,
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "TUBO_DT_AA": 23,
+      "TUBO_CD_FA": "T",
+      "TUBO_NR_SE": 22023,
+      "EMPR_CD_ATUAL": "COIN",
+      "CENTRO_CD_ATUAL": "CT10",
+      "CODIGO_INCLUSAO": "606228",
+      "DATA_INCLUSAO": "2023-03-10T11:56:54",
+      "CODIGO_ALTERACAO": "AUTINV",
+      "DATA_ALTERACAO": "2023-04-13T11:03:59",
+      "CODIGO_EXCLUSAO": null,
+      "DATA_EXCLUSAO": "0001-01-01T00:00:00",
+      "TUBO_DT_NASC": "2023-03-10T11:56:54",
+      "TUBO_QT_KG": 1745,
+      "TUBO_QT_MM_CO": 13450,
+      "TUBO_QT_DIAM": 0.0,
+      "TUME_CD1_DIAM": null,
+      "TUBO_QT_MM_ESPES": 0.0,
+      "TUME_CD2_ESPES": null,
+      "OLAR_PATIO": "PW",
+      "OLAR_QUADRA": 3,
+      "OLAR_LOTE": 1,
+      "TUBO_ORG_FABRIC": null,
+      "PALI_NR": 0,
+      "PALI_REV": 0,
+      "TDCA_CD_TP_UDT": 123,
+      "CADA_CD_TP_UDT": "T",
+      "TDCA_CD_SUBTIPO": 0,
+      "CADA_CD_SUBTIPO": null,
+      "TUBO_NR_TB_TERC": "20831",
+      "NCTU_CD": null,
+      "GCTU_CD": null,
+      "TUBO_ORDEM_FABRIC_TERC": null,
+      "DEPOSITO_CD_ATUAL": null,
+      "TUBO_DT_EMISSAO_NF": "2023-01-30T00:00:00",
+      "TUBO_NR_NF": 39255,
+      "TUBO_DT_RECEBE": "0001-01-01T00:00:00",
+      "TUBO_LOTE_SAP": null,
+      "COD_MATERIAL_SAP": null,
+      "PALI_NR_TERC": null,
+      "PALI_REV_TERC": null,
+      "CEQU_CD_TERC": null,
+      "CEQU_REV_TERC": null,
+      "CORR_CD_TERC": null,
+      "USIN_CD_TERC": null,
+      "TDCA_CD_CAIXA": 0,
+      "CADA_CD_CAIXA": null,
+      "TUBO_DT_AA_ORIG": 0,
+      "TUBO_CD_FA_ORIG": null,
+      "TUBO_NR_SE_ORIG": 0,
+      "TUBO_QT_DIAM_COUP": 0.0,
+      "TUME_CD3_DIAM_COUP": null,
+      "TUBO_QT_ESPES_COUP": 0.0,
+      "TUME_CD4_ESPES_COUP": null,
+      "TDCA_CD_TP_EXTREMI": 0,
+      "CADA_CD_TP_EXTREMI": null,
+      "QTD": 0.0,
+      "TDCA_CD_SIT_TUBO": 29,
+      "CADA_CD_SIT_TUBO": "PPE"
+    }
+  ]
+}. 
+[2023-06-18 10:06:43.931 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-18 10:06:44.278 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-18 10:06:44.279 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-18 10:06:44.280 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-18 10:06:44.281 -03:00  INF]  Hosting environment: Development
+[2023-06-18 10:06:44.281 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-18 10:06:45.499 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-18 10:06:45.684 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 187.0460ms
+[2023-06-18 10:06:45.687 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-18 10:06:45.692 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 4.6806ms
+[2023-06-18 10:06:46.063 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-18 10:06:46.098 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 34.2124ms
+[2023-06-18 10:06:46.160 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-18 10:06:46.266 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 106.3728ms
+[2023-06-18 10:06:52.191 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 1822
+[2023-06-18 10:06:52.431 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 10:06:52.449 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-18 10:06:55.278 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 022023",
+  "OrderName": "49901 09 001",
+  "Plant": "F",
+  "ProductType": "C",
+  "Thread": "CASIN",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": false,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251925,
+      "InfrSeq": 197393,
+      "QtyVerify": null,
+      "InResult": "O",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EXISTENCIA DE TAMPÃO",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251927,
+      "InfrSeq": 197394,
+      "QtyVerify": 3.0,
+      "InResult": "",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "INSPEÇÃO VISUAL - LUVA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "LEAAS",
+          "DitsDefectPos": 12,
+          "DitsDefectExt": 12,
+          "DitsDefectDescr": "Teste pulmão",
+          "DitsDefectProf": 12,
+          "Reason": "A",
+          "TypeSolder": "F",
+          "IntuNr": 251927
+        }
+      ]
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": {
+    "Code": "SAIF6",
+    "Courtyard": "ACEXCL",
+    "Court": 1,
+    "Part": 1.0
+  },
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2023-06-18 10:08:24.294 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-18 10:08:24.710 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-18 10:08:24.711 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-18 10:08:24.714 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-18 10:08:24.714 -03:00  INF]  Hosting environment: Development
+[2023-06-18 10:08:24.714 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-18 10:08:25.636 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-18 10:08:25.804 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 166.9951ms
+[2023-06-18 10:08:25.807 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-18 10:08:25.812 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 4.7827ms
+[2023-06-18 10:08:26.188 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-18 10:08:26.221 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 32.1337ms
+[2023-06-18 10:08:26.285 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-18 10:08:26.395 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 110.4705ms
+[2023-06-18 10:08:31.021 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 1822
+[2023-06-18 10:08:31.276 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 10:08:31.298 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-18 10:08:33.625 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 022023",
+  "OrderName": "49901 09 001",
+  "Plant": "F",
+  "ProductType": "C",
+  "Thread": "CASIN",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": false,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251925,
+      "InfrSeq": 197393,
+      "QtyVerify": null,
+      "InResult": "O",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EXISTENCIA DE TAMPÃO",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251927,
+      "InfrSeq": 197394,
+      "QtyVerify": 3.0,
+      "InResult": "",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "INSPEÇÃO VISUAL - LUVA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "LEAAS",
+          "DitsDefectPos": 12,
+          "DitsDefectExt": 12,
+          "DitsDefectDescr": "Teste pulmão",
+          "DitsDefectProf": 12,
+          "Reason": "A",
+          "TypeSolder": "F",
+          "IntuNr": 251927
+        }
+      ]
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": {
+    "Code": "SAIF6",
+    "Courtyard": "ACEXCL",
+    "Court": 1,
+    "Part": 1.0
+  },
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2023-06-18 10:09:05.660 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-06-18 10:09:10.229 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-18 10:09:16.927 -03:00  INF]  GetPIE -> PR_BUSCAR_DOC_PIE_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_tipr_cd": "CASIN",
+  "p_lopr_cd": "",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "LOTE": null,
+      "PIE_CD": "F-000001/22",
+      "PIE_CD_REV": 4,
+      "EMPR_CD": "COIN",
+      "FABR_CD": "F",
+      "TIPO_PIE": "PIE DA OBRA",
+      "LINK_PIE": "\\\\CFBPIAP2\\SISDATA\\PIE\\PIE-F\\PIE-23\\F00000122_4__1075_797_TENARIS_TN110HS.pdf",
+      "PIE_SEQ": 2403,
+      "APLI_NR_OBRA": "49901",
+      "APLI_NR_LINHA": "09",
+      "APLI_CT_ENTRE": "001"
+    }
+  ]
+}. 
+[2023-06-18 10:09:22.455 -03:00  INF]  RegisterTracking -> PR_BUSCAR_UDT_SRQ: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_empr_cd_atual": null,
+  "p_centro_cd_atual": null,
+  "p_deposito_cd_atual": null,
+  "p_tubo_qt_kg": -1,
+  "p_tubo_qt_mm_co": -1,
+  "p_tubo_qt_diam": -1.0,
+  "p_tume_cd1_diam": null,
+  "p_tubo_qt_mm_espes": -1.0,
+  "p_tume_cd2_espes": null,
+  "p_olar_patio": null,
+  "p_olar_quadra": -1,
+  "p_olar_lote": -1,
+  "p_tubo_org_fabric": null,
+  "p_pali_nr": -1.0,
+  "p_pali_rev": -1,
+  "p_tdca_cd_tp_udt": -1,
+  "p_cada_cd_tp_udt": null,
+  "p_tdca_cd_subtipo": -1,
+  "p_cada_cd_subtipo": null,
+  "p_tubo_nr_tb_terc": null,
+  "p_nctu_cd": null,
+  "p_gctu_cd": null,
+  "p_tubo_ordem_fabric_terc": null,
+  "p_dt_emissao_nf_inicio": null,
+  "p_dt_emissao_nf_final": null,
+  "p_tubo_nr_nf": -1,
+  "p_dt_recebe_inicio": null,
+  "p_dt_recebe_final": null,
+  "p_tubo_lote_sap": null,
+  "p_cod_material_sap": null,
+  "p_pali_nr_terc": null,
+  "p_pali_rev_terc": null,
+  "p_cequ_cd_terc": null,
+  "p_cequ_rev_terc": null,
+  "p_corr_cd_terc": null,
+  "p_usin_cd_terc": null,
+  "p_dt_nasc_inicio": null,
+  "p_dt_nasc_final": null,
+  "p_codigo_operacao_tipo": null,
+  "p_codigo_operacao": null,
+  "p_dt_operacao_tipo": null,
+  "p_dt_operacao_inicio": null,
+  "p_dt_operacao_final": null,
+  "p_tdca_cd_caixa": -1,
+  "p_cada_cd_caixa": null,
+  "p_tubo_dt_aa_orig": -1,
+  "p_tubo_cd_fa_orig": null,
+  "p_tubo_nr_se_orig": -1,
+  "p_tubo_qt_diam_coup": -1.0,
+  "p_tume_cd3_diam_coup": null,
+  "p_tubo_qt_espes_coup": -1.0,
+  "p_tume_cd4_espes_coup": null,
+  "p_tdca_cd_tp_extremi": -1,
+  "p_cada_cd_tp_extremi": null,
+  "p_cada_cd_sit_tubo": null,
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "TUBO_DT_AA": 23,
+      "TUBO_CD_FA": "T",
+      "TUBO_NR_SE": 22023,
+      "EMPR_CD_ATUAL": "COIN",
+      "CENTRO_CD_ATUAL": "CT10",
+      "CODIGO_INCLUSAO": "606228",
+      "DATA_INCLUSAO": "2023-03-10T11:56:54",
+      "CODIGO_ALTERACAO": "AUTINV",
+      "DATA_ALTERACAO": "2023-04-13T11:03:59",
+      "CODIGO_EXCLUSAO": null,
+      "DATA_EXCLUSAO": "0001-01-01T00:00:00",
+      "TUBO_DT_NASC": "2023-03-10T11:56:54",
+      "TUBO_QT_KG": 1745,
+      "TUBO_QT_MM_CO": 13450,
+      "TUBO_QT_DIAM": 0.0,
+      "TUME_CD1_DIAM": null,
+      "TUBO_QT_MM_ESPES": 0.0,
+      "TUME_CD2_ESPES": null,
+      "OLAR_PATIO": "PW",
+      "OLAR_QUADRA": 3,
+      "OLAR_LOTE": 1,
+      "TUBO_ORG_FABRIC": null,
+      "PALI_NR": 0,
+      "PALI_REV": 0,
+      "TDCA_CD_TP_UDT": 123,
+      "CADA_CD_TP_UDT": "T",
+      "TDCA_CD_SUBTIPO": 0,
+      "CADA_CD_SUBTIPO": null,
+      "TUBO_NR_TB_TERC": "20831",
+      "NCTU_CD": null,
+      "GCTU_CD": null,
+      "TUBO_ORDEM_FABRIC_TERC": null,
+      "DEPOSITO_CD_ATUAL": null,
+      "TUBO_DT_EMISSAO_NF": "2023-01-30T00:00:00",
+      "TUBO_NR_NF": 39255,
+      "TUBO_DT_RECEBE": "0001-01-01T00:00:00",
+      "TUBO_LOTE_SAP": null,
+      "COD_MATERIAL_SAP": null,
+      "PALI_NR_TERC": null,
+      "PALI_REV_TERC": null,
+      "CEQU_CD_TERC": null,
+      "CEQU_REV_TERC": null,
+      "CORR_CD_TERC": null,
+      "USIN_CD_TERC": null,
+      "TDCA_CD_CAIXA": 0,
+      "CADA_CD_CAIXA": null,
+      "TUBO_DT_AA_ORIG": 0,
+      "TUBO_CD_FA_ORIG": null,
+      "TUBO_NR_SE_ORIG": 0,
+      "TUBO_QT_DIAM_COUP": 0.0,
+      "TUME_CD3_DIAM_COUP": null,
+      "TUBO_QT_ESPES_COUP": 0.0,
+      "TUME_CD4_ESPES_COUP": null,
+      "TDCA_CD_TP_EXTREMI": 0,
+      "CADA_CD_TP_EXTREMI": null,
+      "QTD": 0.0,
+      "TDCA_CD_SIT_TUBO": 29,
+      "CADA_CD_SIT_TUBO": "PPE"
+    }
+  ]
+}. 
+[2023-06-18 10:11:01.065 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-18 10:11:01.343 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-18 10:11:01.343 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-18 10:11:01.344 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-18 10:11:01.344 -03:00  INF]  Hosting environment: Development
+[2023-06-18 10:11:01.344 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-18 10:11:02.417 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-18 10:11:02.580 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 163.6488ms
+[2023-06-18 10:11:02.583 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-18 10:11:02.588 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 5.1867ms
+[2023-06-18 10:11:02.962 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-18 10:11:02.996 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 34.7376ms
+[2023-06-18 10:11:03.056 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-18 10:11:03.160 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 103.9844ms
+[2023-06-18 10:11:42.772 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 1822
+[2023-06-18 10:11:43.011 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 10:11:43.034 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-18 10:11:45.456 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 022023",
+  "OrderName": "49901 09 001",
+  "Plant": "F",
+  "ProductType": "C",
+  "Thread": "CASIN",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": false,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251925,
+      "InfrSeq": 197393,
+      "QtyVerify": null,
+      "InResult": "O",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EXISTENCIA DE TAMPÃO",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251927,
+      "InfrSeq": 197394,
+      "QtyVerify": 3.0,
+      "InResult": "",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "INSPEÇÃO VISUAL - LUVA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "LEAAS",
+          "DitsDefectPos": 12,
+          "DitsDefectExt": 12,
+          "DitsDefectDescr": "Teste pulmão",
+          "DitsDefectProf": 12,
+          "Reason": "A",
+          "TypeSolder": "F",
+          "IntuNr": 251927
+        }
+      ]
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": {
+    "Code": "SAIF6",
+    "Courtyard": "ACEXCL",
+    "Court": 1,
+    "Part": 1.0
+  },
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2023-06-18 10:11:53.526 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-06-18 10:11:55.599 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-18 10:12:03.694 -03:00  INF]  GetPIE -> PR_BUSCAR_DOC_PIE_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_tipr_cd": "CASIN",
+  "p_lopr_cd": "",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "LOTE": null,
+      "PIE_CD": "F-000001/22",
+      "PIE_CD_REV": 4,
+      "EMPR_CD": "COIN",
+      "FABR_CD": "F",
+      "TIPO_PIE": "PIE DA OBRA",
+      "LINK_PIE": "\\\\CFBPIAP2\\SISDATA\\PIE\\PIE-F\\PIE-23\\F00000122_4__1075_797_TENARIS_TN110HS.pdf",
+      "PIE_SEQ": 2403,
+      "APLI_NR_OBRA": "49901",
+      "APLI_NR_LINHA": "09",
+      "APLI_CT_ENTRE": "001"
+    }
+  ]
+}. 
+[2023-06-18 10:12:08.311 -03:00  INF]  RegisterTracking -> PR_BUSCAR_UDT_SRQ: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_empr_cd_atual": null,
+  "p_centro_cd_atual": null,
+  "p_deposito_cd_atual": null,
+  "p_tubo_qt_kg": -1,
+  "p_tubo_qt_mm_co": -1,
+  "p_tubo_qt_diam": -1.0,
+  "p_tume_cd1_diam": null,
+  "p_tubo_qt_mm_espes": -1.0,
+  "p_tume_cd2_espes": null,
+  "p_olar_patio": null,
+  "p_olar_quadra": -1,
+  "p_olar_lote": -1,
+  "p_tubo_org_fabric": null,
+  "p_pali_nr": -1.0,
+  "p_pali_rev": -1,
+  "p_tdca_cd_tp_udt": -1,
+  "p_cada_cd_tp_udt": null,
+  "p_tdca_cd_subtipo": -1,
+  "p_cada_cd_subtipo": null,
+  "p_tubo_nr_tb_terc": null,
+  "p_nctu_cd": null,
+  "p_gctu_cd": null,
+  "p_tubo_ordem_fabric_terc": null,
+  "p_dt_emissao_nf_inicio": null,
+  "p_dt_emissao_nf_final": null,
+  "p_tubo_nr_nf": -1,
+  "p_dt_recebe_inicio": null,
+  "p_dt_recebe_final": null,
+  "p_tubo_lote_sap": null,
+  "p_cod_material_sap": null,
+  "p_pali_nr_terc": null,
+  "p_pali_rev_terc": null,
+  "p_cequ_cd_terc": null,
+  "p_cequ_rev_terc": null,
+  "p_corr_cd_terc": null,
+  "p_usin_cd_terc": null,
+  "p_dt_nasc_inicio": null,
+  "p_dt_nasc_final": null,
+  "p_codigo_operacao_tipo": null,
+  "p_codigo_operacao": null,
+  "p_dt_operacao_tipo": null,
+  "p_dt_operacao_inicio": null,
+  "p_dt_operacao_final": null,
+  "p_tdca_cd_caixa": -1,
+  "p_cada_cd_caixa": null,
+  "p_tubo_dt_aa_orig": -1,
+  "p_tubo_cd_fa_orig": null,
+  "p_tubo_nr_se_orig": -1,
+  "p_tubo_qt_diam_coup": -1.0,
+  "p_tume_cd3_diam_coup": null,
+  "p_tubo_qt_espes_coup": -1.0,
+  "p_tume_cd4_espes_coup": null,
+  "p_tdca_cd_tp_extremi": -1,
+  "p_cada_cd_tp_extremi": null,
+  "p_cada_cd_sit_tubo": null,
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "TUBO_DT_AA": 23,
+      "TUBO_CD_FA": "T",
+      "TUBO_NR_SE": 22023,
+      "EMPR_CD_ATUAL": "COIN",
+      "CENTRO_CD_ATUAL": "CT10",
+      "CODIGO_INCLUSAO": "606228",
+      "DATA_INCLUSAO": "2023-03-10T11:56:54",
+      "CODIGO_ALTERACAO": "AUTINV",
+      "DATA_ALTERACAO": "2023-04-13T11:03:59",
+      "CODIGO_EXCLUSAO": null,
+      "DATA_EXCLUSAO": "0001-01-01T00:00:00",
+      "TUBO_DT_NASC": "2023-03-10T11:56:54",
+      "TUBO_QT_KG": 1745,
+      "TUBO_QT_MM_CO": 13450,
+      "TUBO_QT_DIAM": 0.0,
+      "TUME_CD1_DIAM": null,
+      "TUBO_QT_MM_ESPES": 0.0,
+      "TUME_CD2_ESPES": null,
+      "OLAR_PATIO": "PW",
+      "OLAR_QUADRA": 3,
+      "OLAR_LOTE": 1,
+      "TUBO_ORG_FABRIC": null,
+      "PALI_NR": 0,
+      "PALI_REV": 0,
+      "TDCA_CD_TP_UDT": 123,
+      "CADA_CD_TP_UDT": "T",
+      "TDCA_CD_SUBTIPO": 0,
+      "CADA_CD_SUBTIPO": null,
+      "TUBO_NR_TB_TERC": "20831",
+      "NCTU_CD": null,
+      "GCTU_CD": null,
+      "TUBO_ORDEM_FABRIC_TERC": null,
+      "DEPOSITO_CD_ATUAL": null,
+      "TUBO_DT_EMISSAO_NF": "2023-01-30T00:00:00",
+      "TUBO_NR_NF": 39255,
+      "TUBO_DT_RECEBE": "0001-01-01T00:00:00",
+      "TUBO_LOTE_SAP": null,
+      "COD_MATERIAL_SAP": null,
+      "PALI_NR_TERC": null,
+      "PALI_REV_TERC": null,
+      "CEQU_CD_TERC": null,
+      "CEQU_REV_TERC": null,
+      "CORR_CD_TERC": null,
+      "USIN_CD_TERC": null,
+      "TDCA_CD_CAIXA": 0,
+      "CADA_CD_CAIXA": null,
+      "TUBO_DT_AA_ORIG": 0,
+      "TUBO_CD_FA_ORIG": null,
+      "TUBO_NR_SE_ORIG": 0,
+      "TUBO_QT_DIAM_COUP": 0.0,
+      "TUME_CD3_DIAM_COUP": null,
+      "TUBO_QT_ESPES_COUP": 0.0,
+      "TUME_CD4_ESPES_COUP": null,
+      "TDCA_CD_TP_EXTREMI": 0,
+      "CADA_CD_TP_EXTREMI": null,
+      "QTD": 0.0,
+      "TDCA_CD_SIT_TUBO": 29,
+      "CADA_CD_SIT_TUBO": "PPE"
+    }
+  ]
+}. 
+[2023-06-18 10:13:00.110 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-18 10:13:00.674 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-18 10:13:00.675 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-18 10:13:00.676 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-18 10:13:00.676 -03:00  INF]  Hosting environment: Development
+[2023-06-18 10:13:00.676 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-18 10:13:01.726 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-18 10:13:01.900 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 174.5062ms
+[2023-06-18 10:13:01.901 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-18 10:13:01.907 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 5.3869ms
+[2023-06-18 10:13:02.291 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-18 10:13:02.325 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 34.2957ms
+[2023-06-18 10:13:02.383 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-18 10:13:02.494 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 111.4974ms
+[2023-06-18 10:13:06.826 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 1822
+[2023-06-18 10:13:07.087 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 10:13:07.100 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-18 10:13:10.342 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 022023",
+  "OrderName": "49901 09 001",
+  "Plant": "F",
+  "ProductType": "C",
+  "Thread": "CASIN",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": false,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251925,
+      "InfrSeq": 197393,
+      "QtyVerify": null,
+      "InResult": "O",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EXISTENCIA DE TAMPÃO",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 10,
+      "InprSeq": 251927,
+      "InfrSeq": 197394,
+      "QtyVerify": 3.0,
+      "InResult": "",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "INSPEÇÃO VISUAL - LUVA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "LEAAS",
+          "DitsDefectPos": 12,
+          "DitsDefectExt": 12,
+          "DitsDefectDescr": "Teste pulmão",
+          "DitsDefectProf": 12,
+          "Reason": "A",
+          "TypeSolder": "F",
+          "IntuNr": 251927
+        }
+      ]
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": {
+    "Code": "SAIF6",
+    "Courtyard": "ACEXCL",
+    "Court": 1,
+    "Part": 1.0
+  },
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2023-06-18 10:13:16.695 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-06-18 10:13:17.624 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-18 10:13:24.522 -03:00  INF]  GetPIE -> PR_BUSCAR_DOC_PIE_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_tipr_cd": "CASIN",
+  "p_lopr_cd": "",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "LOTE": null,
+      "PIE_CD": "F-000001/22",
+      "PIE_CD_REV": 4,
+      "EMPR_CD": "COIN",
+      "FABR_CD": "F",
+      "TIPO_PIE": "PIE DA OBRA",
+      "LINK_PIE": "\\\\CFBPIAP2\\SISDATA\\PIE\\PIE-F\\PIE-23\\F00000122_4__1075_797_TENARIS_TN110HS.pdf",
+      "PIE_SEQ": 2403,
+      "APLI_NR_OBRA": "49901",
+      "APLI_NR_LINHA": "09",
+      "APLI_CT_ENTRE": "001"
+    }
+  ]
+}. 
+[2023-06-18 10:13:29.639 -03:00  INF]  RegisterTracking -> PR_BUSCAR_UDT_SRQ: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_empr_cd_atual": null,
+  "p_centro_cd_atual": null,
+  "p_deposito_cd_atual": null,
+  "p_tubo_qt_kg": -1,
+  "p_tubo_qt_mm_co": -1,
+  "p_tubo_qt_diam": -1.0,
+  "p_tume_cd1_diam": null,
+  "p_tubo_qt_mm_espes": -1.0,
+  "p_tume_cd2_espes": null,
+  "p_olar_patio": null,
+  "p_olar_quadra": -1,
+  "p_olar_lote": -1,
+  "p_tubo_org_fabric": null,
+  "p_pali_nr": -1.0,
+  "p_pali_rev": -1,
+  "p_tdca_cd_tp_udt": -1,
+  "p_cada_cd_tp_udt": null,
+  "p_tdca_cd_subtipo": -1,
+  "p_cada_cd_subtipo": null,
+  "p_tubo_nr_tb_terc": null,
+  "p_nctu_cd": null,
+  "p_gctu_cd": null,
+  "p_tubo_ordem_fabric_terc": null,
+  "p_dt_emissao_nf_inicio": null,
+  "p_dt_emissao_nf_final": null,
+  "p_tubo_nr_nf": -1,
+  "p_dt_recebe_inicio": null,
+  "p_dt_recebe_final": null,
+  "p_tubo_lote_sap": null,
+  "p_cod_material_sap": null,
+  "p_pali_nr_terc": null,
+  "p_pali_rev_terc": null,
+  "p_cequ_cd_terc": null,
+  "p_cequ_rev_terc": null,
+  "p_corr_cd_terc": null,
+  "p_usin_cd_terc": null,
+  "p_dt_nasc_inicio": null,
+  "p_dt_nasc_final": null,
+  "p_codigo_operacao_tipo": null,
+  "p_codigo_operacao": null,
+  "p_dt_operacao_tipo": null,
+  "p_dt_operacao_inicio": null,
+  "p_dt_operacao_final": null,
+  "p_tdca_cd_caixa": -1,
+  "p_cada_cd_caixa": null,
+  "p_tubo_dt_aa_orig": -1,
+  "p_tubo_cd_fa_orig": null,
+  "p_tubo_nr_se_orig": -1,
+  "p_tubo_qt_diam_coup": -1.0,
+  "p_tume_cd3_diam_coup": null,
+  "p_tubo_qt_espes_coup": -1.0,
+  "p_tume_cd4_espes_coup": null,
+  "p_tdca_cd_tp_extremi": -1,
+  "p_cada_cd_tp_extremi": null,
+  "p_cada_cd_sit_tubo": null,
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "TUBO_DT_AA": 23,
+      "TUBO_CD_FA": "T",
+      "TUBO_NR_SE": 22023,
+      "EMPR_CD_ATUAL": "COIN",
+      "CENTRO_CD_ATUAL": "CT10",
+      "CODIGO_INCLUSAO": "606228",
+      "DATA_INCLUSAO": "2023-03-10T11:56:54",
+      "CODIGO_ALTERACAO": "AUTINV",
+      "DATA_ALTERACAO": "2023-04-13T11:03:59",
+      "CODIGO_EXCLUSAO": null,
+      "DATA_EXCLUSAO": "0001-01-01T00:00:00",
+      "TUBO_DT_NASC": "2023-03-10T11:56:54",
+      "TUBO_QT_KG": 1745,
+      "TUBO_QT_MM_CO": 13450,
+      "TUBO_QT_DIAM": 0.0,
+      "TUME_CD1_DIAM": null,
+      "TUBO_QT_MM_ESPES": 0.0,
+      "TUME_CD2_ESPES": null,
+      "OLAR_PATIO": "PW",
+      "OLAR_QUADRA": 3,
+      "OLAR_LOTE": 1,
+      "TUBO_ORG_FABRIC": null,
+      "PALI_NR": 0,
+      "PALI_REV": 0,
+      "TDCA_CD_TP_UDT": 123,
+      "CADA_CD_TP_UDT": "T",
+      "TDCA_CD_SUBTIPO": 0,
+      "CADA_CD_SUBTIPO": null,
+      "TUBO_NR_TB_TERC": "20831",
+      "NCTU_CD": null,
+      "GCTU_CD": null,
+      "TUBO_ORDEM_FABRIC_TERC": null,
+      "DEPOSITO_CD_ATUAL": null,
+      "TUBO_DT_EMISSAO_NF": "2023-01-30T00:00:00",
+      "TUBO_NR_NF": 39255,
+      "TUBO_DT_RECEBE": "0001-01-01T00:00:00",
+      "TUBO_LOTE_SAP": null,
+      "COD_MATERIAL_SAP": null,
+      "PALI_NR_TERC": null,
+      "PALI_REV_TERC": null,
+      "CEQU_CD_TERC": null,
+      "CEQU_REV_TERC": null,
+      "CORR_CD_TERC": null,
+      "USIN_CD_TERC": null,
+      "TDCA_CD_CAIXA": 0,
+      "CADA_CD_CAIXA": null,
+      "TUBO_DT_AA_ORIG": 0,
+      "TUBO_CD_FA_ORIG": null,
+      "TUBO_NR_SE_ORIG": 0,
+      "TUBO_QT_DIAM_COUP": 0.0,
+      "TUME_CD3_DIAM_COUP": null,
+      "TUBO_QT_ESPES_COUP": 0.0,
+      "TUME_CD4_ESPES_COUP": null,
+      "TDCA_CD_TP_EXTREMI": 0,
+      "CADA_CD_TP_EXTREMI": null,
+      "QTD": 0.0,
+      "TDCA_CD_SIT_TUBO": 29,
+      "CADA_CD_SIT_TUBO": "PPE"
+    }
+  ]
+}. 
+[2023-06-18 13:26:15.401 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-18 13:26:15.786 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-18 13:26:15.786 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-18 13:26:15.787 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-18 13:26:15.787 -03:00  INF]  Hosting environment: Development
+[2023-06-18 13:26:15.787 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-18 13:26:16.780 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-18 13:26:16.961 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 181.2865ms
+[2023-06-18 13:26:16.964 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-18 13:26:16.970 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 6.1764ms
+[2023-06-18 13:26:17.389 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-18 13:26:17.431 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 42.4081ms
+[2023-06-18 13:26:17.492 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-18 13:26:17.602 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 109.9572ms
+[2023-06-18 13:26:36.048 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/login application/json 66
+[2023-06-18 13:26:36.654 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 13:26:36.671 -03:00  INF]  Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO] Login(Tenaris.Confab.Dopeless.Application.DTO.RequestUserDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2023-06-18 13:26:37.694 -03:00  INF]  Valida_Login: {
+  "Cod": 20000.0,
+  "Msg": "Gravação realizada com sucesso !"
+}. 
+[2023-06-18 13:26:38.020 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO'.
+[2023-06-18 13:26:38.037 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API) in 1361.3338ms
+[2023-06-18 13:26:38.038 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 13:26:38.038 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/login application/json 66 - 200 - application/json;+charset=utf-8 1990.3663ms
+[2023-06-18 13:26:42.118 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRoute/F/C/CASIN/49901 02 001 - -
+[2023-06-18 13:26:42.178 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRoute (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 13:26:42.182 -03:00  INF]  Route matched with {action = "GetRoute", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.GenericDTO] GetRoute(System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-06-18 13:26:52.168 -03:00  INF]  GetRoute -> PR_EXIBIR_ROTA_APLICACAO: {
+  "P_EMPR_CD": "COIN",
+  "P_FABR_CD": "F",
+  "P_CADA_CD_TP_FABRICA": "C",
+  "P_TIPR_CD": "CASIN",
+  "P_CADA_CD_SUPERFICIE": "N",
+  "P_APLI_NR_OBRA": "49901",
+  "P_APLI_NR_LINHA": "02",
+  "P_APLI_CT_ENTRE": "001",
+  "P_LOPR_CD": "",
+  "CursorResult": [
+    {
+      "ROPO_SEQ_ORDEM": 1,
+      "ROPO_IN_OBRIGATORIO": "S",
+      "POTR_CD": "ENTFB",
+      "POTR_NM": "ENTRADA  FÁBRICA / ENTRANCE FACTORY",
+      "SEL": 0.0
+    },
+    {
+      "ROPO_SEQ_ORDEM": 2,
+      "ROPO_IN_OBRIGATORIO": "S",
+      "POTR_CD": "TORQ",
+      "POTR_NM": "TORQUEADEIRA WETHERFOR",
+      "SEL": 0.0
+    },
+    {
+      "ROPO_SEQ_ORDEM": 3,
+      "ROPO_IN_OBRIGATORIO": "S",
+      "POTR_CD": "SAIFB",
+      "POTR_NM": "SAÍDA FÁBRICA / FACTORY OUTPUT",
+      "SEL": 0.0
+    }
+  ]
+}. 
+[2023-06-18 13:26:52.197 -03:00  INF]  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Tenaris.Confab.Dopeless.Application.DTO.GenericDTO, Tenaris.Confab.Dopeless.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[2023-06-18 13:26:52.199 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRoute (Tenaris.Confab.Dopeless.API) in 10017.1404ms
+[2023-06-18 13:26:52.200 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRoute (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 13:26:52.200 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetRoute/F/C/CASIN/49901 02 001 - - - 200 - application/json;+charset=utf-8 10082.6007ms
+[2023-06-18 13:27:42.116 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 194
+[2023-06-18 13:27:42.123 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 13:27:42.125 -03:00  INF]  Route matched with {action = "PieceReaded", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceReaded(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-18 13:28:07.814 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API) in 25687.8818ms
+[2023-06-18 13:28:07.815 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 13:28:07.863 -03:00  ERR]  An unhandled exception has occurred while executing the request.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at Tenaris.Confab.Dopeless.Application.Service.ApplicationServiceInOut.PieceReaded(String userCode, RequestPieceDTO pieceDto, Boolean& askForConfirmationReturn, Boolean& askForConfirmationMTE, Boolean& askForConfirmationPulmaoD, Boolean& askForConfirmationPulmaoG, List`1& accessories, List`1& inspections, List`1& notes, ErrorDTO& errorMessageDto) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Application\Service\ApplicationServiceInOut.cs:line 186
+   at Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded(RequestPieceDTO request) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API\Controllers\InOutController.cs:line 56
+   at lambda_method476(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|6_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2023-06-18 13:28:07.869 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 194 - 500 - text/plain;+charset=utf-8 25751.7147ms
+[2023-06-18 13:28:28.919 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 226
+[2023-06-18 13:28:28.922 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 13:28:28.923 -03:00  INF]  Route matched with {action = "PieceReaded", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceReaded(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-18 13:29:25.475 -03:00  ERR]  ConfirmPieceEntry -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 21662,
+  "p_apli_nr_obra": "49874",
+  "p_apli_nr_linha": "45",
+  "p_apli_ct_entre": "001"
+}. Tubo não pertence a aplicação informada.
+[2023-06-18 13:29:59.804 -03:00  ERR]  ConfirmPieceEntry -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 21662,
+  "p_apli_nr_obra": "49874",
+  "p_apli_nr_linha": "45",
+  "p_apli_ct_entre": "001"
+}. Tubo não pertence a aplicação informada.
+[2023-06-18 13:30:26.543 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49874",
+  "p_apli_nr_linha": "45",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-18 13:31:47.809 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-18 13:31:48.314 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-18 13:31:48.315 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-18 13:31:48.320 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-18 13:31:48.321 -03:00  INF]  Hosting environment: Development
+[2023-06-18 13:31:48.321 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-18 13:31:49.641 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-18 13:31:49.823 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 183.6142ms
+[2023-06-18 13:31:49.824 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-18 13:31:49.828 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 3.7985ms
+[2023-06-18 13:31:50.250 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-18 13:31:50.287 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 36.4336ms
+[2023-06-18 13:31:50.341 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-18 13:31:50.457 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 116.5047ms
+[2023-06-18 13:31:57.868 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 226
+[2023-06-18 13:31:58.126 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 13:31:58.143 -03:00  INF]  Route matched with {action = "PieceReaded", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceReaded(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-18 13:32:13.862 -03:00  ERR]  ConfirmPieceEntry -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 21662,
+  "p_apli_nr_obra": "49874",
+  "p_apli_nr_linha": "45",
+  "p_apli_ct_entre": "001"
+}. Tubo não pertence a aplicação informada.
+[2023-06-18 13:32:17.384 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49874",
+  "p_apli_nr_linha": "45",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-18 13:33:05.627 -03:00  INF]  CheckTrackingMTE -> PR_VERIFICA_PASSAGEM_COM_MTE: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49874",
+  "p_apli_nr_linha": "45",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 21662,
+  "p_ret_cod": 0.0,
+  "p_ret_msg": null
+}. 
+[2023-06-18 13:33:22.968 -03:00  ERR]  GetPIE -> PR_BUSCAR_DOC_PIE_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_tipr_cd": "CASIN",
+  "p_lopr_cd": "",
+  "p_apli_nr_obra": "49874",
+  "p_apli_nr_linha": "45",
+  "p_apli_ct_entre": "001",
+  "p_opcao_ret": 0.0,
+  "CursorResult": []
+}. Ocorreu um erro ao tentar buscar o PIE no SRQ.
+[2023-06-18 13:35:23.768 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-18 13:35:24.248 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-18 13:35:24.249 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-18 13:35:24.250 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-18 13:35:24.250 -03:00  INF]  Hosting environment: Development
+[2023-06-18 13:35:24.250 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-18 13:35:25.457 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-18 13:35:25.630 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 174.2762ms
+[2023-06-18 13:35:25.632 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-18 13:35:25.637 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 5.0525ms
+[2023-06-18 13:35:26.056 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-18 13:35:26.094 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 37.0650ms
+[2023-06-18 13:35:26.154 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-18 13:35:26.263 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 109.0910ms
+[2023-06-18 13:35:48.307 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 226
+[2023-06-18 13:35:48.572 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 13:35:48.585 -03:00  INF]  Route matched with {action = "PieceReaded", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceReaded(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-18 13:35:56.872 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-06-18 13:35:56.903 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-18 13:35:57.044 -03:00  ERR]  RegisterPulmao: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001"
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-20001: ERRO NA PROCEDURE PKG_CONTROLAR_TUBOS_PULMAO_SRQ.PR_APROVAR_TUBO_PULMAO, contacte o suporte! ORA-01403: dados não encontrados
+ORA-06512: em "SRQF1.PKG_CONTROLAR_TUBOS_PULMAO_SRQ", line 2163
+ORA-06512: em line 1
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\BaseRepository.cs:line 190
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1_ControlarTubosPulmaoRepository.PR_APROVAR_TUBO_PULMAO(AprovarTuboPulmaoModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1_ControlarTubosPulmaoRepository.cs:line 37
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1_BeneficiamentosService.CheckPulmao(DadosPadraoTuboModel dataPieceModel, RecuperarAplicXTuboModel application, OracleConnection dbConn, Boolean& askConfirmPulmaoD, Boolean& askConfirmPulmaoG, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1_BeneficiamentosService.cs:line 1556
+[2023-06-18 13:36:07.095 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-06-18 13:36:10.628 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-18 13:36:12.434 -03:00  ERR]  RegisterPulmao: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001"
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-20001: ERRO NA PROCEDURE PKG_CONTROLAR_TUBOS_PULMAO_SRQ.PR_APROVAR_TUBO_PULMAO, contacte o suporte! ORA-01403: dados não encontrados
+ORA-06512: em "SRQF1.PKG_CONTROLAR_TUBOS_PULMAO_SRQ", line 2163
+ORA-06512: em line 1
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\BaseRepository.cs:line 190
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1_ControlarTubosPulmaoRepository.PR_APROVAR_TUBO_PULMAO(AprovarTuboPulmaoModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1_ControlarTubosPulmaoRepository.cs:line 37
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1_BeneficiamentosService.CheckPulmao(DadosPadraoTuboModel dataPieceModel, RecuperarAplicXTuboModel application, OracleConnection dbConn, Boolean& askConfirmPulmaoD, Boolean& askConfirmPulmaoG, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1_BeneficiamentosService.cs:line 1556
+[2023-06-18 13:36:21.537 -03:00  INF]  CheckTrackingMTE -> PR_VERIFICA_PASSAGEM_COM_MTE: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_ret_cod": 0.0,
+  "p_ret_msg": null
+}. 
+[2023-06-18 13:36:27.073 -03:00  INF]  GetPIE -> PR_BUSCAR_DOC_PIE_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_tipr_cd": "CASIN",
+  "p_lopr_cd": "",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "LOTE": null,
+      "PIE_CD": "F-000001/22",
+      "PIE_CD_REV": 4,
+      "EMPR_CD": "COIN",
+      "FABR_CD": "F",
+      "TIPO_PIE": "PIE DA OBRA",
+      "LINK_PIE": "\\\\CFBPIAP2\\SISDATA\\PIE\\PIE-F\\PIE-23\\F00000122_4__1075_797_TENARIS_TN110HS.pdf",
+      "PIE_SEQ": 2403,
+      "APLI_NR_OBRA": "49901",
+      "APLI_NR_LINHA": "09",
+      "APLI_CT_ENTRE": "001"
+    }
+  ]
+}. 
+[2023-06-18 13:36:46.990 -03:00  INF]  GetInspections -> PR_CARREGAR_GRID_INSPECAO: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_potr_cd": "ENTFB",
+  "p_pie_cd": "F-000001/22",
+  "p_pie_cd_rev": 4,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "CursorResult": [],
+  "p_ret_cod": null,
+  "p_ret_msg": null
+}. 
+[2023-06-18 13:37:09.088 -03:00  INF]  GetNotes -> PR_RETORNA_OBS_UDT_DESTINO: {
+  "P_EMPR_CD": "COIN",
+  "P_FABR_CD": "F",
+  "P_CADA_CD_TP_FABRICA": "C",
+  "P_TIPR_CD": "CASIN",
+  "P_CADA_CD_SUPERFICIE": "N",
+  "P_POTR_CD": "ENTFB",
+  "P_TUBO_DT_AA": 23,
+  "P_TUBO_CD_FA": "T",
+  "P_TUBO_NR_SE": 22023,
+  "CursorResult": []
+}. 
+[2023-06-18 13:37:29.582 -03:00  ERR]  ConsistUDT -> PR_CONSISTIR_UDT_BENEF_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_tubo_qt_kg": null,
+  "p_tubo_qt_mm_co": null,
+  "p_tipo_acao": "VALIDAR",
+  "p_resposta_operador": 0.0,
+  "p_matricula_contorno": -1.0,
+  "p_senha_contorno": "",
+  "p_matricula_contorno_dimens": -1.0,
+  "p_senha_contorno_dimens": null,
+  "p_udt_dt_aa_principal": null,
+  "p_udt_cd_fa_principal": null,
+  "p_udt_nr_se_principal": null,
+  "p_erro_dimensional": null,
+  "p_ret_cod": -1.0,
+  "p_ret_msg": "UDT já foi beneficiado e faz parte de um aviso liberação na etapa atual - Não pode beneficiar novamente.",
+  "p_question": 0.0,
+  "p_numero_resposta": null
+}. UDT já foi beneficiado e faz parte de um aviso liberação na etapa atual - Não pode beneficiar novamente.
+[2023-06-18 13:37:29.607 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2023-06-18 13:37:29.661 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API) in 101063.3088ms
+[2023-06-18 13:37:29.662 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 13:37:29.662 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 226 - 400 - application/json;+charset=utf-8 101354.6878ms
+[2023-06-18 13:40:04.187 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 979
+[2023-06-18 13:40:04.191 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 13:40:04.192 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-18 13:40:06.902 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 021666",
+  "OrderName": "49901 02 001",
+  "Plant": "F",
+  "PlantType": "C",
+  "ProductType": "CASIN",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": false,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 7,
+      "InprSeq": 251925,
+      "InfrSeq": 197393,
+      "QtyVerify": 5.0,
+      "InResult": "",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EXISTENCIA DE TAMPÃO",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": null,
+      "Defects": null
+    },
+    {
+      "PieCd": "F-000004/23",
+      "PieCdRev": 7,
+      "InprSeq": 251927,
+      "InfrSeq": 197394,
+      "QtyVerify": 5.0,
+      "InResult": "",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "INSPEÇÃO VISUAL - LUVA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": null,
+      "Defects": null
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": null,
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2023-06-18 13:40:46.030 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 21666,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-06-18 13:40:50.712 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-18 13:40:56.587 -03:00  INF]  CheckNewInput -> PR_VERIFICA_NOVA_ENTRADA: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 21666,
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 0.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-18 13:41:04.701 -03:00  INF]  CheckTrackingMTE -> PR_VERIFICA_PASSAGEM_COM_MTE: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 21666,
+  "p_ret_cod": 0.0,
+  "p_ret_msg": null
+}. 
+[2023-06-18 13:41:34.047 -03:00  INF]  RegisterInspections -> PR_MANTER_H_INSP_EXEC_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 21666,
+  "p_pie_cd": "F-000004/23",
+  "p_pie_cd_rev": 7,
+  "p_inpr_seq": 251925.0,
+  "p_infr_seq": 197393.0,
+  "p_ietu_qt_verificada": 5.0,
+  "p_ietu_in_result": "",
+  "p_ignorar_valor": "",
+  "p_hiex_anexo": "",
+  "p_hiex_seq": 25496284.0,
+  "p_hiex_anexo_out": null
+}. 
+[2023-06-18 13:41:59.101 -03:00  INF]  RegisterInspections -> PR_MANTER_H_INSP_EXEC_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 21666,
+  "p_pie_cd": "F-000004/23",
+  "p_pie_cd_rev": 7,
+  "p_inpr_seq": 251927.0,
+  "p_infr_seq": 197394.0,
+  "p_ietu_qt_verificada": 5.0,
+  "p_ietu_in_result": "",
+  "p_ignorar_valor": "",
+  "p_hiex_anexo": "",
+  "p_hiex_seq": 25496285.0,
+  "p_hiex_anexo_out": null
+}. 
+[2023-06-18 13:42:02.004 -03:00  INF]  GetPIE -> PR_BUSCAR_DOC_PIE_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_tipr_cd": "CASIN",
+  "p_lopr_cd": "",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "LOTE": null,
+      "PIE_CD": "F-000004/23",
+      "PIE_CD_REV": 10,
+      "EMPR_CD": "COIN",
+      "FABR_CD": "F",
+      "TIPO_PIE": "PIE DA OBRA",
+      "LINK_PIE": "F00000423_4__11875_759_TENARIS_TN110HS.pdf",
+      "PIE_SEQ": 2738,
+      "APLI_NR_OBRA": "49901",
+      "APLI_NR_LINHA": "02",
+      "APLI_CT_ENTRE": "001"
+    }
+  ]
+}. 
+[2023-06-18 13:42:02.245 -03:00  INF]  RegisterTracking -> PR_BUSCAR_UDT_SRQ: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 21666,
+  "p_empr_cd_atual": null,
+  "p_centro_cd_atual": null,
+  "p_deposito_cd_atual": null,
+  "p_tubo_qt_kg": -1,
+  "p_tubo_qt_mm_co": -1,
+  "p_tubo_qt_diam": -1.0,
+  "p_tume_cd1_diam": null,
+  "p_tubo_qt_mm_espes": -1.0,
+  "p_tume_cd2_espes": null,
+  "p_olar_patio": null,
+  "p_olar_quadra": -1,
+  "p_olar_lote": -1,
+  "p_tubo_org_fabric": null,
+  "p_pali_nr": -1.0,
+  "p_pali_rev": -1,
+  "p_tdca_cd_tp_udt": -1,
+  "p_cada_cd_tp_udt": null,
+  "p_tdca_cd_subtipo": -1,
+  "p_cada_cd_subtipo": null,
+  "p_tubo_nr_tb_terc": null,
+  "p_nctu_cd": null,
+  "p_gctu_cd": null,
+  "p_tubo_ordem_fabric_terc": null,
+  "p_dt_emissao_nf_inicio": null,
+  "p_dt_emissao_nf_final": null,
+  "p_tubo_nr_nf": -1,
+  "p_dt_recebe_inicio": null,
+  "p_dt_recebe_final": null,
+  "p_tubo_lote_sap": null,
+  "p_cod_material_sap": null,
+  "p_pali_nr_terc": null,
+  "p_pali_rev_terc": null,
+  "p_cequ_cd_terc": null,
+  "p_cequ_rev_terc": null,
+  "p_corr_cd_terc": null,
+  "p_usin_cd_terc": null,
+  "p_dt_nasc_inicio": null,
+  "p_dt_nasc_final": null,
+  "p_codigo_operacao_tipo": null,
+  "p_codigo_operacao": null,
+  "p_dt_operacao_tipo": null,
+  "p_dt_operacao_inicio": null,
+  "p_dt_operacao_final": null,
+  "p_tdca_cd_caixa": -1,
+  "p_cada_cd_caixa": null,
+  "p_tubo_dt_aa_orig": -1,
+  "p_tubo_cd_fa_orig": null,
+  "p_tubo_nr_se_orig": -1,
+  "p_tubo_qt_diam_coup": -1.0,
+  "p_tume_cd3_diam_coup": null,
+  "p_tubo_qt_espes_coup": -1.0,
+  "p_tume_cd4_espes_coup": null,
+  "p_tdca_cd_tp_extremi": -1,
+  "p_cada_cd_tp_extremi": null,
+  "p_cada_cd_sit_tubo": null,
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "TUBO_DT_AA": 23,
+      "TUBO_CD_FA": "T",
+      "TUBO_NR_SE": 21666,
+      "EMPR_CD_ATUAL": "COIN",
+      "CENTRO_CD_ATUAL": "CT10",
+      "CODIGO_INCLUSAO": "593253",
+      "DATA_INCLUSAO": "2023-03-09T10:04:59",
+      "CODIGO_ALTERACAO": "2000",
+      "DATA_ALTERACAO": "2023-06-02T20:03:05",
+      "CODIGO_EXCLUSAO": null,
+      "DATA_EXCLUSAO": "0001-01-01T00:00:00",
+      "TUBO_DT_NASC": "2023-03-09T10:04:59",
+      "TUBO_QT_KG": 1805,
+      "TUBO_QT_MM_CO": 13080,
+      "TUBO_QT_DIAM": 0.0,
+      "TUME_CD1_DIAM": null,
+      "TUBO_QT_MM_ESPES": 0.0,
+      "TUME_CD2_ESPES": null,
+      "OLAR_PATIO": "PW",
+      "OLAR_QUADRA": 99,
+      "OLAR_LOTE": 999,
+      "TUBO_ORG_FABRIC": null,
+      "PALI_NR": 0,
+      "PALI_REV": 0,
+      "TDCA_CD_TP_UDT": 123,
+      "CADA_CD_TP_UDT": "T",
+      "TDCA_CD_SUBTIPO": 0,
+      "CADA_CD_SUBTIPO": null,
+      "TUBO_NR_TB_TERC": "10645",
+      "NCTU_CD": null,
+      "GCTU_CD": null,
+      "TUBO_ORDEM_FABRIC_TERC": null,
+      "DEPOSITO_CD_ATUAL": null,
+      "TUBO_DT_EMISSAO_NF": "2023-01-30T00:00:00",
+      "TUBO_NR_NF": 39255,
+      "TUBO_DT_RECEBE": "0001-01-01T00:00:00",
+      "TUBO_LOTE_SAP": null,
+      "COD_MATERIAL_SAP": null,
+      "PALI_NR_TERC": null,
+      "PALI_REV_TERC": null,
+      "CEQU_CD_TERC": null,
+      "CEQU_REV_TERC": null,
+      "CORR_CD_TERC": null,
+      "USIN_CD_TERC": null,
+      "TDCA_CD_CAIXA": 0,
+      "CADA_CD_CAIXA": null,
+      "TUBO_DT_AA_ORIG": 0,
+      "TUBO_CD_FA_ORIG": null,
+      "TUBO_NR_SE_ORIG": 0,
+      "TUBO_QT_DIAM_COUP": 0.0,
+      "TUME_CD3_DIAM_COUP": null,
+      "TUBO_QT_ESPES_COUP": 0.0,
+      "TUME_CD4_ESPES_COUP": null,
+      "TDCA_CD_TP_EXTREMI": 0,
+      "CADA_CD_TP_EXTREMI": null,
+      "QTD": 0.0,
+      "TDCA_CD_SIT_TUBO": 29,
+      "CADA_CD_SIT_TUBO": "EB"
+    }
+  ]
+}. 
+[2023-06-18 13:42:02.905 -03:00  INF]  RegisterTracking -> REGISTRAR_PASSAGEM_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 21666,
+  "p_tubo_qt_kg": 1805,
+  "p_tubo_qt_mm_co": 13080,
+  "p_status_udt": "LIDFP",
+  "p_tipo_acao": "EN",
+  "p_resposta_operador": null,
+  "p_matricula_contorno": null,
+  "p_senha_contorno": null,
+  "p_motivo_contorno": null,
+  "p_matricula_contorno_dimens": null,
+  "p_senha_contorno_dimens": null,
+  "p_motivo_contorno_dimens": null,
+  "p_udt_dt_aa_principal": null,
+  "p_udt_cd_fa_principal": null,
+  "p_udt_nr_se_principal": null,
+  "p_data_aplicacao_benef": null,
+  "p_olar_patio": null,
+  "p_olar_quadra": null,
+  "p_olar_lote": null,
+  "p_subitem": null,
+  "p_observacao": null,
+  "p_codigo_maquina": null,
+  "p_acao": null,
+  "p_lipo_id": 0.0,
+  "p_lpac_id": null,
+  "p_lpac_ponta": null,
+  "p_cada_cd_tp_acessorio": null,
+  "p_cada_cd_sub_tp_acessorio": null,
+  "p_quso_te_sinete": null,
+  "p_eps_cd": null,
+  "p_eps_rev": null,
+  "p_quso_te_sinete_ponteamento": null,
+  "p_diametro": null,
+  "p_espessura": null,
+  "p_extremidade": null,
+  "p_grau": null,
+  "p_lpac_id_gerado": null,
+  "p_retorno": null
+}. 
+[2023-06-18 13:42:17.335 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2023-06-18 13:42:17.337 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API) in 133143.6776ms
+[2023-06-18 13:42:17.339 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-18 13:42:17.340 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 979 - 200 - application/json;+charset=utf-8 133152.5828ms

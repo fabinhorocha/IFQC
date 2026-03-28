@@ -1,0 +1,402 @@
+[2024-01-04 21:26:52.158 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-01-04 21:26:52.617 -03:00  INF]  Now listening on: https://localhost:5001
+[2024-01-04 21:26:52.618 -03:00  INF]  Now listening on: http://localhost:5000
+[2024-01-04 21:26:52.619 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2024-01-04 21:26:52.619 -03:00  INF]  Hosting environment: Development
+[2024-01-04 21:26:52.619 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2024-01-04 21:26:54.346 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2024-01-04 21:26:54.563 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2024-01-04 21:26:54.563 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2024-01-04 21:26:54.578 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 232.3866ms
+[2024-01-04 21:26:54.581 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12386 application/javascript;+charset=utf-8 19.0999ms
+[2024-01-04 21:26:54.601 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 38.6514ms
+[2024-01-04 21:26:54.662 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2024-01-04 21:26:54.775 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 112.7983ms
+[2024-01-04 21:27:03.523 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/login application/json 66
+[2024-01-04 21:27:04.117 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2024-01-04 21:27:04.127 -03:00  INF]  Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO] Login(Tenaris.Confab.Dopeless.Application.DTO.RequestUserDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2024-01-04 21:27:05.041 -03:00  INF]  Valida_Login: {
+  "Cod": 20000.0,
+  "Msg": "Gravação realizada com sucesso !"
+}. 
+[2024-01-04 21:27:05.307 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO'.
+[2024-01-04 21:27:05.318 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API) in 1189.0277ms
+[2024-01-04 21:27:05.319 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2024-01-04 21:27:05.320 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/login application/json 66 - 200 - application/json;+charset=utf-8 1796.4282ms
+[2024-01-04 21:28:05.365 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 197
+[2024-01-04 21:28:05.400 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2024-01-04 21:28:05.402 -03:00  INF]  Route matched with {action = "PieceReaded", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceReaded(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2024-01-04 21:28:27.105 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API) in 21703.2164ms
+[2024-01-04 21:28:27.109 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2024-01-04 21:28:27.150 -03:00  ERR]  An unhandled exception has occurred while executing the request.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at Tenaris.Confab.Dopeless.Application.Service.ApplicationServiceInOut.PieceReaded(String userCode, RequestPieceDTO pieceDto, Boolean& askForConfirmationReturn, Boolean& askForConfirmationMTE, Boolean& askForConfirmationPulmaoD, Boolean& askForConfirmationPulmaoG, List`1& accessories, List`1& inspections, List`1& notes, List`1& consumables, ErrorDTO& errorMessageDto) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Application\Service\ApplicationServiceInOut.cs:line 202
+   at Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded(RequestPieceDTO request) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API\Controllers\InOutController.cs:line 57
+   at lambda_method457(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|6_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2024-01-04 21:28:27.154 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 197 - 500 - text/plain;+charset=utf-8 21789.4395ms
+[2024-01-04 21:28:41.807 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 229
+[2024-01-04 21:28:41.813 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2024-01-04 21:28:41.813 -03:00  INF]  Route matched with {action = "PieceReaded", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceReaded(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2024-01-04 21:28:52.153 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 28432,
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001"
+}. 
+[2024-01-04 21:28:53.237 -03:00  ERR]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": null,
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "SAIFB",
+  "p_ret_cod": 0.0,
+  "p_ret_msg": "A Fabrica, Tipo de Beneficiamento e Posto de Trabalho selecionados não se encontram na rota de fabricação."
+}. A Fabrica, Tipo de Beneficiamento e Posto de Trabalho selecionados não se encontram na rota de fabricação.
+[2024-01-04 21:28:56.931 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2024-01-04 21:28:56.957 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API) in 15143.1964ms
+[2024-01-04 21:28:56.957 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2024-01-04 21:28:56.957 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 229 - 400 - application/json;+charset=utf-8 15151.1249ms
+[2024-01-04 21:29:46.387 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 229
+[2024-01-04 21:29:46.388 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2024-01-04 21:29:46.388 -03:00  INF]  Route matched with {action = "PieceReaded", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceReaded(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2024-01-04 21:29:52.403 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 28432,
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001"
+}. 
+[2024-01-04 21:30:13.722 -03:00  ERR]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": null,
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "SAIFB",
+  "p_ret_cod": 0.0,
+  "p_ret_msg": "A Fabrica, Tipo de Beneficiamento e Posto de Trabalho selecionados não se encontram na rota de fabricação."
+}. A Fabrica, Tipo de Beneficiamento e Posto de Trabalho selecionados não se encontram na rota de fabricação.
+[2024-01-04 21:30:13.741 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2024-01-04 21:30:13.741 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API) in 27353.2241ms
+[2024-01-04 21:30:13.741 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2024-01-04 21:30:13.741 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 229 - 400 - application/json;+charset=utf-8 27354.2911ms
+[2024-01-04 21:30:28.592 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 248
+[2024-01-04 21:30:28.596 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2024-01-04 21:30:28.596 -03:00  INF]  Route matched with {action = "PieceReaded", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceReaded(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2024-01-04 21:30:34.401 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 28432,
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001"
+}. 
+[2024-01-04 21:30:35.040 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "SAIFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2024-01-04 21:30:37.439 -03:00  INF]  CheckTrackingMTE -> PR_VERIFICA_PASSAGEM_COM_MTE: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "SAIFB",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 28432,
+  "p_ret_cod": 0.0,
+  "p_ret_msg": null
+}. 
+[2024-01-04 21:30:40.035 -03:00  INF]  GetPIE -> PR_BUSCAR_DOC_PIE_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_tipr_cd": "DOPEL",
+  "p_lopr_cd": "",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "LOTE": null,
+      "PIE_CD": "LU-000001/23",
+      "PIE_CD_REV": 1,
+      "EMPR_CD": "COIN",
+      "FABR_CD": "LU",
+      "TIPO_PIE": "PIE DA OBRA",
+      "LINK_PIE": null,
+      "PIE_SEQ": 3037,
+      "APLI_NR_OBRA": "49978",
+      "APLI_NR_LINHA": "29",
+      "APLI_CT_ENTRE": "001"
+    }
+  ]
+}. 
+[2024-01-04 21:30:40.195 -03:00  INF]  GetInspections -> PR_CARREGAR_GRID_INSPECAO: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "SAIFB",
+  "p_pie_cd": "LU-000001/23",
+  "p_pie_cd_rev": 1,
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 28432,
+  "CursorResult": [
+    {
+      "tmpi_seq": 969121,
+      "empr_cd": "COIN",
+      "fabr_cd": "LU",
+      "tdca_cd_tp_fabrica": 97,
+      "cada_cd_tp_fabrica": "DOP",
+      "tipr_cd": "DOPEL",
+      "tdca_cd_superficie": 96,
+      "cada_cd_superficie": "E",
+      "potr_cd": "SAIFB",
+      "pie_cd": "LU-000001/23",
+      "pie_cd_rev": 1,
+      "inpr_seq": 275956,
+      "pie_seq": 3037,
+      "intu_cd": 1726,
+      "intu_nr_old_fabrica": null,
+      "inpr_descr": "INSPEÇÃO VISUAL - DOPELESS",
+      "tdca_cd_tp_insp": 169,
+      "cada_cd_tp_insp": "VER",
+      "inpr_reg_instr": "N",
+      "inpr_nok_posto_valida": null,
+      "tume_cd": null,
+      "inpr_qt_nominal": null,
+      "inpr_qt_min": null,
+      "inpr_qt_max": null,
+      "inpr_qt_media": null,
+      "inpr_regra_inspecao": null,
+      "inpr_nota": null,
+      "infr_seq": 217162,
+      "infr_para_toda_peca": "S",
+      "infr_obrigatoria_pelo_usuario": "N",
+      "infr_obriga_preenchimento": "N",
+      "tdca_cd_tp_freq": 160,
+      "cada_cd_tp_freq": "100",
+      "infr_qt_insp": 1,
+      "infr_qt_frequencia": 1,
+      "infr_qt_desloc": 0,
+      "potr_cd_controle": "SAIFB",
+      "intu_in_posto": null,
+      "codigo_inclusao": "2000",
+      "data_inclusao": "2023-11-01T10:52:07",
+      "codigo_alteracao": "2000",
+      "data_alteracao": "2024-01-04T21:30:41",
+      "codigo_exec_insp": null,
+      "tdca_cd_tp_consumivel": 0,
+      "cada_cd_tp_consumivel": null,
+      "sqfi_seq": 0,
+      "cada_cd_tp_udt": "T",
+      "cada_cd_subtipo": "T",
+      "libera_insp_freq": null,
+      "flag_nao_retira": 0
+    }
+  ],
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "Obrigatório"
+}. 
+[2024-01-04 21:30:42.658 -03:00  INF]  GetNotes -> PR_RETORNA_OBS_UDT_DESTINO: {
+  "P_EMPR_CD": "COIN",
+  "P_FABR_CD": "LU",
+  "P_CADA_CD_TP_FABRICA": "DOP",
+  "P_TIPR_CD": "DOPEL",
+  "P_CADA_CD_SUPERFICIE": "E",
+  "P_POTR_CD": "SAIFB",
+  "P_TUBO_DT_AA": 23,
+  "P_TUBO_CD_FA": "T",
+  "P_TUBO_NR_SE": 28432,
+  "CursorResult": []
+}. 
+[2024-01-04 21:30:44.907 -03:00  INF]  ConsistUDT -> PR_CONSISTIR_UDT_BENEF_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "SAIFB",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 28432,
+  "p_tubo_qt_kg": null,
+  "p_tubo_qt_mm_co": null,
+  "p_tipo_acao": "VALIDAR",
+  "p_resposta_operador": 0.0,
+  "p_matricula_contorno": -1.0,
+  "p_senha_contorno": "",
+  "p_matricula_contorno_dimens": -1.0,
+  "p_senha_contorno_dimens": null,
+  "p_udt_dt_aa_principal": null,
+  "p_udt_cd_fa_principal": null,
+  "p_udt_nr_se_principal": null,
+  "p_erro_dimensional": null,
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK",
+  "p_question": 0.0,
+  "p_numero_resposta": null
+}. 
+[2024-01-04 21:30:48.540 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2024-01-04 21:30:48.551 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API) in 19954.0928ms
+[2024-01-04 21:30:48.551 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2024-01-04 21:30:48.551 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 248 - 200 - application/json;+charset=utf-8 19958.7315ms
+[2024-01-04 22:46:39.927 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/inspection/GetTool/1000 - -
+[2024-01-04 22:46:39.932 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetTool (Tenaris.Confab.Dopeless.API)'
+[2024-01-04 22:46:39.934 -03:00  INF]  Route matched with {action = "GetTool", controller = "Inspection"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ToolDTO] GetTool(System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.InspectionController (Tenaris.Confab.Dopeless.API).
+[2024-01-04 22:46:40.054 -03:00  INF]  GetTool -> PR_RECUPERAR_DADOS_INSTRUMENTO: {
+  "p_cd_instrum": "1000",
+  "p_empr_cd": "COIN",
+  "p_descr_instrum": "MAQUINA DE MICRO DUREZA VICKERS (VENCE EM: 30/03/2022)",
+  "p_dt_prox_calib": "30/03/2024 00:00:00"
+}. 
+[2024-01-04 22:46:40.063 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ToolDTO'.
+[2024-01-04 22:46:40.069 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetTool (Tenaris.Confab.Dopeless.API) in 134.4264ms
+[2024-01-04 22:46:40.069 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetTool (Tenaris.Confab.Dopeless.API)'
+[2024-01-04 22:46:40.069 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/inspection/GetTool/1000 - - - 200 - application/json;+charset=utf-8 142.4480ms
+[2024-01-04 22:46:45.094 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/inspection/GetTool/100 - -
+[2024-01-04 22:46:45.097 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetTool (Tenaris.Confab.Dopeless.API)'
+[2024-01-04 22:46:45.098 -03:00  INF]  Route matched with {action = "GetTool", controller = "Inspection"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ToolDTO] GetTool(System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.InspectionController (Tenaris.Confab.Dopeless.API).
+[2024-01-04 22:46:45.253 -03:00  ERR]  GetTool: {
+  "p_cd_instrum": "100",
+  "p_empr_cd": "COIN",
+  "p_descr_instrum": null,
+  "p_dt_prox_calib": null
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-20001: INSTRUMENTO INEXISTENTEORA-01403: dados não encontrados
+ORA-06512: em "SRQF1.PR_RECUPERAR_DADOS_INSTRUMENTO", line 65
+ORA-06512: em line 1
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\BaseRepository.cs:line 190
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1Repository.PR_RECUPERAR_DADOS_INSTRUMENTO(RecuperarDadosInstrumentoModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1Repository.cs:line 92
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1Service.GetTool(RecuperarDadosInstrumentoModel recuperarDadosInstrumentoModel, OracleConnection dbConn, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1Service.cs:line 104
+[2024-01-04 22:46:45.261 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ToolDTO'.
+[2024-01-04 22:46:45.263 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetTool (Tenaris.Confab.Dopeless.API) in 165.2633ms
+[2024-01-04 22:46:45.263 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetTool (Tenaris.Confab.Dopeless.API)'
+[2024-01-04 22:46:45.263 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/inspection/GetTool/100 - - - 400 - application/json;+charset=utf-8 169.4820ms
+[2024-01-04 22:47:38.954 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/inspection/GetTool/100 - -
+[2024-01-04 22:47:38.955 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetTool (Tenaris.Confab.Dopeless.API)'
+[2024-01-04 22:47:38.955 -03:00  INF]  Route matched with {action = "GetTool", controller = "Inspection"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ToolDTO] GetTool(System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.InspectionController (Tenaris.Confab.Dopeless.API).
+[2024-01-04 22:50:25.014 -03:00  ERR]  GetTool: {
+  "p_cd_instrum": "100",
+  "p_empr_cd": "COIN",
+  "p_descr_instrum": null,
+  "p_dt_prox_calib": null
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-20001: INSTRUMENTO INEXISTENTEORA-01403: dados não encontrados
+ORA-06512: em "SRQF1.PR_RECUPERAR_DADOS_INSTRUMENTO", line 65
+ORA-06512: em line 1
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\BaseRepository.cs:line 190
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1Repository.PR_RECUPERAR_DADOS_INSTRUMENTO(RecuperarDadosInstrumentoModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1Repository.cs:line 92
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1Service.GetTool(RecuperarDadosInstrumentoModel recuperarDadosInstrumentoModel, OracleConnection dbConn, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1Service.cs:line 104
+[2024-01-04 22:50:25.023 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ToolDTO'.
+[2024-01-04 22:50:25.024 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetTool (Tenaris.Confab.Dopeless.API) in 166068.5872ms
+[2024-01-04 22:50:25.024 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetTool (Tenaris.Confab.Dopeless.API)'
+[2024-01-04 22:50:25.025 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/inspection/GetTool/100 - - - 400 - application/json;+charset=utf-8 166070.9815ms
+[2024-01-04 22:50:28.095 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/inspection/GetTool/100 - -
+[2024-01-04 22:50:28.118 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetTool (Tenaris.Confab.Dopeless.API)'
+[2024-01-04 22:50:28.119 -03:00  INF]  Route matched with {action = "GetTool", controller = "Inspection"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ToolDTO] GetTool(System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.InspectionController (Tenaris.Confab.Dopeless.API).
+[2024-01-04 22:50:39.818 -03:00  ERR]  GetTool: {
+  "p_cd_instrum": "100",
+  "p_empr_cd": "COIN",
+  "p_descr_instrum": null,
+  "p_dt_prox_calib": null
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-20001: INSTRUMENTO INEXISTENTEORA-01403: dados não encontrados
+ORA-06512: em "SRQF1.PR_RECUPERAR_DADOS_INSTRUMENTO", line 65
+ORA-06512: em line 1
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\BaseRepository.cs:line 190
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1Repository.PR_RECUPERAR_DADOS_INSTRUMENTO(RecuperarDadosInstrumentoModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1Repository.cs:line 92
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1Service.GetTool(RecuperarDadosInstrumentoModel recuperarDadosInstrumentoModel, OracleConnection dbConn, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1Service.cs:line 104
+[2024-01-04 22:50:39.826 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ToolDTO'.
+[2024-01-04 22:50:39.827 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetTool (Tenaris.Confab.Dopeless.API) in 11708.1551ms
+[2024-01-04 22:50:39.827 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetTool (Tenaris.Confab.Dopeless.API)'
+[2024-01-04 22:50:39.827 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/inspection/GetTool/100 - - - 400 - application/json;+charset=utf-8 11731.9350ms
+[2024-01-04 22:50:42.433 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/inspection/GetTool/100 - -
+[2024-01-04 22:50:42.434 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetTool (Tenaris.Confab.Dopeless.API)'
+[2024-01-04 22:50:42.434 -03:00  INF]  Route matched with {action = "GetTool", controller = "Inspection"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ToolDTO] GetTool(System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.InspectionController (Tenaris.Confab.Dopeless.API).
+[2024-01-04 22:51:20.298 -03:00  ERR]  GetTool: {
+  "p_cd_instrum": "100",
+  "p_empr_cd": "COIN",
+  "p_descr_instrum": null,
+  "p_dt_prox_calib": null
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-20001: INSTRUMENTO INEXISTENTEORA-01403: dados não encontrados
+ORA-06512: em "SRQF1.PR_RECUPERAR_DADOS_INSTRUMENTO", line 65
+ORA-06512: em line 1
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor)
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1Repository.PR_RECUPERAR_DADOS_INSTRUMENTO(RecuperarDadosInstrumentoModel model, OracleConnection dbConn)
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1Service.GetTool(RecuperarDadosInstrumentoModel recuperarDadosInstrumentoModel, OracleConnection dbConn, Error& errorMessage)
+[2024-01-04 22:51:20.343 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ToolDTO'.
+[2024-01-04 22:51:20.344 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetTool (Tenaris.Confab.Dopeless.API) in 37909.8305ms
+[2024-01-04 22:51:20.344 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetTool (Tenaris.Confab.Dopeless.API)'
+[2024-01-04 22:51:20.399 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/inspection/GetTool/100 - - - 400 - application/json;+charset=utf-8 37911.8018ms
+[2024-01-04 22:51:21.331 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2024-01-04 22:51:21.357 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 26.2514ms
+[2024-01-04 22:51:21.364 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2024-01-04 22:51:21.364 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12386 application/javascript;+charset=utf-8 0.8476ms
+[2024-01-04 22:51:21.374 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2024-01-04 22:51:21.389 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 14.7944ms
+[2024-01-04 22:51:21.465 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2024-01-04 22:51:21.487 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 21.5436ms

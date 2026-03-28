@@ -1,0 +1,128 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\Users\\fabin\\Documents\\Projetos\\Dopeless\\Tenaris.Confab.Dopeless.Repositories\\Tenaris.Confab.Dopeless.Repositories.csproj": {}
+  },
+  "projects": {
+    "D:\\Users\\fabin\\Documents\\Projetos\\Dopeless\\Tenaris.Confab.Dopeless.Domain\\Tenaris.Confab.Dopeless.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Users\\fabin\\Documents\\Projetos\\Dopeless\\Tenaris.Confab.Dopeless.Domain\\Tenaris.Confab.Dopeless.Domain.csproj",
+        "projectName": "Tenaris.Confab.Dopeless.Domain",
+        "projectPath": "D:\\Users\\fabin\\Documents\\Projetos\\Dopeless\\Tenaris.Confab.Dopeless.Domain\\Tenaris.Confab.Dopeless.Domain.csproj",
+        "packagesPath": "C:\\Users\\fabio\\.nuget\\packages\\",
+        "outputPath": "D:\\Users\\fabin\\Documents\\Projetos\\Dopeless\\Tenaris.Confab.Dopeless.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\fabio\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.102\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Users\\fabin\\Documents\\Projetos\\Dopeless\\Tenaris.Confab.Dopeless.Repositories\\Tenaris.Confab.Dopeless.Repositories.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Users\\fabin\\Documents\\Projetos\\Dopeless\\Tenaris.Confab.Dopeless.Repositories\\Tenaris.Confab.Dopeless.Repositories.csproj",
+        "projectName": "Tenaris.Confab.Dopeless.Repositories",
+        "projectPath": "D:\\Users\\fabin\\Documents\\Projetos\\Dopeless\\Tenaris.Confab.Dopeless.Repositories\\Tenaris.Confab.Dopeless.Repositories.csproj",
+        "packagesPath": "C:\\Users\\fabio\\.nuget\\packages\\",
+        "outputPath": "D:\\Users\\fabin\\Documents\\Projetos\\Dopeless\\Tenaris.Confab.Dopeless.Repositories\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\fabio\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {
+              "D:\\Users\\fabin\\Documents\\Projetos\\Dopeless\\Tenaris.Confab.Dopeless.Domain\\Tenaris.Confab.Dopeless.Domain.csproj": {
+                "projectPath": "D:\\Users\\fabin\\Documents\\Projetos\\Dopeless\\Tenaris.Confab.Dopeless.Domain\\Tenaris.Confab.Dopeless.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "dependencies": {
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.102\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

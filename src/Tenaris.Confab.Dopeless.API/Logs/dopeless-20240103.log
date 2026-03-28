@@ -1,0 +1,816 @@
+[2024-01-03 21:07:09.146 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-01-03 21:07:09.231 -03:00  INF]  Creating key {f6bc8829-fa7a-41bc-84b1-208b96f9f9b5} with creation date 2024-01-04 00:07:09Z, activation date 2024-01-04 00:07:09Z, and expiration date 2024-04-03 00:07:09Z.
+[2024-01-03 21:07:09.239 -03:00  INF]  Writing data to file 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys\key-f6bc8829-fa7a-41bc-84b1-208b96f9f9b5.xml'.
+[2024-01-03 21:07:46.795 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-01-03 21:08:13.693 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-01-03 21:09:14.457 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-01-03 21:09:47.854 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-01-03 21:09:48.079 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2024-01-03 21:09:48.080 -03:00  INF]  Hosting environment: Development
+[2024-01-03 21:09:48.080 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2024-01-03 21:09:48.110 -03:00  INF]  Request starting HTTP/2 GET https://localhost:44334/weatherforecast - -
+[2024-01-03 21:09:48.757 -03:00  INF]  Request finished HTTP/2 GET https://localhost:44334/weatherforecast - - - 404 - - 647.7136ms
+[2024-01-03 21:13:42.788 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-01-03 21:18:57.457 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-01-03 21:18:57.864 -03:00  INF]  Now listening on: https://localhost:5001
+[2024-01-03 21:18:57.864 -03:00  INF]  Now listening on: http://localhost:5000
+[2024-01-03 21:18:57.866 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2024-01-03 21:18:57.866 -03:00  INF]  Hosting environment: Development
+[2024-01-03 21:18:57.866 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2024-01-03 21:18:58.350 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger - -
+[2024-01-03 21:18:58.404 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger - - - 301 0 - 54.5635ms
+[2024-01-03 21:18:58.411 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2024-01-03 21:18:58.570 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui.css - -
+[2024-01-03 21:18:58.577 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui-bundle.js - -
+[2024-01-03 21:18:58.578 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2024-01-03 21:18:58.578 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui-standalone-preset.js - -
+[2024-01-03 21:18:58.578 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2024-01-03 21:18:58.594 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 182.6825ms
+[2024-01-03 21:18:58.597 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12386 application/javascript;+charset=utf-8 19.9040ms
+[2024-01-03 21:18:58.609 -03:00  INF]  Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+[2024-01-03 21:18:58.609 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui.css - - - 200 144929 text/css 39.0831ms
+[2024-01-03 21:18:58.624 -03:00  INF]  Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+[2024-01-03 21:18:58.624 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui-standalone-preset.js - - - 200 312163 text/javascript 46.5501ms
+[2024-01-03 21:18:58.639 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 61.0029ms
+[2024-01-03 21:18:58.658 -03:00  INF]  Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+[2024-01-03 21:18:58.658 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui-bundle.js - - - 200 1061536 text/javascript 81.4218ms
+[2024-01-03 21:18:58.791 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2024-01-03 21:18:58.807 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/favicon-32x32.png - -
+[2024-01-03 21:18:58.807 -03:00  INF]  Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+[2024-01-03 21:18:58.807 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/favicon-32x32.png - - - 200 628 image/png 0.5176ms
+[2024-01-03 21:18:58.912 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 121.0346ms
+[2024-01-03 21:19:33.983 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/login application/json 66
+[2024-01-03 21:19:34.077 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2024-01-03 21:19:34.098 -03:00  INF]  Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO] Login(Tenaris.Confab.Dopeless.Application.DTO.RequestUserDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2024-01-03 21:19:35.342 -03:00  INF]  Valida_Login: {
+  "Cod": 20000.0,
+  "Msg": "Gravação realizada com sucesso !"
+}. 
+[2024-01-03 21:19:35.634 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO'.
+[2024-01-03 21:19:35.657 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API) in 1553.7584ms
+[2024-01-03 21:19:35.658 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2024-01-03 21:19:35.658 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/login application/json 66 - 200 - application/json;+charset=utf-8 1674.8973ms
+[2024-01-03 21:19:41.984 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inspection/GetDefects application/json 90
+[2024-01-03 21:19:42.029 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetDefects (Tenaris.Confab.Dopeless.API)'
+[2024-01-03 21:19:42.031 -03:00  INF]  Route matched with {action = "GetDefects", controller = "Inspection"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseDefectsDTO] GetDefects(Tenaris.Confab.Dopeless.Application.DTO.RequestDefectsDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InspectionController (Tenaris.Confab.Dopeless.API).
+[2024-01-03 21:20:08.474 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseDefectsDTO'.
+[2024-01-03 21:20:08.476 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetDefects (Tenaris.Confab.Dopeless.API) in 26444.5651ms
+[2024-01-03 21:20:08.477 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetDefects (Tenaris.Confab.Dopeless.API)'
+[2024-01-03 21:20:08.477 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inspection/GetDefects application/json 90 - 200 - application/json;+charset=utf-8 26492.7259ms
+[2024-01-03 21:20:39.411 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inspection/GetDefects application/json 93
+[2024-01-03 21:20:39.414 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetDefects (Tenaris.Confab.Dopeless.API)'
+[2024-01-03 21:20:39.414 -03:00  INF]  Route matched with {action = "GetDefects", controller = "Inspection"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseDefectsDTO] GetDefects(Tenaris.Confab.Dopeless.Application.DTO.RequestDefectsDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InspectionController (Tenaris.Confab.Dopeless.API).
+[2024-01-03 21:21:01.345 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseDefectsDTO'.
+[2024-01-03 21:21:01.345 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetDefects (Tenaris.Confab.Dopeless.API) in 21930.7666ms
+[2024-01-03 21:21:01.345 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetDefects (Tenaris.Confab.Dopeless.API)'
+[2024-01-03 21:21:01.346 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inspection/GetDefects application/json 93 - 200 - application/json;+charset=utf-8 21934.6181ms
+[2024-01-03 21:24:55.667 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-01-03 21:24:55.968 -03:00  INF]  Now listening on: https://localhost:5001
+[2024-01-03 21:24:55.968 -03:00  INF]  Now listening on: http://localhost:5000
+[2024-01-03 21:24:55.969 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2024-01-03 21:24:55.969 -03:00  INF]  Hosting environment: Development
+[2024-01-03 21:24:55.969 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2024-01-03 21:24:56.402 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2024-01-03 21:24:56.591 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2024-01-03 21:24:56.591 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2024-01-03 21:24:56.602 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12386 application/javascript;+charset=utf-8 9.8343ms
+[2024-01-03 21:24:56.602 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 201.2780ms
+[2024-01-03 21:24:56.609 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 18.6835ms
+[2024-01-03 21:24:56.812 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2024-01-03 21:24:56.907 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 94.9409ms
+[2024-01-03 21:24:59.056 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inspection/GetDefects application/json 112
+[2024-01-03 21:24:59.297 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetDefects (Tenaris.Confab.Dopeless.API)'
+[2024-01-03 21:24:59.308 -03:00  INF]  Route matched with {action = "GetDefects", controller = "Inspection"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseDefectsDTO] GetDefects(Tenaris.Confab.Dopeless.Application.DTO.RequestDefectsDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InspectionController (Tenaris.Confab.Dopeless.API).
+[2024-01-03 21:25:53.667 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseDefectsDTO'.
+[2024-01-03 21:25:53.674 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetDefects (Tenaris.Confab.Dopeless.API) in 54362.3257ms
+[2024-01-03 21:25:53.675 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetDefects (Tenaris.Confab.Dopeless.API)'
+[2024-01-03 21:25:53.676 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inspection/GetDefects application/json 112 - 200 - application/json;+charset=utf-8 54620.0358ms
+[2024-01-03 21:26:42.081 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 247
+[2024-01-03 21:26:42.084 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2024-01-03 21:26:42.085 -03:00  INF]  Route matched with {action = "PieceReaded", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceReaded(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2024-01-03 21:26:44.493 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 28432,
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001"
+}. 
+[2024-01-03 21:26:44.511 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "PIPJ",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2024-01-03 21:26:44.546 -03:00  INF]  CheckTrackingMTE -> PR_VERIFICA_PASSAGEM_COM_MTE: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "PIPJ",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 28432,
+  "p_ret_cod": 0.0,
+  "p_ret_msg": null
+}. 
+[2024-01-03 21:26:44.978 -03:00  INF]  GetPIE -> PR_BUSCAR_DOC_PIE_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_tipr_cd": "DOPEL",
+  "p_lopr_cd": "",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "LOTE": null,
+      "PIE_CD": "LU-000001/23",
+      "PIE_CD_REV": 1,
+      "EMPR_CD": "COIN",
+      "FABR_CD": "LU",
+      "TIPO_PIE": "PIE DA OBRA",
+      "LINK_PIE": null,
+      "PIE_SEQ": 3037,
+      "APLI_NR_OBRA": "49978",
+      "APLI_NR_LINHA": "29",
+      "APLI_CT_ENTRE": "001"
+    }
+  ]
+}. 
+[2024-01-03 21:26:45.062 -03:00  INF]  GetInspections -> PR_CARREGAR_GRID_INSPECAO: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "PIPJ",
+  "p_pie_cd": "LU-000001/23",
+  "p_pie_cd_rev": 1,
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 28432,
+  "CursorResult": [
+    {
+      "tmpi_seq": 969082,
+      "empr_cd": "COIN",
+      "fabr_cd": "LU",
+      "tdca_cd_tp_fabrica": 97,
+      "cada_cd_tp_fabrica": "DOP",
+      "tipr_cd": "DOPEL",
+      "tdca_cd_superficie": 96,
+      "cada_cd_superficie": "E",
+      "potr_cd": "PIPJ",
+      "pie_cd": "LU-000001/23",
+      "pie_cd_rev": 1,
+      "inpr_seq": 275931,
+      "pie_seq": 3037,
+      "intu_cd": 1714,
+      "intu_nr_old_fabrica": null,
+      "inpr_descr": "ANTES DO JATO - INSPEÇÃO VISUAL",
+      "tdca_cd_tp_insp": 169,
+      "cada_cd_tp_insp": "VER",
+      "inpr_reg_instr": "N",
+      "inpr_nok_posto_valida": null,
+      "tume_cd": null,
+      "inpr_qt_nominal": null,
+      "inpr_qt_min": null,
+      "inpr_qt_max": null,
+      "inpr_qt_media": null,
+      "inpr_regra_inspecao": null,
+      "inpr_nota": null,
+      "infr_seq": 217137,
+      "infr_para_toda_peca": "S",
+      "infr_obrigatoria_pelo_usuario": "N",
+      "infr_obriga_preenchimento": "N",
+      "tdca_cd_tp_freq": 160,
+      "cada_cd_tp_freq": "100",
+      "infr_qt_insp": 1,
+      "infr_qt_frequencia": 1,
+      "infr_qt_desloc": 0,
+      "potr_cd_controle": "PIPJ",
+      "intu_in_posto": null,
+      "codigo_inclusao": "2000",
+      "data_inclusao": "2023-11-01T10:38:50",
+      "codigo_alteracao": "2000",
+      "data_alteracao": "2024-01-03T21:26:46",
+      "codigo_exec_insp": null,
+      "tdca_cd_tp_consumivel": 0,
+      "cada_cd_tp_consumivel": null,
+      "sqfi_seq": 0,
+      "cada_cd_tp_udt": "T",
+      "cada_cd_subtipo": "T",
+      "libera_insp_freq": null,
+      "flag_nao_retira": 0
+    },
+    {
+      "tmpi_seq": 969083,
+      "empr_cd": "COIN",
+      "fabr_cd": "LU",
+      "tdca_cd_tp_fabrica": 97,
+      "cada_cd_tp_fabrica": "DOP",
+      "tipr_cd": "DOPEL",
+      "tdca_cd_superficie": 96,
+      "cada_cd_superficie": "E",
+      "potr_cd": "PIPJ",
+      "pie_cd": "LU-000001/23",
+      "pie_cd_rev": 1,
+      "inpr_seq": 275954,
+      "pie_seq": 3037,
+      "intu_cd": 1713,
+      "intu_nr_old_fabrica": null,
+      "inpr_descr": "INSPEÇÃO VISUAL -  PÓS JATO",
+      "tdca_cd_tp_insp": 169,
+      "cada_cd_tp_insp": "VER",
+      "inpr_reg_instr": "N",
+      "inpr_nok_posto_valida": null,
+      "tume_cd": null,
+      "inpr_qt_nominal": null,
+      "inpr_qt_min": null,
+      "inpr_qt_max": null,
+      "inpr_qt_media": null,
+      "inpr_regra_inspecao": null,
+      "inpr_nota": null,
+      "infr_seq": 217160,
+      "infr_para_toda_peca": "S",
+      "infr_obrigatoria_pelo_usuario": "N",
+      "infr_obriga_preenchimento": "N",
+      "tdca_cd_tp_freq": 160,
+      "cada_cd_tp_freq": "100",
+      "infr_qt_insp": 1,
+      "infr_qt_frequencia": 1,
+      "infr_qt_desloc": 0,
+      "potr_cd_controle": "PIPJ",
+      "intu_in_posto": null,
+      "codigo_inclusao": "2000",
+      "data_inclusao": "2023-11-01T10:38:50",
+      "codigo_alteracao": "2000",
+      "data_alteracao": "2024-01-03T21:26:46",
+      "codigo_exec_insp": null,
+      "tdca_cd_tp_consumivel": 0,
+      "cada_cd_tp_consumivel": null,
+      "sqfi_seq": 0,
+      "cada_cd_tp_udt": "T",
+      "cada_cd_subtipo": "T",
+      "libera_insp_freq": null,
+      "flag_nao_retira": 0
+    },
+    {
+      "tmpi_seq": 969084,
+      "empr_cd": "COIN",
+      "fabr_cd": "LU",
+      "tdca_cd_tp_fabrica": 97,
+      "cada_cd_tp_fabrica": "DOP",
+      "tipr_cd": "DOPEL",
+      "tdca_cd_superficie": 96,
+      "cada_cd_superficie": "E",
+      "potr_cd": "PIPJ",
+      "pie_cd": "LU-000001/23",
+      "pie_cd_rev": 1,
+      "inpr_seq": 275960,
+      "pie_seq": 3037,
+      "intu_cd": 1710,
+      "intu_nr_old_fabrica": null,
+      "inpr_descr": "RUGOSIDADE NA ROSCA",
+      "tdca_cd_tp_insp": 169,
+      "cada_cd_tp_insp": "MED",
+      "inpr_reg_instr": "S",
+      "inpr_nok_posto_valida": null,
+      "tume_cd": "µm",
+      "inpr_qt_nominal": null,
+      "inpr_qt_min": 2.0,
+      "inpr_qt_max": 30.0,
+      "inpr_qt_media": null,
+      "inpr_regra_inspecao": null,
+      "inpr_nota": null,
+      "infr_seq": 217166,
+      "infr_para_toda_peca": "N",
+      "infr_obrigatoria_pelo_usuario": "N",
+      "infr_obriga_preenchimento": "N",
+      "tdca_cd_tp_freq": 160,
+      "cada_cd_tp_freq": "QPL",
+      "infr_qt_insp": 1,
+      "infr_qt_frequencia": 20,
+      "infr_qt_desloc": 0,
+      "potr_cd_controle": "PIPJ",
+      "intu_in_posto": null,
+      "codigo_inclusao": "2000",
+      "data_inclusao": "2023-11-01T10:38:50",
+      "codigo_alteracao": "2000",
+      "data_alteracao": "2024-01-03T21:26:46",
+      "codigo_exec_insp": null,
+      "tdca_cd_tp_consumivel": 0,
+      "cada_cd_tp_consumivel": null,
+      "sqfi_seq": 1173228,
+      "cada_cd_tp_udt": "T",
+      "cada_cd_subtipo": "T",
+      "libera_insp_freq": null,
+      "flag_nao_retira": 0
+    },
+    {
+      "tmpi_seq": 969085,
+      "empr_cd": "COIN",
+      "fabr_cd": "LU",
+      "tdca_cd_tp_fabrica": 97,
+      "cada_cd_tp_fabrica": "DOP",
+      "tipr_cd": "DOPEL",
+      "tdca_cd_superficie": 96,
+      "cada_cd_superficie": "E",
+      "potr_cd": "PIPJ",
+      "pie_cd": "LU-000001/23",
+      "pie_cd_rev": 1,
+      "inpr_seq": 275960,
+      "pie_seq": 3037,
+      "intu_cd": 1710,
+      "intu_nr_old_fabrica": null,
+      "inpr_descr": "RUGOSIDADE NA ROSCA",
+      "tdca_cd_tp_insp": 169,
+      "cada_cd_tp_insp": "MED",
+      "inpr_reg_instr": "S",
+      "inpr_nok_posto_valida": null,
+      "tume_cd": "µm",
+      "inpr_qt_nominal": null,
+      "inpr_qt_min": 2.0,
+      "inpr_qt_max": 30.0,
+      "inpr_qt_media": null,
+      "inpr_regra_inspecao": null,
+      "inpr_nota": null,
+      "infr_seq": 217180,
+      "infr_para_toda_peca": "N",
+      "infr_obrigatoria_pelo_usuario": "N",
+      "infr_obriga_preenchimento": "S",
+      "tdca_cd_tp_freq": 160,
+      "cada_cd_tp_freq": "QPIT",
+      "infr_qt_insp": 1,
+      "infr_qt_frequencia": 0,
+      "infr_qt_desloc": 0,
+      "potr_cd_controle": "PIPJ",
+      "intu_in_posto": null,
+      "codigo_inclusao": "2000",
+      "data_inclusao": "2023-11-01T10:38:50",
+      "codigo_alteracao": "2000",
+      "data_alteracao": "2024-01-03T21:26:46",
+      "codigo_exec_insp": null,
+      "tdca_cd_tp_consumivel": 0,
+      "cada_cd_tp_consumivel": null,
+      "sqfi_seq": 1173585,
+      "cada_cd_tp_udt": "T",
+      "cada_cd_subtipo": "T",
+      "libera_insp_freq": null,
+      "flag_nao_retira": 0
+    },
+    {
+      "tmpi_seq": 969086,
+      "empr_cd": "COIN",
+      "fabr_cd": "LU",
+      "tdca_cd_tp_fabrica": 97,
+      "cada_cd_tp_fabrica": "DOP",
+      "tipr_cd": "DOPEL",
+      "tdca_cd_superficie": 96,
+      "cada_cd_superficie": "E",
+      "potr_cd": "PIPJ",
+      "pie_cd": "LU-000001/23",
+      "pie_cd_rev": 1,
+      "inpr_seq": 275962,
+      "pie_seq": 3037,
+      "intu_cd": 1709,
+      "intu_nr_old_fabrica": null,
+      "inpr_descr": "RUGOSIDADE NO SELO",
+      "tdca_cd_tp_insp": 169,
+      "cada_cd_tp_insp": "MED",
+      "inpr_reg_instr": "S",
+      "inpr_nok_posto_valida": null,
+      "tume_cd": "µm",
+      "inpr_qt_nominal": null,
+      "inpr_qt_min": 2.0,
+      "inpr_qt_max": 30.0,
+      "inpr_qt_media": null,
+      "inpr_regra_inspecao": null,
+      "inpr_nota": null,
+      "infr_seq": 217168,
+      "infr_para_toda_peca": "N",
+      "infr_obrigatoria_pelo_usuario": "N",
+      "infr_obriga_preenchimento": "N",
+      "tdca_cd_tp_freq": 160,
+      "cada_cd_tp_freq": "QPL",
+      "infr_qt_insp": 1,
+      "infr_qt_frequencia": 20,
+      "infr_qt_desloc": 0,
+      "potr_cd_controle": "PIPJ",
+      "intu_in_posto": null,
+      "codigo_inclusao": "2000",
+      "data_inclusao": "2023-11-01T10:38:50",
+      "codigo_alteracao": "2000",
+      "data_alteracao": "2024-01-03T21:26:46",
+      "codigo_exec_insp": null,
+      "tdca_cd_tp_consumivel": 0,
+      "cada_cd_tp_consumivel": null,
+      "sqfi_seq": 1173229,
+      "cada_cd_tp_udt": "T",
+      "cada_cd_subtipo": "T",
+      "libera_insp_freq": null,
+      "flag_nao_retira": 0
+    },
+    {
+      "tmpi_seq": 969087,
+      "empr_cd": "COIN",
+      "fabr_cd": "LU",
+      "tdca_cd_tp_fabrica": 97,
+      "cada_cd_tp_fabrica": "DOP",
+      "tipr_cd": "DOPEL",
+      "tdca_cd_superficie": 96,
+      "cada_cd_superficie": "E",
+      "potr_cd": "PIPJ",
+      "pie_cd": "LU-000001/23",
+      "pie_cd_rev": 1,
+      "inpr_seq": 275962,
+      "pie_seq": 3037,
+      "intu_cd": 1709,
+      "intu_nr_old_fabrica": null,
+      "inpr_descr": "RUGOSIDADE NO SELO",
+      "tdca_cd_tp_insp": 169,
+      "cada_cd_tp_insp": "MED",
+      "inpr_reg_instr": "S",
+      "inpr_nok_posto_valida": null,
+      "tume_cd": "µm",
+      "inpr_qt_nominal": null,
+      "inpr_qt_min": 2.0,
+      "inpr_qt_max": 30.0,
+      "inpr_qt_media": null,
+      "inpr_regra_inspecao": null,
+      "inpr_nota": null,
+      "infr_seq": 217181,
+      "infr_para_toda_peca": "N",
+      "infr_obrigatoria_pelo_usuario": "N",
+      "infr_obriga_preenchimento": "S",
+      "tdca_cd_tp_freq": 160,
+      "cada_cd_tp_freq": "QPIT",
+      "infr_qt_insp": 2,
+      "infr_qt_frequencia": 0,
+      "infr_qt_desloc": 0,
+      "potr_cd_controle": "PIPJ",
+      "intu_in_posto": null,
+      "codigo_inclusao": "2000",
+      "data_inclusao": "2023-11-01T10:38:50",
+      "codigo_alteracao": "2000",
+      "data_alteracao": "2024-01-03T21:26:46",
+      "codigo_exec_insp": null,
+      "tdca_cd_tp_consumivel": 0,
+      "cada_cd_tp_consumivel": null,
+      "sqfi_seq": 1173584,
+      "cada_cd_tp_udt": "T",
+      "cada_cd_subtipo": "T",
+      "libera_insp_freq": null,
+      "flag_nao_retira": 0
+    },
+    {
+      "tmpi_seq": 969088,
+      "empr_cd": "COIN",
+      "fabr_cd": "LU",
+      "tdca_cd_tp_fabrica": 97,
+      "cada_cd_tp_fabrica": "DOP",
+      "tipr_cd": "DOPEL",
+      "tdca_cd_superficie": 96,
+      "cada_cd_superficie": "E",
+      "potr_cd": "PIPJ",
+      "pie_cd": "LU-000001/23",
+      "pie_cd_rev": 1,
+      "inpr_seq": 275964,
+      "pie_seq": 3037,
+      "intu_cd": 1711,
+      "intu_nr_old_fabrica": null,
+      "inpr_descr": "SUJIDADE NA SUPERFICIE EXTERNA",
+      "tdca_cd_tp_insp": 169,
+      "cada_cd_tp_insp": "VER",
+      "inpr_reg_instr": "N",
+      "inpr_nok_posto_valida": null,
+      "tume_cd": null,
+      "inpr_qt_nominal": null,
+      "inpr_qt_min": null,
+      "inpr_qt_max": null,
+      "inpr_qt_media": null,
+      "inpr_regra_inspecao": null,
+      "inpr_nota": null,
+      "infr_seq": 217170,
+      "infr_para_toda_peca": "N",
+      "infr_obrigatoria_pelo_usuario": "N",
+      "infr_obriga_preenchimento": "N",
+      "tdca_cd_tp_freq": 160,
+      "cada_cd_tp_freq": "QPL",
+      "infr_qt_insp": 1,
+      "infr_qt_frequencia": 20,
+      "infr_qt_desloc": 0,
+      "potr_cd_controle": "PIPJ",
+      "intu_in_posto": null,
+      "codigo_inclusao": "2000",
+      "data_inclusao": "2023-11-01T10:38:50",
+      "codigo_alteracao": "2000",
+      "data_alteracao": "2024-01-03T21:26:46",
+      "codigo_exec_insp": null,
+      "tdca_cd_tp_consumivel": 0,
+      "cada_cd_tp_consumivel": null,
+      "sqfi_seq": 1173230,
+      "cada_cd_tp_udt": "T",
+      "cada_cd_subtipo": "T",
+      "libera_insp_freq": null,
+      "flag_nao_retira": 0
+    },
+    {
+      "tmpi_seq": 969089,
+      "empr_cd": "COIN",
+      "fabr_cd": "LU",
+      "tdca_cd_tp_fabrica": 97,
+      "cada_cd_tp_fabrica": "DOP",
+      "tipr_cd": "DOPEL",
+      "tdca_cd_superficie": 96,
+      "cada_cd_superficie": "E",
+      "potr_cd": "PIPJ",
+      "pie_cd": "LU-000001/23",
+      "pie_cd_rev": 1,
+      "inpr_seq": 275966,
+      "pie_seq": 3037,
+      "intu_cd": 1712,
+      "intu_nr_old_fabrica": null,
+      "inpr_descr": "SUJIDADE NA SUPERFICIE INTERNA",
+      "tdca_cd_tp_insp": 169,
+      "cada_cd_tp_insp": "VER",
+      "inpr_reg_instr": "N",
+      "inpr_nok_posto_valida": null,
+      "tume_cd": null,
+      "inpr_qt_nominal": null,
+      "inpr_qt_min": null,
+      "inpr_qt_max": null,
+      "inpr_qt_media": null,
+      "inpr_regra_inspecao": null,
+      "inpr_nota": null,
+      "infr_seq": 217172,
+      "infr_para_toda_peca": "N",
+      "infr_obrigatoria_pelo_usuario": "N",
+      "infr_obriga_preenchimento": "N",
+      "tdca_cd_tp_freq": 160,
+      "cada_cd_tp_freq": "QPL",
+      "infr_qt_insp": 1,
+      "infr_qt_frequencia": 20,
+      "infr_qt_desloc": 0,
+      "potr_cd_controle": "PIPJ",
+      "intu_in_posto": null,
+      "codigo_inclusao": "2000",
+      "data_inclusao": "2023-11-01T10:38:50",
+      "codigo_alteracao": "2000",
+      "data_alteracao": "2024-01-03T21:26:46",
+      "codigo_exec_insp": null,
+      "tdca_cd_tp_consumivel": 0,
+      "cada_cd_tp_consumivel": null,
+      "sqfi_seq": 1173231,
+      "cada_cd_tp_udt": "T",
+      "cada_cd_subtipo": "T",
+      "libera_insp_freq": null,
+      "flag_nao_retira": 0
+    }
+  ],
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "Obrigatório"
+}. 
+[2024-01-03 21:26:45.086 -03:00  INF]  GetNotes -> PR_RETORNA_OBS_UDT_DESTINO: {
+  "P_EMPR_CD": "COIN",
+  "P_FABR_CD": "LU",
+  "P_CADA_CD_TP_FABRICA": "DOP",
+  "P_TIPR_CD": "DOPEL",
+  "P_CADA_CD_SUPERFICIE": "E",
+  "P_POTR_CD": "PIPJ",
+  "P_TUBO_DT_AA": 23,
+  "P_TUBO_CD_FA": "T",
+  "P_TUBO_NR_SE": 28432,
+  "CursorResult": []
+}. 
+[2024-01-03 21:26:45.133 -03:00  INF]  ConsistUDT -> PR_CONSISTIR_UDT_BENEF_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "PIPJ",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 28432,
+  "p_tubo_qt_kg": null,
+  "p_tubo_qt_mm_co": null,
+  "p_tipo_acao": "VALIDAR",
+  "p_resposta_operador": 0.0,
+  "p_matricula_contorno": -1.0,
+  "p_senha_contorno": "",
+  "p_matricula_contorno_dimens": -1.0,
+  "p_senha_contorno_dimens": null,
+  "p_udt_dt_aa_principal": null,
+  "p_udt_cd_fa_principal": null,
+  "p_udt_nr_se_principal": null,
+  "p_erro_dimensional": null,
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK",
+  "p_question": 0.0,
+  "p_numero_resposta": null
+}. 
+[2024-01-03 21:26:45.166 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2024-01-03 21:26:45.214 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API) in 3128.2438ms
+[2024-01-03 21:26:45.214 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2024-01-03 21:26:45.215 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 247 - 200 - application/json;+charset=utf-8 3133.1250ms
+[2024-01-03 21:46:07.655 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-01-03 21:46:07.956 -03:00  INF]  Now listening on: https://localhost:5001
+[2024-01-03 21:46:07.957 -03:00  INF]  Now listening on: http://localhost:5000
+[2024-01-03 21:46:07.958 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2024-01-03 21:46:07.958 -03:00  INF]  Hosting environment: Development
+[2024-01-03 21:46:07.958 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2024-01-03 21:46:08.446 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2024-01-03 21:46:08.630 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2024-01-03 21:46:08.630 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2024-01-03 21:46:08.648 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12386 application/javascript;+charset=utf-8 16.5034ms
+[2024-01-03 21:46:08.655 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 211.2166ms
+[2024-01-03 21:46:08.660 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 29.8829ms
+[2024-01-03 21:46:08.735 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2024-01-03 21:46:08.838 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 102.7399ms
+[2024-01-03 21:46:18.221 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/login application/json 66
+[2024-01-03 21:46:18.324 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2024-01-03 21:46:18.335 -03:00  INF]  Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO] Login(Tenaris.Confab.Dopeless.Application.DTO.RequestUserDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2024-01-03 21:46:19.267 -03:00  INF]  Valida_Login: {
+  "Cod": 20000.0,
+  "Msg": "Gravação realizada com sucesso !"
+}. 
+[2024-01-03 21:46:19.383 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO'.
+[2024-01-03 21:46:19.396 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API) in 1058.0382ms
+[2024-01-03 21:46:19.397 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2024-01-03 21:46:19.397 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/login application/json 66 - 200 - application/json;+charset=utf-8 1176.3132ms
+[2024-01-03 21:46:22.898 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inspection/GetDefects application/json 112
+[2024-01-03 21:46:22.952 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetDefects (Tenaris.Confab.Dopeless.API)'
+[2024-01-03 21:46:22.953 -03:00  INF]  Route matched with {action = "GetDefects", controller = "Inspection"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseDefectsDTO] GetDefects(Tenaris.Confab.Dopeless.Application.DTO.RequestDefectsDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InspectionController (Tenaris.Confab.Dopeless.API).
+[2024-01-03 21:49:25.468 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseDefectsDTO'.
+[2024-01-03 21:49:25.472 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetDefects (Tenaris.Confab.Dopeless.API) in 182518.3961ms
+[2024-01-03 21:49:25.472 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InspectionController.GetDefects (Tenaris.Confab.Dopeless.API)'
+[2024-01-03 21:49:25.472 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inspection/GetDefects application/json 112 - 200 - application/json;+charset=utf-8 182573.6584ms
+[2024-01-03 22:09:02.839 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/inout/GetStation/2000/COIN/LU/DOPEL/E - -
+[2024-01-03 22:09:02.842 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetStation (Tenaris.Confab.Dopeless.API)'
+[2024-01-03 22:09:02.847 -03:00  INF]  Route matched with {action = "GetStation", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetStation(Int32, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2024-01-03 22:09:03.016 -03:00  INF]  GetStation -> PR_BUSCAR_ACESSO_ESTR_FAB: {
+  "p_codigo": 2000,
+  "p_tran_cd": 10019.0,
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOPEL",
+  "p_tipr_cd": "E",
+  "p_cada_cd_superficie": null,
+  "p_potr_cd": "",
+  "p_tipo": "P",
+  "p_validos": "V",
+  "p_branco": "",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "CODIGO": "BCURA",
+      "DESCRICAO": "BOX - CURA"
+    },
+    {
+      "CODIGO": "BDPLS",
+      "DESCRICAO": "BOX - DOPELESS"
+    },
+    {
+      "CODIGO": "BIPJ",
+      "DESCRICAO": "BOX - PÓS JATO"
+    },
+    {
+      "CODIGO": "ID",
+      "DESCRICAO": "DIMENSIONAL / DIMENSIONAL"
+    },
+    {
+      "CODIGO": "ENTFB",
+      "DESCRICAO": "ENTRADA  FÁBRICA / ENTRANCE FACTORY"
+    },
+    {
+      "CODIGO": "PCURA",
+      "DESCRICAO": "PIN - CURA"
+    },
+    {
+      "CODIGO": "PDPLS",
+      "DESCRICAO": "PIN - DOPELESS"
+    },
+    {
+      "CODIGO": "PIPJ",
+      "DESCRICAO": "PIN - PÓS JATO"
+    },
+    {
+      "CODIGO": "IPJ",
+      "DESCRICAO": "PÓS JATO"
+    },
+    {
+      "CODIGO": "SAIFB",
+      "DESCRICAO": "SAÍDA FÁBRICA / FACTORY OUTPUT"
+    },
+    {
+      "CODIGO": "VECO",
+      "DESCRICAO": "VERIFICAÇÃO E CONTROLE - ON HOLD"
+    }
+  ]
+}. 
+[2024-01-03 22:09:03.028 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO'.
+[2024-01-03 22:09:03.030 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetStation (Tenaris.Confab.Dopeless.API) in 182.8933ms
+[2024-01-03 22:09:03.031 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetStation (Tenaris.Confab.Dopeless.API)'
+[2024-01-03 22:09:03.031 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/inout/GetStation/2000/COIN/LU/DOPEL/E - - - 200 - application/json;+charset=utf-8 191.6102ms
+[2024-01-03 22:09:20.121 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/inout/GetStation/2000/COIN/LU/DOPEL/E/PIPJ - -
+[2024-01-03 22:09:20.124 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/inout/GetStation/2000/COIN/LU/DOPEL/E/PIPJ - - - 404 0 - 3.4431ms
+[2024-01-03 22:09:26.323 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/inout/GetStation/2000/COIN/LU/DOPEL/E/ - -
+[2024-01-03 22:09:26.324 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetStation (Tenaris.Confab.Dopeless.API)'
+[2024-01-03 22:09:26.324 -03:00  INF]  Route matched with {action = "GetStation", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetStation(Int32, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2024-01-03 22:09:26.456 -03:00  INF]  GetStation -> PR_BUSCAR_ACESSO_ESTR_FAB: {
+  "p_codigo": 2000,
+  "p_tran_cd": 10019.0,
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOPEL",
+  "p_tipr_cd": "E",
+  "p_cada_cd_superficie": null,
+  "p_potr_cd": "",
+  "p_tipo": "P",
+  "p_validos": "V",
+  "p_branco": "",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "CODIGO": "BCURA",
+      "DESCRICAO": "BOX - CURA"
+    },
+    {
+      "CODIGO": "BDPLS",
+      "DESCRICAO": "BOX - DOPELESS"
+    },
+    {
+      "CODIGO": "BIPJ",
+      "DESCRICAO": "BOX - PÓS JATO"
+    },
+    {
+      "CODIGO": "ID",
+      "DESCRICAO": "DIMENSIONAL / DIMENSIONAL"
+    },
+    {
+      "CODIGO": "ENTFB",
+      "DESCRICAO": "ENTRADA  FÁBRICA / ENTRANCE FACTORY"
+    },
+    {
+      "CODIGO": "PCURA",
+      "DESCRICAO": "PIN - CURA"
+    },
+    {
+      "CODIGO": "PDPLS",
+      "DESCRICAO": "PIN - DOPELESS"
+    },
+    {
+      "CODIGO": "PIPJ",
+      "DESCRICAO": "PIN - PÓS JATO"
+    },
+    {
+      "CODIGO": "IPJ",
+      "DESCRICAO": "PÓS JATO"
+    },
+    {
+      "CODIGO": "SAIFB",
+      "DESCRICAO": "SAÍDA FÁBRICA / FACTORY OUTPUT"
+    },
+    {
+      "CODIGO": "VECO",
+      "DESCRICAO": "VERIFICAÇÃO E CONTROLE - ON HOLD"
+    }
+  ]
+}. 
+[2024-01-03 22:09:26.464 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO'.
+[2024-01-03 22:09:26.464 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetStation (Tenaris.Confab.Dopeless.API) in 139.844ms
+[2024-01-03 22:09:26.464 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetStation (Tenaris.Confab.Dopeless.API)'
+[2024-01-03 22:09:26.464 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/inout/GetStation/2000/COIN/LU/DOPEL/E/ - - - 200 - application/json;+charset=utf-8 141.0737ms
+[2024-01-03 23:39:57.986 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-01-03 23:39:58.749 -03:00  INF]  Now listening on: https://localhost:5001
+[2024-01-03 23:39:58.749 -03:00  INF]  Now listening on: http://localhost:5000
+[2024-01-03 23:39:58.751 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2024-01-03 23:39:58.752 -03:00  INF]  Hosting environment: Development
+[2024-01-03 23:39:58.752 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2024-01-03 23:40:00.984 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2024-01-03 23:40:01.383 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2024-01-03 23:40:01.383 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2024-01-03 23:40:01.396 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 414.4780ms
+[2024-01-03 23:40:01.400 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12386 application/javascript;+charset=utf-8 16.9171ms
+[2024-01-03 23:40:01.431 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 48.5756ms
+[2024-01-03 23:40:01.575 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2024-01-03 23:40:01.771 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 195.7710ms

@@ -1,0 +1,335 @@
+[2023-07-20 21:49:53.127 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-20 21:49:53.259 -03:00  INF]  Creating key {e16976dc-f327-43e7-81d7-90fdae323b76} with creation date 2023-07-21 00:49:53Z, activation date 2023-07-21 13:15:17Z, and expiration date 2023-10-19 00:49:53Z.
+[2023-07-20 21:49:53.268 -03:00  INF]  Writing data to file 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys\key-e16976dc-f327-43e7-81d7-90fdae323b76.xml'.
+[2023-07-20 21:49:53.685 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-20 21:49:53.686 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-20 21:49:53.687 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-20 21:49:53.687 -03:00  INF]  Hosting environment: Development
+[2023-07-20 21:49:53.687 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-20 21:49:56.517 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-20 21:49:56.738 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 221.9046ms
+[2023-07-20 21:49:56.744 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-20 21:49:56.751 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 6.1304ms
+[2023-07-20 21:49:57.163 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-20 21:49:57.243 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 80.0705ms
+[2023-07-20 21:49:57.292 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-20 21:49:57.398 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 106.4681ms
+[2023-07-20 21:50:11.669 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/login application/json 66
+[2023-07-20 21:50:12.253 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-07-20 21:50:12.265 -03:00  INF]  Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO] Login(Tenaris.Confab.Dopeless.Application.DTO.RequestUserDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2023-07-20 21:50:13.897 -03:00  INF]  Valida_Login: {
+  "Cod": 20000.0,
+  "Msg": "Gravação realizada com sucesso !"
+}. 
+[2023-07-20 21:50:14.248 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO'.
+[2023-07-20 21:50:14.262 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API) in 1993.4885ms
+[2023-07-20 21:50:14.264 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-07-20 21:50:14.264 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/login application/json 66 - 200 - application/json;+charset=utf-8 2595.4732ms
+[2023-07-20 21:50:19.347 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/inout/GetPlant/2000/COIN/ENTFB - -
+[2023-07-20 21:50:19.397 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetPlant (Tenaris.Confab.Dopeless.API)'
+[2023-07-20 21:50:19.403 -03:00  INF]  Route matched with {action = "GetPlant", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetPlant(Int32, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-07-20 21:50:19.573 -03:00  INF]  GetPlant -> PR_BUSCAR_ACESSO_ESTR_FAB: {
+  "p_codigo": 2000,
+  "p_tran_cd": 10019.0,
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": null,
+  "p_cada_cd_tp_fabrica": null,
+  "p_tipr_cd": null,
+  "p_cada_cd_superficie": null,
+  "p_potr_cd": "ENTFB",
+  "p_tipo": "F",
+  "p_validos": "V",
+  "p_branco": "",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "CODIGO": "GU",
+      "DESCRICAO": "BENEFICIAMENTO EM TERCEIROS"
+    },
+    {
+      "CODIGO": "3T",
+      "DESCRICAO": "CONECTOR TERCEIRO"
+    },
+    {
+      "CODIGO": "EU",
+      "DESCRICAO": "FÁBRICA DE CONECTORES BOX"
+    },
+    {
+      "CODIGO": "BU",
+      "DESCRICAO": "FÁBRICA DE CONECTORES PIN"
+    },
+    {
+      "CODIGO": "A",
+      "DESCRICAO": "FABRICA 01"
+    },
+    {
+      "CODIGO": "IU",
+      "DESCRICAO": "FÁBRICA 01 - ULTRASSOM"
+    },
+    {
+      "CODIGO": "C",
+      "DESCRICAO": "FABRICA 03"
+    },
+    {
+      "CODIGO": "D",
+      "DESCRICAO": "FABRICA 04"
+    },
+    {
+      "CODIGO": "M",
+      "DESCRICAO": "FÁBRICA 06 - LUVA"
+    },
+    {
+      "CODIGO": "F",
+      "DESCRICAO": "FABRICA 06 - TUBO"
+    },
+    {
+      "CODIGO": "Q",
+      "DESCRICAO": "FABRICA 06 - US"
+    },
+    {
+      "CODIGO": "J",
+      "DESCRICAO": "FABRICA 10"
+    },
+    {
+      "CODIGO": "U",
+      "DESCRICAO": "FABRICA 11"
+    },
+    {
+      "CODIGO": "LU",
+      "DESCRICAO": "FÁBRICA 6 - DOPELESS"
+    },
+    {
+      "CODIGO": "R",
+      "DESCRICAO": "REVESTIMENTO 01"
+    },
+    {
+      "CODIGO": "S",
+      "DESCRICAO": "REVESTIMENTO 02"
+    },
+    {
+      "CODIGO": "T",
+      "DESCRICAO": "REVESTIMENTO 03"
+    },
+    {
+      "CODIGO": "V",
+      "DESCRICAO": "REVESTIMENTO 04"
+    },
+    {
+      "CODIGO": "PT",
+      "DESCRICAO": "REVESTIMENTO 06"
+    },
+    {
+      "CODIGO": "GT",
+      "DESCRICAO": "REVESTIMENTO 09"
+    },
+    {
+      "CODIGO": "KT",
+      "DESCRICAO": "REVESTIMENTO 10"
+    },
+    {
+      "CODIGO": "LT",
+      "DESCRICAO": "REVESTIMENTO 11"
+    },
+    {
+      "CODIGO": "ZT",
+      "DESCRICAO": "REVESTIMENTO 12"
+    },
+    {
+      "CODIGO": "WT",
+      "DESCRICAO": "REVESTIMENTO 13"
+    },
+    {
+      "CODIGO": "KU",
+      "DESCRICAO": "SOLDA DE OLHAL"
+    },
+    {
+      "CODIGO": "N",
+      "DESCRICAO": "SOLDAGEM CONECTORES"
+    },
+    {
+      "CODIGO": "I",
+      "DESCRICAO": "SWAGE"
+    },
+    {
+      "CODIGO": "X",
+      "DESCRICAO": "TUBOS DE TERCEIROS"
+    },
+    {
+      "CODIGO": "HU",
+      "DESCRICAO": "US MANUAL"
+    }
+  ]
+}. 
+[2023-07-20 21:50:19.592 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO'.
+[2023-07-20 21:50:19.594 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetPlant (Tenaris.Confab.Dopeless.API) in 190.5211ms
+[2023-07-20 21:50:19.594 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetPlant (Tenaris.Confab.Dopeless.API)'
+[2023-07-20 21:50:19.594 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/inout/GetPlant/2000/COIN/ENTFB - - - 200 - application/json;+charset=utf-8 247.1552ms
+[2023-07-20 21:50:24.119 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/inout/GetPlantType/2000/COIN/LU/ENTFB - -
+[2023-07-20 21:50:24.124 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetPlantType (Tenaris.Confab.Dopeless.API)'
+[2023-07-20 21:50:24.127 -03:00  INF]  Route matched with {action = "GetPlantType", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetPlantType(Int32, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-07-20 21:50:24.135 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO'.
+[2023-07-20 21:50:24.136 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetPlantType (Tenaris.Confab.Dopeless.API) in 9.457ms
+[2023-07-20 21:50:24.137 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetPlantType (Tenaris.Confab.Dopeless.API)'
+[2023-07-20 21:50:24.137 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/inout/GetPlantType/2000/COIN/LU/ENTFB - - - 400 - application/json;+charset=utf-8 17.5144ms
+[2023-07-20 21:51:04.742 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/inout/GetPlantType/2000/COIN/LU/ENTFB - -
+[2023-07-20 21:51:04.743 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetPlantType (Tenaris.Confab.Dopeless.API)'
+[2023-07-20 21:51:04.743 -03:00  INF]  Route matched with {action = "GetPlantType", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetPlantType(Int32, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-07-20 21:52:50.423 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO'.
+[2023-07-20 21:52:50.424 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetPlantType (Tenaris.Confab.Dopeless.API) in 105680.2867ms
+[2023-07-20 21:52:50.425 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetPlantType (Tenaris.Confab.Dopeless.API)'
+[2023-07-20 21:52:50.455 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/inout/GetPlantType/2000/COIN/LU/ENTFB - - - 400 - application/json;+charset=utf-8 105685.9699ms
+[2023-07-20 21:57:04.159 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-20 21:57:04.452 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-20 21:57:04.452 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-20 21:57:04.453 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-20 21:57:04.453 -03:00  INF]  Hosting environment: Development
+[2023-07-20 21:57:04.453 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-20 21:57:05.744 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-20 21:57:05.922 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 178.0662ms
+[2023-07-20 21:57:05.928 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-20 21:57:05.933 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 4.5173ms
+[2023-07-20 21:57:06.304 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-20 21:57:06.339 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 35.1480ms
+[2023-07-20 21:57:06.404 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-20 21:57:06.521 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 116.9771ms
+[2023-07-20 21:57:11.753 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/inout/GetPlantType/2000/COIN/LU/ENTFB - -
+[2023-07-20 21:57:12.028 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetPlantType (Tenaris.Confab.Dopeless.API)'
+[2023-07-20 21:57:12.059 -03:00  INF]  Route matched with {action = "GetPlantType", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetPlantType(Int32, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-07-20 21:57:17.449 -03:00  INF]  GetPlant -> PR_BUSCAR_ACESSO_ESTR_FAB: {
+  "p_codigo": 2000,
+  "p_tran_cd": 10019.0,
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": null,
+  "p_tipr_cd": null,
+  "p_cada_cd_superficie": null,
+  "p_potr_cd": "ENTFB",
+  "p_tipo": "F",
+  "p_validos": "V",
+  "p_branco": "",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "CODIGO": "LU",
+      "DESCRICAO": "FÁBRICA 6 - DOPELESS"
+    }
+  ]
+}. 
+[2023-07-20 21:57:19.365 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO'.
+[2023-07-20 21:57:19.376 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetPlantType (Tenaris.Confab.Dopeless.API) in 7313.8094ms
+[2023-07-20 21:57:19.377 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetPlantType (Tenaris.Confab.Dopeless.API)'
+[2023-07-20 21:57:19.377 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/inout/GetPlantType/2000/COIN/LU/ENTFB - - - 200 - application/json;+charset=utf-8 7624.3528ms
+[2023-07-20 21:58:36.252 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/inout/GetProductType/2000/COIN/LU/ENTFB - -
+[2023-07-20 21:58:36.259 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/inout/GetProductType/2000/COIN/LU/ENTFB - - - 404 0 - 6.9164ms
+[2023-07-20 22:00:07.858 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/inout/GetPlantType/2000/COIN/LU/ENTFB - -
+[2023-07-20 22:00:07.863 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetPlantType (Tenaris.Confab.Dopeless.API)'
+[2023-07-20 22:00:07.864 -03:00  INF]  Route matched with {action = "GetPlantType", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetPlantType(Int32, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-07-20 22:01:16.041 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-20 22:01:16.562 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-20 22:01:16.562 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-20 22:01:16.563 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-20 22:01:16.563 -03:00  INF]  Hosting environment: Development
+[2023-07-20 22:01:16.564 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-20 22:01:17.760 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-20 22:01:17.945 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 185.2576ms
+[2023-07-20 22:01:17.945 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-20 22:01:17.951 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 6.3954ms
+[2023-07-20 22:01:18.384 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-20 22:01:18.415 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 30.7848ms
+[2023-07-20 22:01:18.475 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-20 22:01:18.602 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 127.0756ms
+[2023-07-20 22:01:23.479 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/inout/GetPlantType/2000/COIN/LU/ENTFB - -
+[2023-07-20 22:01:23.772 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetPlantType (Tenaris.Confab.Dopeless.API)'
+[2023-07-20 22:01:23.796 -03:00  INF]  Route matched with {action = "GetPlantType", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetPlantType(Int32, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-07-20 22:01:34.052 -03:00  INF]  GetPlant -> PR_BUSCAR_ACESSO_ESTR_FAB: {
+  "p_codigo": 2000,
+  "p_tran_cd": 10019.0,
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": null,
+  "p_tipr_cd": null,
+  "p_cada_cd_superficie": null,
+  "p_potr_cd": "ENTFB",
+  "p_tipo": "T",
+  "p_validos": "V",
+  "p_branco": "",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "CODIGO": "DOPEL",
+      "DESCRICAO": "DOPELESS"
+    }
+  ]
+}. 
+[2023-07-20 22:01:35.568 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO'.
+[2023-07-20 22:01:35.580 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetPlantType (Tenaris.Confab.Dopeless.API) in 11780.4329ms
+[2023-07-20 22:01:35.581 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetPlantType (Tenaris.Confab.Dopeless.API)'
+[2023-07-20 22:01:35.582 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/inout/GetPlantType/2000/COIN/LU/ENTFB - - - 200 - application/json;+charset=utf-8 12102.8885ms
+[2023-07-20 22:24:29.567 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-20 22:24:29.875 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-20 22:24:29.875 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-20 22:24:29.877 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-20 22:24:29.877 -03:00  INF]  Hosting environment: Development
+[2023-07-20 22:24:29.877 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-20 22:24:30.872 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-20 22:24:31.079 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 206.4990ms
+[2023-07-20 22:24:31.081 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-20 22:24:31.085 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 3.6272ms
+[2023-07-20 22:24:31.485 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-20 22:24:31.518 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 32.2287ms
+[2023-07-20 22:24:31.592 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-20 22:24:31.695 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 103.3775ms
+[2023-07-20 22:24:48.916 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/inout/GetProductType/2000/COIN/LU/ENTFB - -
+[2023-07-20 22:24:49.151 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetProductType (Tenaris.Confab.Dopeless.API)'
+[2023-07-20 22:24:49.177 -03:00  INF]  Route matched with {action = "GetProductType", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetProductType(Int32, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-07-20 22:24:50.312 -03:00  INF]  GetProductType -> PR_BUSCAR_ACESSO_ESTR_FAB: {
+  "p_codigo": 2000,
+  "p_tran_cd": 10019.0,
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": null,
+  "p_tipr_cd": null,
+  "p_cada_cd_superficie": null,
+  "p_potr_cd": "ENTFB",
+  "p_tipo": "T",
+  "p_validos": "V",
+  "p_branco": "",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "CODIGO": "DOPEL",
+      "DESCRICAO": "DOPELESS"
+    }
+  ]
+}. 
+[2023-07-20 22:24:50.360 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO'.
+[2023-07-20 22:24:50.375 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetProductType (Tenaris.Confab.Dopeless.API) in 1194.0711ms
+[2023-07-20 22:24:50.376 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetProductType (Tenaris.Confab.Dopeless.API)'
+[2023-07-20 22:24:50.377 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/inout/GetProductType/2000/COIN/LU/ENTFB - - - 200 - application/json;+charset=utf-8 1460.7028ms
+[2023-07-20 22:25:11.362 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/inout/GetSurface/2000/COIN/LU/DOPEL/ENTFB - -
+[2023-07-20 22:25:11.367 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetSurface (Tenaris.Confab.Dopeless.API)'
+[2023-07-20 22:25:11.372 -03:00  INF]  Route matched with {action = "GetSurface", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetSurface(Int32, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-07-20 22:25:11.615 -03:00  INF]  GetSurface -> PR_BUSCAR_ACESSO_ESTR_FAB: {
+  "p_codigo": 2000,
+  "p_tran_cd": 10019.0,
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": null,
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": null,
+  "p_potr_cd": "ENTFB",
+  "p_tipo": "S",
+  "p_validos": "V",
+  "p_branco": "",
+  "p_opcao_ret": 0.0,
+  "CursorResult": [
+    {
+      "CODIGO": "E",
+      "DESCRICAO": "EXTERNO"
+    }
+  ]
+}. 
+[2023-07-20 22:25:11.629 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO'.
+[2023-07-20 22:25:11.630 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetSurface (Tenaris.Confab.Dopeless.API) in 258.5377ms
+[2023-07-20 22:25:11.631 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.GetSurface (Tenaris.Confab.Dopeless.API)'
+[2023-07-20 22:25:11.631 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/inout/GetSurface/2000/COIN/LU/DOPEL/ENTFB - - - 200 - application/json;+charset=utf-8 270.5704ms

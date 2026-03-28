@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Tenaris.Confab.Dopeless.API.props" />
+</Project>

@@ -1,0 +1,15 @@
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Repositories\bin\Release\net7.0\Tenaris.Confab.Dopeless.Repositories.deps.json
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Repositories\bin\Release\net7.0\Tenaris.Confab.Dopeless.Repositories.dll
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Repositories\bin\Release\net7.0\Tenaris.Confab.Dopeless.Repositories.pdb
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Repositories\bin\Release\net7.0\Tenaris.Confab.Dopeless.Domain.dll
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Repositories\bin\Release\net7.0\Tenaris.Confab.Dopeless.Domain.pdb
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Repositories\obj\Release\net7.0\Tenaris.Confab.Dopeless.Repositories.csproj.AssemblyReference.cache
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Repositories\obj\Release\net7.0\Tenaris.Confab.Dopeless.Repositories.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Repositories\obj\Release\net7.0\Tenaris.Confab.Dopeless.Repositories.AssemblyInfoInputs.cache
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Repositories\obj\Release\net7.0\Tenaris.Confab.Dopeless.Repositories.AssemblyInfo.cs
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Repositories\obj\Release\net7.0\Tenaris.Confab.Dopeless.Repositories.csproj.CoreCompileInputs.cache
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Repositories\obj\Release\net7.0\Tenaris.Confab.Dopeless.Repositories.csproj.CopyComplete
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Repositories\obj\Release\net7.0\Tenaris.Confab.Dopeless.Repositories.dll
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Repositories\obj\Release\net7.0\refint\Tenaris.Confab.Dopeless.Repositories.dll
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Repositories\obj\Release\net7.0\Tenaris.Confab.Dopeless.Repositories.pdb
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Repositories\obj\Release\net7.0\ref\Tenaris.Confab.Dopeless.Repositories.dll

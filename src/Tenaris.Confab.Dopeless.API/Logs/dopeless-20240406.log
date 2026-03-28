@@ -1,0 +1,19 @@
+[2024-04-06 09:05:46.321 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-04-06 09:05:46.524 -03:00  INF]  Creating key {cc49719a-f868-450b-9de0-0a7b875c2dd1} with creation date 2024-04-06 12:05:46Z, activation date 2024-04-06 12:05:46Z, and expiration date 2024-07-05 12:05:46Z.
+[2024-04-06 09:05:46.545 -03:00  INF]  Writing data to file 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys\key-cc49719a-f868-450b-9de0-0a7b875c2dd1.xml'.
+[2024-04-06 09:05:47.623 -03:00  INF]  Now listening on: https://localhost:5001
+[2024-04-06 09:05:47.630 -03:00  INF]  Now listening on: http://localhost:5000
+[2024-04-06 09:05:47.635 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2024-04-06 09:05:47.635 -03:00  INF]  Hosting environment: Development
+[2024-04-06 09:05:47.636 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2024-04-06 09:05:48.771 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2024-04-06 09:05:49.297 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2024-04-06 09:05:49.297 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2024-04-06 09:05:49.301 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 535.1982ms
+[2024-04-06 09:05:49.318 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12385 application/javascript;+charset=utf-8 21.4528ms
+[2024-04-06 09:05:49.358 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 61.1824ms
+[2024-04-06 09:05:49.527 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2024-04-06 09:05:49.598 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/favicon-32x32.png - -
+[2024-04-06 09:05:49.619 -03:00  INF]  Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+[2024-04-06 09:05:49.620 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/favicon-32x32.png - - - 200 628 image/png 21.8315ms
+[2024-04-06 09:05:49.785 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 257.7945ms

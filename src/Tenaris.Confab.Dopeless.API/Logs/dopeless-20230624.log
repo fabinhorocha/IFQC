@@ -1,0 +1,75 @@
+[2023-06-24 12:34:55.810 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-24 12:34:56.351 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-24 12:34:56.351 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-24 12:34:56.353 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-24 12:34:56.353 -03:00  INF]  Hosting environment: Development
+[2023-06-24 12:34:56.353 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-24 12:35:00.862 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-24 12:35:01.191 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 330.4894ms
+[2023-06-24 12:35:03.106 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui-bundle.js - -
+[2023-06-24 12:35:03.106 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-24 12:35:03.106 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui.css - -
+[2023-06-24 12:35:03.106 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui-standalone-preset.js - -
+[2023-06-24 12:35:03.106 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-24 12:35:03.128 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 22.2749ms
+[2023-06-24 12:35:03.137 -03:00  INF]  The file /swagger-ui-standalone-preset.js was not modified
+[2023-06-24 12:35:03.137 -03:00  INF]  The file /swagger-ui.css was not modified
+[2023-06-24 12:35:03.137 -03:00  INF]  The file /swagger-ui-bundle.js was not modified
+[2023-06-24 12:35:03.138 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui-standalone-preset.js - - - 304 - text/javascript 32.1730ms
+[2023-06-24 12:35:03.138 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui-bundle.js - - - 304 - text/javascript 32.6268ms
+[2023-06-24 12:35:03.138 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui.css - - - 304 - text/css 32.5478ms
+[2023-06-24 12:35:03.173 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 67.5651ms
+[2023-06-24 12:35:08.570 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-24 12:35:08.688 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 118.0799ms
+[2023-06-24 12:36:13.116 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/login application/json 66
+[2023-06-24 12:36:14.059 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-06-24 12:36:14.078 -03:00  INF]  Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO] Login(Tenaris.Confab.Dopeless.Application.DTO.RequestUserDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2023-06-24 12:36:15.251 -03:00  INF]  Valida_Login: {
+  "Cod": 20000.0,
+  "Msg": "Gravação realizada com sucesso !"
+}. 
+[2023-06-24 12:36:15.545 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO'.
+[2023-06-24 12:36:15.573 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API) in 1489.7832ms
+[2023-06-24 12:36:15.575 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-06-24 12:36:15.576 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/login application/json 66 - 200 - application/json;+charset=utf-8 2459.2307ms
+[2023-06-24 12:36:20.041 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRoute/F/C/CASIN/49901 02 001 - -
+[2023-06-24 12:36:20.086 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRoute (Tenaris.Confab.Dopeless.API)'
+[2023-06-24 12:36:20.088 -03:00  INF]  Route matched with {action = "GetRoute", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetRoute(System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-06-24 12:36:20.255 -03:00  INF]  GetRoute -> PR_EXIBIR_ROTA_APLICACAO: {
+  "P_EMPR_CD": "COIN",
+  "P_FABR_CD": "F",
+  "P_CADA_CD_TP_FABRICA": "C",
+  "P_TIPR_CD": "CASIN",
+  "P_CADA_CD_SUPERFICIE": "N",
+  "P_APLI_NR_OBRA": "49901",
+  "P_APLI_NR_LINHA": "02",
+  "P_APLI_CT_ENTRE": "001",
+  "P_LOPR_CD": "",
+  "CursorResult": [
+    {
+      "ROPO_SEQ_ORDEM": 1,
+      "ROPO_IN_OBRIGATORIO": "S",
+      "POTR_CD": "ENTFB",
+      "POTR_NM": "ENTRADA  FÁBRICA / ENTRANCE FACTORY",
+      "SEL": 0.0
+    },
+    {
+      "ROPO_SEQ_ORDEM": 2,
+      "ROPO_IN_OBRIGATORIO": "S",
+      "POTR_CD": "TORQ",
+      "POTR_NM": "TORQUEADEIRA WETHERFOR",
+      "SEL": 0.0
+    },
+    {
+      "ROPO_SEQ_ORDEM": 3,
+      "ROPO_IN_OBRIGATORIO": "S",
+      "POTR_CD": "SAIFB",
+      "POTR_NM": "SAÍDA FÁBRICA / FACTORY OUTPUT",
+      "SEL": 0.0
+    }
+  ]
+}. 
+[2023-06-24 12:36:20.284 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO'.
+[2023-06-24 12:36:20.288 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRoute (Tenaris.Confab.Dopeless.API) in 199.2176ms
+[2023-06-24 12:36:20.288 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRoute (Tenaris.Confab.Dopeless.API)'
+[2023-06-24 12:36:20.288 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetRoute/F/C/CASIN/49901 02 001 - - - 200 - application/json;+charset=utf-8 247.0383ms

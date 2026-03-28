@@ -1,0 +1,2533 @@
+[2024-03-28 09:25:35.590 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-03-28 09:25:36.126 -03:00  INF]  Now listening on: https://localhost:5001
+[2024-03-28 09:25:36.127 -03:00  INF]  Now listening on: http://localhost:5000
+[2024-03-28 09:25:36.128 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2024-03-28 09:25:36.129 -03:00  INF]  Hosting environment: Development
+[2024-03-28 09:25:36.129 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2024-03-28 09:25:37.020 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger - -
+[2024-03-28 09:25:37.084 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger - - - 301 0 - 64.9076ms
+[2024-03-28 09:25:37.093 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2024-03-28 09:25:37.286 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 193.0286ms
+[2024-03-28 09:25:37.292 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui.css - -
+[2024-03-28 09:25:37.292 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui-standalone-preset.js - -
+[2024-03-28 09:25:37.292 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/swagger-ui-bundle.js - -
+[2024-03-28 09:25:37.328 -03:00  INF]  Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+[2024-03-28 09:25:37.328 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui.css - - - 200 144929 text/css 36.9115ms
+[2024-03-28 09:25:37.333 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2024-03-28 09:25:37.337 -03:00  INF]  Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+[2024-03-28 09:25:37.339 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui-standalone-preset.js - - - 200 312163 text/javascript 46.6736ms
+[2024-03-28 09:25:37.340 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12386 application/javascript;+charset=utf-8 6.8212ms
+[2024-03-28 09:25:37.345 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2024-03-28 09:25:37.386 -03:00  INF]  Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+[2024-03-28 09:25:37.386 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/swagger-ui-bundle.js - - - 200 1061536 text/javascript 93.6066ms
+[2024-03-28 09:25:37.407 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 61.5618ms
+[2024-03-28 09:25:37.691 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2024-03-28 09:25:37.807 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/favicon-32x32.png - -
+[2024-03-28 09:25:37.808 -03:00  INF]  Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+[2024-03-28 09:25:37.808 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/favicon-32x32.png - - - 200 628 image/png 1.0862ms
+[2024-03-28 09:25:37.881 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 190.4513ms
+[2024-03-28 09:33:10.518 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/login application/json 66
+[2024-03-28 09:33:11.415 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:33:11.436 -03:00  INF]  Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO] Login(Tenaris.Confab.Dopeless.Application.DTO.RequestUserDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2024-03-28 09:33:14.977 -03:00  INF]  Valida_Login: {
+  "Cod": 20000.0,
+  "Msg": "Gravação realizada com sucesso !"
+}. 
+[2024-03-28 09:33:15.289 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO'.
+[2024-03-28 09:33:15.304 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API) in 3864.1758ms
+[2024-03-28 09:33:15.305 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:33:15.306 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/login application/json 66 - 200 - application/json;+charset=utf-8 4787.4117ms
+[2024-03-28 09:33:22.675 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 3954
+[2024-03-28 09:33:22.722 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:33:22.723 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2024-03-28 09:33:26.398 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 999009",
+  "OrderName": "49978 29 001",
+  "Plant": "LU",
+  "PlantType": "DOP",
+  "ProductType": "DOPEL",
+  "Surface": "E",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": false,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276088,
+      "InfrSeq": 217282,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EMPENO PONTA 1",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "RBDFC",
+          "DitsDefectPos": 10,
+          "DitsDefectExt": 10,
+          "DitsDefectDescr": "testes ",
+          "DitsDefectProf": 10,
+          "Reason": "M",
+          "TypeSolder": "F",
+          "IntuNr": 276088
+        }
+      ]
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276089,
+      "InfrSeq": 217283,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EMPENO PONTA 2",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276096,
+      "InfrSeq": 217292,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO CORPO ",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276097,
+      "InfrSeq": 217293,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO P1",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276098,
+      "InfrSeq": 217294,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO P2",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276110,
+      "InfrSeq": 217310,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "VISUAL",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276111,
+      "InfrSeq": 217311,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "VISUAL ROSCA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276150,
+      "InfrSeq": null,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "LAUDO DIMENSIONAL",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "Consumables": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": null,
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2024-03-28 09:33:29.815 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001"
+}. 
+[2024-03-28 09:33:31.796 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2024-03-28 09:33:34.415 -03:00  INF]  CheckNewInput -> PR_VERIFICA_NOVA_ENTRADA: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 0.0,
+  "p_ret_msg": "OK"
+}. 
+[2024-03-28 09:33:34.432 -03:00  INF]  CheckTrackingMTE -> PR_VERIFICA_PASSAGEM_COM_MTE: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_ret_cod": 0.0,
+  "p_ret_msg": null
+}. 
+[2024-03-28 09:33:34.523 -03:00  ERR]  ConsistUDT -> PR_CONSISTIR_UDT_BENEF_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_tubo_qt_kg": null,
+  "p_tubo_qt_mm_co": null,
+  "p_tipo_acao": "VALIDAR",
+  "p_resposta_operador": 0.0,
+  "p_matricula_contorno": -1.0,
+  "p_senha_contorno": "",
+  "p_matricula_contorno_dimens": -1.0,
+  "p_senha_contorno_dimens": null,
+  "p_udt_dt_aa_principal": null,
+  "p_udt_cd_fa_principal": null,
+  "p_udt_nr_se_principal": null,
+  "p_erro_dimensional": null,
+  "p_ret_cod": 2.0,
+  "p_ret_msg": "Deseja realizar o retorno da UDT para este posto?",
+  "p_question": 0.0,
+  "p_numero_resposta": null
+}. Deseja realizar o retorno da UDT para este posto?
+[2024-03-28 09:33:34.550 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2024-03-28 09:33:34.564 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API) in 11840.2541ms
+[2024-03-28 09:33:34.564 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:33:34.564 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 3954 - 400 - application/json;+charset=utf-8 11888.9331ms
+[2024-03-28 09:34:30.269 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 3953
+[2024-03-28 09:34:30.273 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:34:30.273 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2024-03-28 09:34:32.067 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 999009",
+  "OrderName": "49978 29 001",
+  "Plant": "LU",
+  "PlantType": "DOP",
+  "ProductType": "DOPEL",
+  "Surface": "E",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": true,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276088,
+      "InfrSeq": 217282,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EMPENO PONTA 1",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "RBDFC",
+          "DitsDefectPos": 10,
+          "DitsDefectExt": 10,
+          "DitsDefectDescr": "testes ",
+          "DitsDefectProf": 10,
+          "Reason": "M",
+          "TypeSolder": "F",
+          "IntuNr": 276088
+        }
+      ]
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276089,
+      "InfrSeq": 217283,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EMPENO PONTA 2",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276096,
+      "InfrSeq": 217292,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO CORPO ",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276097,
+      "InfrSeq": 217293,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO P1",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276098,
+      "InfrSeq": 217294,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO P2",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276110,
+      "InfrSeq": 217310,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "VISUAL",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276111,
+      "InfrSeq": 217311,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "VISUAL ROSCA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276150,
+      "InfrSeq": null,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "LAUDO DIMENSIONAL",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "Consumables": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": null,
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2024-03-28 09:34:33.537 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001"
+}. 
+[2024-03-28 09:34:33.546 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2024-03-28 09:34:33.655 -03:00  INF]  ReturnTube -> PR_RETORNO_TUBO_LINHA_BENEF: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_acao": "RETORNAR",
+  "p_tubo_qt_mm_co": 12700.0,
+  "p_tubo_qt_kg": 2100.0,
+  "p_cada_cd_tp_udt": "T",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "UDT retornada para o posto com sucesso."
+}. 
+[2024-03-28 09:34:33.684 -03:00  INF]  CheckNewInput -> PR_VERIFICA_NOVA_ENTRADA: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 0.0,
+  "p_ret_msg": "OK"
+}. 
+[2024-03-28 09:34:33.697 -03:00  INF]  CheckTrackingMTE -> PR_VERIFICA_PASSAGEM_COM_MTE: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_ret_cod": 0.0,
+  "p_ret_msg": null
+}. 
+[2024-03-28 09:34:33.710 -03:00  INF]  ConsistUDT -> PR_CONSISTIR_UDT_BENEF_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_tubo_qt_kg": null,
+  "p_tubo_qt_mm_co": null,
+  "p_tipo_acao": "VALIDAR",
+  "p_resposta_operador": 0.0,
+  "p_matricula_contorno": -1.0,
+  "p_senha_contorno": "",
+  "p_matricula_contorno_dimens": -1.0,
+  "p_senha_contorno_dimens": null,
+  "p_udt_dt_aa_principal": null,
+  "p_udt_cd_fa_principal": null,
+  "p_udt_nr_se_principal": null,
+  "p_erro_dimensional": null,
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK",
+  "p_question": 0.0,
+  "p_numero_resposta": null
+}. 
+[2024-03-28 09:34:35.050 -03:00  INF]  RegisterInspections -> PR_MANTER_H_INSP_EXEC_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_pie_cd": "LU-000001/24",
+  "p_pie_cd_rev": 3,
+  "p_inpr_seq": 276088.0,
+  "p_infr_seq": 217282.0,
+  "p_ietu_qt_verificada": null,
+  "p_ietu_in_result": "N",
+  "p_ignorar_valor": "",
+  "p_hiex_anexo": "",
+  "p_hiex_seq": 29084991.0,
+  "p_hiex_anexo_out": null
+}. 
+[2024-03-28 09:34:35.797 -03:00  ERR]  RegisterDefects: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "ENTFB",
+  "p_pie_cd": "LU-000001/24",
+  "p_pie_cd_rev": 3,
+  "p_inpr_seq": 276088,
+  "p_infr_seq": 217282,
+  "p_ietu_qt_verificada": null,
+  "p_ietu_in_result": "N",
+  "p_ignorar_valor": "",
+  "p_hiex_anexo": "",
+  "inpr_descr": "EMPENO PONTA 1",
+  "p_hiex_seq": 29084991.0,
+  "p_hiex_anexo_out": "",
+  "p_instrumentos": [],
+  "p_defeitos": [
+    {
+      "p_acao": "REPARO",
+      "p_rpef_seq": null,
+      "p_seq_defeito": null,
+      "p_sinete": null,
+      "p_operador": null,
+      "p_posto": "ENTFB",
+      "p_dits_nr": null,
+      "p_otde_cd": "RBDFC",
+      "p_dits_pos_def": 10,
+      "p_dits_ext_def": 10,
+      "p_dits_descr_def": "testes ",
+      "p_dits_prof_def": 10,
+      "p_cada_cd_motivo": "M",
+      "p_cada_cd_tp_solda": "F",
+      "p_intu_nr": 276088
+    }
+  ]
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-06550: linha 1, coluna 37:
+PLS-00302: o componente 'PR_MANTER_DEFXINSP_IDENT_SRQ' deve ser declarado
+ORA-06550: linha 1, coluna 7:
+PL/SQL: Statement ignored
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\BaseRepository.cs:line 190
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1_BeneficiamentosRepository.PR_MANTER_DEFXINSP_IDENT_SRQ(ManterDefInspModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1_BeneficiamentosRepository.cs:line 451
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1_BeneficiamentosService.RegisterDefects(RecuperarAplicXTuboModel recuperarAplicXTuboModel, RegistrarInspecaoModel inspection, OracleConnection dbConn, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1_BeneficiamentosService.cs:line 650
+[2024-03-28 09:34:35.814 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2024-03-28 09:34:35.829 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API) in 5556.0408ms
+[2024-03-28 09:34:35.830 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:34:35.830 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 3953 - 400 - application/json;+charset=utf-8 5560.6700ms
+[2024-03-28 09:34:46.910 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 3953
+[2024-03-28 09:34:46.911 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:34:46.911 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2024-03-28 09:34:49.960 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 999009",
+  "OrderName": "49978 29 001",
+  "Plant": "LU",
+  "PlantType": "DOP",
+  "ProductType": "DOPEL",
+  "Surface": "E",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": true,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276088,
+      "InfrSeq": 217282,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EMPENO PONTA 1",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "RBDFC",
+          "DitsDefectPos": 10,
+          "DitsDefectExt": 10,
+          "DitsDefectDescr": "testes ",
+          "DitsDefectProf": 10,
+          "Reason": "M",
+          "TypeSolder": "F",
+          "IntuNr": 276088
+        }
+      ]
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276089,
+      "InfrSeq": 217283,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EMPENO PONTA 2",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276096,
+      "InfrSeq": 217292,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO CORPO ",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276097,
+      "InfrSeq": 217293,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO P1",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276098,
+      "InfrSeq": 217294,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO P2",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276110,
+      "InfrSeq": 217310,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "VISUAL",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276111,
+      "InfrSeq": 217311,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "VISUAL ROSCA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276150,
+      "InfrSeq": null,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "LAUDO DIMENSIONAL",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "Consumables": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": null,
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2024-03-28 09:35:09.768 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001"
+}. 
+[2024-03-28 09:35:10.341 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2024-03-28 09:35:11.792 -03:00  ERR]  ReturnTube -> PR_RETORNO_TUBO_LINHA_BENEF: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_acao": "RETORNAR",
+  "p_tubo_qt_mm_co": 12700.0,
+  "p_tubo_qt_kg": 2100.0,
+  "p_cada_cd_tp_udt": "T",
+  "p_ret_cod": -1.0,
+  "p_ret_msg": "Não existe liberação desta UDT na aplicação informada"
+}. Não existe liberação desta UDT na aplicação informada
+[2024-03-28 09:35:18.315 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2024-03-28 09:35:18.318 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API) in 31406.5503ms
+[2024-03-28 09:35:18.318 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:35:18.319 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 3953 - 400 - application/json;+charset=utf-8 31408.2836ms
+[2024-03-28 09:35:35.588 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 3953
+[2024-03-28 09:35:35.612 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:35:35.613 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2024-03-28 09:35:37.531 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 999009",
+  "OrderName": "49978 29 001",
+  "Plant": "LU",
+  "PlantType": "DOP",
+  "ProductType": "DOPEL",
+  "Surface": "E",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": true,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276088,
+      "InfrSeq": 217282,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EMPENO PONTA 1",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "RBDFC",
+          "DitsDefectPos": 10,
+          "DitsDefectExt": 10,
+          "DitsDefectDescr": "testes ",
+          "DitsDefectProf": 10,
+          "Reason": "M",
+          "TypeSolder": "F",
+          "IntuNr": 276088
+        }
+      ]
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276089,
+      "InfrSeq": 217283,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EMPENO PONTA 2",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276096,
+      "InfrSeq": 217292,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO CORPO ",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276097,
+      "InfrSeq": 217293,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO P1",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276098,
+      "InfrSeq": 217294,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO P2",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276110,
+      "InfrSeq": 217310,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "VISUAL",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276111,
+      "InfrSeq": 217311,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "VISUAL ROSCA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276150,
+      "InfrSeq": null,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "LAUDO DIMENSIONAL",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "Consumables": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": null,
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2024-03-28 09:35:39.002 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001"
+}. 
+[2024-03-28 09:35:39.012 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2024-03-28 09:35:39.039 -03:00  ERR]  ReturnTube -> PR_RETORNO_TUBO_LINHA_BENEF: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_acao": "RETORNAR",
+  "p_tubo_qt_mm_co": 12700.0,
+  "p_tubo_qt_kg": 2100.0,
+  "p_cada_cd_tp_udt": "T",
+  "p_ret_cod": -1.0,
+  "p_ret_msg": "Não existe liberação desta UDT na aplicação informada"
+}. Não existe liberação desta UDT na aplicação informada
+[2024-03-28 09:35:39.059 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2024-03-28 09:35:39.060 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API) in 3446.912ms
+[2024-03-28 09:35:39.061 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:35:39.061 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 3953 - 400 - application/json;+charset=utf-8 3475.4527ms
+[2024-03-28 09:35:50.839 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 3953
+[2024-03-28 09:35:50.839 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:35:50.840 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2024-03-28 09:35:52.456 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 999009",
+  "OrderName": "49978 29 001",
+  "Plant": "LU",
+  "PlantType": "DOP",
+  "ProductType": "DOPEL",
+  "Surface": "E",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": true,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276088,
+      "InfrSeq": 217282,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EMPENO PONTA 1",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "RBDFC",
+          "DitsDefectPos": 10,
+          "DitsDefectExt": 10,
+          "DitsDefectDescr": "testes ",
+          "DitsDefectProf": 10,
+          "Reason": "M",
+          "TypeSolder": "F",
+          "IntuNr": 276088
+        }
+      ]
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276089,
+      "InfrSeq": 217283,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EMPENO PONTA 2",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276096,
+      "InfrSeq": 217292,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO CORPO ",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276097,
+      "InfrSeq": 217293,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO P1",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276098,
+      "InfrSeq": 217294,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO P2",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276110,
+      "InfrSeq": 217310,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "VISUAL",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276111,
+      "InfrSeq": 217311,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "VISUAL ROSCA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276150,
+      "InfrSeq": null,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "LAUDO DIMENSIONAL",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "Consumables": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": null,
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2024-03-28 09:35:53.838 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001"
+}. 
+[2024-03-28 09:35:53.847 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2024-03-28 09:35:53.876 -03:00  ERR]  ReturnTube -> PR_RETORNO_TUBO_LINHA_BENEF: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_acao": "RETORNAR",
+  "p_tubo_qt_mm_co": 12700.0,
+  "p_tubo_qt_kg": 2100.0,
+  "p_cada_cd_tp_udt": "T",
+  "p_ret_cod": -1.0,
+  "p_ret_msg": "Não existe liberação desta UDT na aplicação informada"
+}. Não existe liberação desta UDT na aplicação informada
+[2024-03-28 09:35:53.894 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2024-03-28 09:35:53.894 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API) in 3054.371ms
+[2024-03-28 09:35:53.895 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:35:53.895 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 3953 - 400 - application/json;+charset=utf-8 3056.5546ms
+[2024-03-28 09:36:18.578 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 3953
+[2024-03-28 09:36:18.579 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:36:18.579 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2024-03-28 09:36:21.651 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 999009",
+  "OrderName": "49978 29 001",
+  "Plant": "LU",
+  "PlantType": "DOP",
+  "ProductType": "DOPEL",
+  "Surface": "E",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": true,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276088,
+      "InfrSeq": 217282,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EMPENO PONTA 1",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "RBDFC",
+          "DitsDefectPos": 10,
+          "DitsDefectExt": 10,
+          "DitsDefectDescr": "testes ",
+          "DitsDefectProf": 10,
+          "Reason": "M",
+          "TypeSolder": "F",
+          "IntuNr": 276088
+        }
+      ]
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276089,
+      "InfrSeq": 217283,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EMPENO PONTA 2",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276096,
+      "InfrSeq": 217292,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO CORPO ",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276097,
+      "InfrSeq": 217293,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO P1",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276098,
+      "InfrSeq": 217294,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO P2",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276110,
+      "InfrSeq": 217310,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "VISUAL",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276111,
+      "InfrSeq": 217311,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "VISUAL ROSCA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276150,
+      "InfrSeq": null,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "LAUDO DIMENSIONAL",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "Consumables": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": null,
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2024-03-28 09:36:33.504 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001"
+}. 
+[2024-03-28 09:36:39.461 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2024-03-28 09:36:41.273 -03:00  ERR]  ReturnTube -> PR_RETORNO_TUBO_LINHA_BENEF: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_acao": "RETORNAR",
+  "p_tubo_qt_mm_co": 12700.0,
+  "p_tubo_qt_kg": 2100.0,
+  "p_cada_cd_tp_udt": "T",
+  "p_ret_cod": -1.0,
+  "p_ret_msg": "Não existe liberação desta UDT na aplicação informada"
+}. Não existe liberação desta UDT na aplicação informada
+[2024-03-28 09:36:45.573 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2024-03-28 09:36:45.573 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API) in 26993.8254ms
+[2024-03-28 09:36:45.573 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:36:45.573 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 3953 - 400 - application/json;+charset=utf-8 26995.3400ms
+[2024-03-28 09:36:49.011 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 3953
+[2024-03-28 09:36:49.012 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:36:49.012 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2024-03-28 09:36:52.413 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 999009",
+  "OrderName": "49978 29 001",
+  "Plant": "LU",
+  "PlantType": "DOP",
+  "ProductType": "DOPEL",
+  "Surface": "E",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": true,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276088,
+      "InfrSeq": 217282,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EMPENO PONTA 1",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "RBDFC",
+          "DitsDefectPos": 10,
+          "DitsDefectExt": 10,
+          "DitsDefectDescr": "testes ",
+          "DitsDefectProf": 10,
+          "Reason": "M",
+          "TypeSolder": "F",
+          "IntuNr": 276088
+        }
+      ]
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276089,
+      "InfrSeq": 217283,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EMPENO PONTA 2",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276096,
+      "InfrSeq": 217292,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO CORPO ",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276097,
+      "InfrSeq": 217293,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO P1",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276098,
+      "InfrSeq": 217294,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO P2",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276110,
+      "InfrSeq": 217310,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "VISUAL",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276111,
+      "InfrSeq": 217311,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "VISUAL ROSCA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276150,
+      "InfrSeq": null,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "LAUDO DIMENSIONAL",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "Consumables": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": null,
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2024-03-28 09:37:02.367 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001"
+}. 
+[2024-03-28 09:37:04.375 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2024-03-28 09:37:09.613 -03:00  INF]  CheckNewInput -> PR_VERIFICA_NOVA_ENTRADA: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 0.0,
+  "p_ret_msg": "OK"
+}. 
+[2024-03-28 09:37:10.402 -03:00  INF]  CheckTrackingMTE -> PR_VERIFICA_PASSAGEM_COM_MTE: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_ret_cod": 0.0,
+  "p_ret_msg": null
+}. 
+[2024-03-28 09:37:12.072 -03:00  INF]  ConsistUDT -> PR_CONSISTIR_UDT_BENEF_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_tubo_qt_kg": null,
+  "p_tubo_qt_mm_co": null,
+  "p_tipo_acao": "VALIDAR",
+  "p_resposta_operador": 0.0,
+  "p_matricula_contorno": -1.0,
+  "p_senha_contorno": "",
+  "p_matricula_contorno_dimens": -1.0,
+  "p_senha_contorno_dimens": null,
+  "p_udt_dt_aa_principal": null,
+  "p_udt_cd_fa_principal": null,
+  "p_udt_nr_se_principal": null,
+  "p_erro_dimensional": null,
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK",
+  "p_question": 0.0,
+  "p_numero_resposta": null
+}. 
+[2024-03-28 09:37:21.990 -03:00  INF]  RegisterInspections -> PR_MANTER_H_INSP_EXEC_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_pie_cd": "LU-000001/24",
+  "p_pie_cd_rev": 3,
+  "p_inpr_seq": 276088.0,
+  "p_infr_seq": 217282.0,
+  "p_ietu_qt_verificada": null,
+  "p_ietu_in_result": "N",
+  "p_ignorar_valor": "",
+  "p_hiex_anexo": "",
+  "p_hiex_seq": 29084992.0,
+  "p_hiex_anexo_out": null
+}. 
+[2024-03-28 09:38:58.866 -03:00  ERR]  RegisterDefects: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "ENTFB",
+  "p_pie_cd": "LU-000001/24",
+  "p_pie_cd_rev": 3,
+  "p_inpr_seq": 276088,
+  "p_infr_seq": 217282,
+  "p_ietu_qt_verificada": null,
+  "p_ietu_in_result": "N",
+  "p_ignorar_valor": "",
+  "p_hiex_anexo": "",
+  "inpr_descr": "EMPENO PONTA 1",
+  "p_hiex_seq": 29084992.0,
+  "p_hiex_anexo_out": "",
+  "p_instrumentos": [],
+  "p_defeitos": [
+    {
+      "p_acao": "REPARO",
+      "p_rpef_seq": null,
+      "p_seq_defeito": null,
+      "p_sinete": null,
+      "p_operador": null,
+      "p_posto": "ENTFB",
+      "p_dits_nr": null,
+      "p_otde_cd": "RBDFC",
+      "p_dits_pos_def": 10,
+      "p_dits_ext_def": 10,
+      "p_dits_descr_def": "testes ",
+      "p_dits_prof_def": 10,
+      "p_cada_cd_motivo": "M",
+      "p_cada_cd_tp_solda": "F",
+      "p_intu_nr": 276088
+    }
+  ]
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-06550: linha 1, coluna 37:
+PLS-00302: o componente 'PR_MANTER_DEFXINSP_IDENT_SRQ' deve ser declarado
+ORA-06550: linha 1, coluna 7:
+PL/SQL: Statement ignored
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\BaseRepository.cs:line 190
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1_BeneficiamentosRepository.PR_MANTER_DEFXINSP_IDENT_SRQ(ManterDefInspModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1_BeneficiamentosRepository.cs:line 451
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1_BeneficiamentosService.RegisterDefects(RecuperarAplicXTuboModel recuperarAplicXTuboModel, RegistrarInspecaoModel inspection, OracleConnection dbConn, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1_BeneficiamentosService.cs:line 650
+[2024-03-28 09:48:55.555 -03:00  ERR]  RegisterDefects: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "ENTFB",
+  "p_pie_cd": "LU-000001/24",
+  "p_pie_cd_rev": 3,
+  "p_inpr_seq": 276088,
+  "p_infr_seq": 217282,
+  "p_ietu_qt_verificada": null,
+  "p_ietu_in_result": "N",
+  "p_ignorar_valor": "",
+  "p_hiex_anexo": "",
+  "inpr_descr": "EMPENO PONTA 1",
+  "p_hiex_seq": 29084992.0,
+  "p_hiex_anexo_out": "",
+  "p_instrumentos": [],
+  "p_defeitos": [
+    {
+      "p_acao": "REPARO",
+      "p_rpef_seq": null,
+      "p_seq_defeito": null,
+      "p_sinete": null,
+      "p_operador": null,
+      "p_posto": "ENTFB",
+      "p_dits_nr": null,
+      "p_otde_cd": "RBDFC",
+      "p_dits_pos_def": 10,
+      "p_dits_ext_def": 10,
+      "p_dits_descr_def": "testes ",
+      "p_dits_prof_def": 10,
+      "p_cada_cd_motivo": "M",
+      "p_cada_cd_tp_solda": "F",
+      "p_intu_nr": 276088
+    }
+  ]
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): Erro Oracle ORA-12571 encontrado
+ ---> OracleInternal.Network.NetworkException (0x80004005): Erro Oracle ORA-12571 encontrado
+ ---> System.Net.Sockets.SocketException (10054): Foi forçado o cancelamento de uma conexão existente pelo host remoto.
+   at OracleInternal.Network.TcpTransportAdapter.Send(OraBuf OB)
+   at OracleInternal.Network.TcpTransportAdapter.Send(OraBuf OB)
+   at OracleInternal.Network.WriterStream.Write(OraBuf OB)
+   at OracleInternal.TTC.OraBufWriter.FlushData()
+   at OracleInternal.TTC.TTCExecuteSql.WriteOall8Message(Byte[] sqlStmtByteStream, Int32 cursorId, Byte[] describeInfoHash, Int64 dbChangeRegistrationId, Int64 executeOptions, ColumnDescribeInfo[] colDefinesInfoArray, Int32 longFetchSize, Int32 arrayBindCount, Int32 numDefineCols, Int64 noOfRowsToFetch, SqlStatementType stmtType, MarshalBindParameterValueHelper& marshalBindParamsHelper, Int32 startIndex)
+   at Oracle.ManagedDataAccess.Client.OracleException.HandleError(OracleTraceLevel level, OracleTraceTag tag, OracleTraceClassName className, OracleTraceFuncName funcName, Exception ex, OracleLogicalTransaction oracleLogicalTransaction)
+   at OracleInternal.TTC.TTCExecuteSql.WriteOall8Message(Byte[] sqlStmtByteStream, Int32 cursorId, Byte[] describeInfoHash, Int64 dbChangeRegistrationId, Int64 executeOptions, ColumnDescribeInfo[] colDefinesInfoArray, Int32 longFetchSize, Int32 arrayBindCount, Int32 numDefineCols, Int64 noOfRowsToFetch, SqlStatementType stmtType, MarshalBindParameterValueHelper& marshalBindParamsHelper, Int32 startIndex)
+   at OracleInternal.TTC.TTCExecuteSql.SendExecuteRequest(OracleConnectionImpl commImpl, Byte[] sqlStmtByteStream, Boolean bHasReturningClause, Int32 cursorId, Byte[] describeInfoHash, Int64 dbChangeRegistrationId, ColumnDescribeInfo[] columnDefines, Int64 noOfRowsToFetch, Boolean parse, Boolean execute, Boolean fetch, Boolean define, Boolean bAutoCommit, Boolean bDisableCompressedFetch, SqlStatementType stmtType, Int32 longFetchSize, Int32 arrayBindCount, Int64[] scnForSnapshot, MarshalBindParameterValueHelper& marshalBindParamsHelper, Int32 startIndex)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\BaseRepository.cs:line 190
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1_BeneficiamentosRepository.PR_MANTER_DEFXINSP_IDENT_SRQ(ManterDefInspModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1_BeneficiamentosRepository.cs:line 451
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1_BeneficiamentosService.RegisterDefects(RecuperarAplicXTuboModel recuperarAplicXTuboModel, RegistrarInspecaoModel inspection, OracleConnection dbConn, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1_BeneficiamentosService.cs:line 650
+[2024-03-28 09:48:55.559 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2024-03-28 09:48:55.560 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API) in 726547.4781ms
+[2024-03-28 09:48:55.560 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:48:55.560 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 3953 - 400 - application/json;+charset=utf-8 726548.5385ms
+[2024-03-28 09:49:01.462 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 3953
+[2024-03-28 09:49:01.463 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:49:01.464 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2024-03-28 09:49:10.359 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 999009",
+  "OrderName": "49978 29 001",
+  "Plant": "LU",
+  "PlantType": "DOP",
+  "ProductType": "DOPEL",
+  "Surface": "E",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": true,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276088,
+      "InfrSeq": 217282,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EMPENO PONTA 1",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "RBDFC",
+          "DitsDefectPos": 10,
+          "DitsDefectExt": 10,
+          "DitsDefectDescr": "testes ",
+          "DitsDefectProf": 10,
+          "Reason": "M",
+          "TypeSolder": "F",
+          "IntuNr": 276088
+        }
+      ]
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276089,
+      "InfrSeq": 217283,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EMPENO PONTA 2",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276096,
+      "InfrSeq": 217292,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO CORPO ",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276097,
+      "InfrSeq": 217293,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO P1",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276098,
+      "InfrSeq": 217294,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO P2",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276110,
+      "InfrSeq": 217310,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "VISUAL",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276111,
+      "InfrSeq": 217311,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "VISUAL ROSCA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276150,
+      "InfrSeq": null,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "LAUDO DIMENSIONAL",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "Consumables": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": null,
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2024-03-28 09:50:06.765 -03:00  ERR]  Consistir_Tubo_Bene_Srq: {
+  "p_usuario": "2000",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "ENTFB",
+  "p_olar_patio": null,
+  "p_olar_quadra": null,
+  "p_olar_lote": null
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-12545: Transporte de Rede: não é possível resolver o nome do host
+ ---> OracleInternal.Network.NetworkException (0x80004005): ORA-12545: Transporte de Rede: não é possível resolver o nome do host
+ ---> System.Net.Sockets.SocketException (0x00002AF9): Este host não é conhecido.
+   at System.Net.Dns.GetHostEntryOrAddressesCore(String hostName, Boolean justAddresses, AddressFamily addressFamily, Int64 startingTimestamp)
+   at System.Net.Dns.GetHostAddresses(String hostNameOrAddress, AddressFamily family)
+   at OracleInternal.Network.TcpTransportAdapter.Connect(ConnectionOption conOption)
+   at OracleInternal.Network.OracleCommunication.DoConnect(String tnsDescriptor)
+   at OracleInternal.Network.OracleCommunication.Connect(String tnsDescriptor, Boolean doNAHandshake, String IName, ConnectionOption CO)
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.Connect(ConnectionString cs, Boolean bOpenEndUserSession, OracleConnection connRefForCriteria, String instanceName)
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1_BeneficiamentosService.ConfirmPieceEntry(DadosPadraoTuboModel dataPieceModel, List`1 pAccessories, List`1 pInspections, List`1 pNotes, List`1 pConsumables, GerarMTEModel pGerarMTE, RegistrarTuboPulmaoModel pRegisterPulmao, Boolean confirmNewInput, SituacaoLiberacaoModel& situacaoLiberacao, Boolean& askForConfirmation, Boolean& askForConfirmationReturn, Boolean& askForConfirmationMTE, Boolean& askConfirmTransfAplic, Boolean& askConfirmTransfTuboXAplic, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1_BeneficiamentosService.cs:line 157
+[2024-03-28 09:50:06.766 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2024-03-28 09:50:06.769 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API) in 65305.0022ms
+[2024-03-28 09:50:06.770 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:50:06.773 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 3953 - 400 - application/json;+charset=utf-8 65310.2973ms
+[2024-03-28 09:50:17.810 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 3953
+[2024-03-28 09:50:17.810 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:50:17.811 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2024-03-28 09:50:20.053 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 999009",
+  "OrderName": "49978 29 001",
+  "Plant": "LU",
+  "PlantType": "DOP",
+  "ProductType": "DOPEL",
+  "Surface": "E",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": true,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276088,
+      "InfrSeq": 217282,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EMPENO PONTA 1",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "RBDFC",
+          "DitsDefectPos": 10,
+          "DitsDefectExt": 10,
+          "DitsDefectDescr": "testes ",
+          "DitsDefectProf": 10,
+          "Reason": "M",
+          "TypeSolder": "F",
+          "IntuNr": 276088
+        }
+      ]
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276089,
+      "InfrSeq": 217283,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EMPENO PONTA 2",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276096,
+      "InfrSeq": 217292,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO CORPO ",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276097,
+      "InfrSeq": 217293,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO P1",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276098,
+      "InfrSeq": 217294,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO P2",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276110,
+      "InfrSeq": 217310,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "VISUAL",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276111,
+      "InfrSeq": 217311,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "VISUAL ROSCA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276150,
+      "InfrSeq": null,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "LAUDO DIMENSIONAL",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "Consumables": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": null,
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2024-03-28 09:50:24.499 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001"
+}. 
+[2024-03-28 09:50:27.201 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2024-03-28 09:50:28.064 -03:00  ERR]  ReturnTube -> PR_RETORNO_TUBO_LINHA_BENEF: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_acao": "RETORNAR",
+  "p_tubo_qt_mm_co": 12700.0,
+  "p_tubo_qt_kg": 2100.0,
+  "p_cada_cd_tp_udt": "T",
+  "p_ret_cod": -1.0,
+  "p_ret_msg": "Não existe liberação desta UDT na aplicação informada"
+}. Não existe liberação desta UDT na aplicação informada
+[2024-03-28 09:50:28.083 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2024-03-28 09:50:28.083 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API) in 10272.337ms
+[2024-03-28 09:50:28.083 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:50:28.083 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 3953 - 400 - application/json;+charset=utf-8 10273.7675ms
+[2024-03-28 09:50:31.692 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 3953
+[2024-03-28 09:50:31.693 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2024-03-28 09:50:31.693 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2024-03-28 09:50:33.453 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 999009",
+  "OrderName": "49978 29 001",
+  "Plant": "LU",
+  "PlantType": "DOP",
+  "ProductType": "DOPEL",
+  "Surface": "E",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": true,
+  "askForConfirmationMTE": false,
+  "Inspections": [
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276088,
+      "InfrSeq": 217282,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EMPENO PONTA 1",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": [
+        {
+          "Action": "REPARO",
+          "RepairSeq": null,
+          "DefectSeq": null,
+          "Mark": null,
+          "UserCode": null,
+          "Station": "ENTFB",
+          "DitsNr": null,
+          "DefectCod": "RBDFC",
+          "DitsDefectPos": 10,
+          "DitsDefectExt": 10,
+          "DitsDefectDescr": "testes ",
+          "DitsDefectProf": 10,
+          "Reason": "M",
+          "TypeSolder": "F",
+          "IntuNr": 276088
+        }
+      ]
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276089,
+      "InfrSeq": 217283,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "EMPENO PONTA 2",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276096,
+      "InfrSeq": 217292,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO CORPO ",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276097,
+      "InfrSeq": 217293,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO P1",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276098,
+      "InfrSeq": 217294,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "OVALIZAÇÃO P2",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276110,
+      "InfrSeq": 217310,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "VISUAL",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276111,
+      "InfrSeq": 217311,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "VISUAL ROSCA",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    },
+    {
+      "PieCd": "LU-000001/24",
+      "PieCdRev": 3,
+      "InprSeq": 276150,
+      "InfrSeq": null,
+      "QtyVerify": null,
+      "InResult": "N",
+      "IgnoreValue": "",
+      "AttachFile": "",
+      "Description": "LAUDO DIMENSIONAL",
+      "Seq": 0.0,
+      "AttachFileOut": "",
+      "Tools": [],
+      "Defects": []
+    }
+  ],
+  "Accessories": null,
+  "Notes": null,
+  "Consumables": null,
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": null,
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2024-03-28 09:50:55.586 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001"
+}. 
+[2024-03-28 09:51:10.742 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2024-03-28 09:51:17.860 -03:00  INF]  CheckNewInput -> PR_VERIFICA_NOVA_ENTRADA: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 0.0,
+  "p_ret_msg": "OK"
+}. 
+[2024-03-28 09:51:18.528 -03:00  INF]  CheckTrackingMTE -> PR_VERIFICA_PASSAGEM_COM_MTE: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_ret_cod": 0.0,
+  "p_ret_msg": null
+}. 
+[2024-03-28 09:51:19.179 -03:00  INF]  ConsistUDT -> PR_CONSISTIR_UDT_BENEF_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "LU",
+  "p_cada_cd_tp_fabrica": "DOP",
+  "p_tipr_cd": "DOPEL",
+  "p_cada_cd_superficie": "E",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49978",
+  "p_apli_nr_linha": "29",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 999009,
+  "p_tubo_qt_kg": null,
+  "p_tubo_qt_mm_co": null,
+  "p_tipo_acao": "VALIDAR",
+  "p_resposta_operador": 0.0,
+  "p_matricula_contorno": -1.0,
+  "p_senha_contorno": "",
+  "p_matricula_contorno_dimens": -1.0,
+  "p_senha_contorno_dimens": null,
+  "p_udt_dt_aa_principal": null,
+  "p_udt_cd_fa_principal": null,
+  "p_udt_nr_se_principal": null,
+  "p_erro_dimensional": null,
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK",
+  "p_question": 0.0,
+  "p_numero_resposta": null
+}. 

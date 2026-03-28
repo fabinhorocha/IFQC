@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="12.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="7.0.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="7.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="7.0.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.2" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="6.25.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Tenaris.Confab.Core.Log\Tenaris.Confab.Core.Log.csproj" />
+    <ProjectReference Include="..\Tenaris.Confab.Dopeless.Domain.Core\Tenaris.Confab.Dopeless.Domain.Core.csproj" />
+    <ProjectReference Include="..\Tenaris.Confab.Dopeless.Domain\Tenaris.Confab.Dopeless.Domain.csproj" />
+    <ProjectReference Include="..\Tenaris.Confab.Dopeless.Repositories\Tenaris.Confab.Dopeless.Infrastructure.Repository.csproj" />
+  </ItemGroup>
+
+</Project>

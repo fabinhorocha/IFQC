@@ -1,0 +1,12 @@
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.Log\bin\Release\net7.0\Tenaris.Confab.Core.Log.deps.json
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.Log\bin\Release\net7.0\Tenaris.Confab.Core.Log.dll
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.Log\bin\Release\net7.0\Tenaris.Confab.Core.Log.pdb
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.Log\obj\Release\net7.0\Tenaris.Confab.Core.Log.csproj.AssemblyReference.cache
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.Log\obj\Release\net7.0\Tenaris.Confab.Core.Log.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.Log\obj\Release\net7.0\Tenaris.Confab.Core.Log.AssemblyInfoInputs.cache
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.Log\obj\Release\net7.0\Tenaris.Confab.Core.Log.AssemblyInfo.cs
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.Log\obj\Release\net7.0\Tenaris.Confab.Core.Log.csproj.CoreCompileInputs.cache
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.Log\obj\Release\net7.0\Tenaris.Confab.Core.Log.dll
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.Log\obj\Release\net7.0\refint\Tenaris.Confab.Core.Log.dll
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.Log\obj\Release\net7.0\Tenaris.Confab.Core.Log.pdb
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.Log\obj\Release\net7.0\ref\Tenaris.Confab.Core.Log.dll

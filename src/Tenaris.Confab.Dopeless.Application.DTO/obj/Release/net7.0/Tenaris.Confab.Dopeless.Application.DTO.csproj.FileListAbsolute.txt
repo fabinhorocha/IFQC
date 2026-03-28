@@ -1,0 +1,12 @@
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Application.DTO\bin\Release\net7.0\Tenaris.Confab.Dopeless.Application.DTO.deps.json
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Application.DTO\bin\Release\net7.0\Tenaris.Confab.Dopeless.Application.DTO.dll
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Application.DTO\bin\Release\net7.0\Tenaris.Confab.Dopeless.Application.DTO.pdb
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Application.DTO\obj\Release\net7.0\Tenaris.Confab.Dopeless.Application.DTO.csproj.AssemblyReference.cache
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Application.DTO\obj\Release\net7.0\Tenaris.Confab.Dopeless.Application.DTO.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Application.DTO\obj\Release\net7.0\Tenaris.Confab.Dopeless.Application.DTO.AssemblyInfoInputs.cache
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Application.DTO\obj\Release\net7.0\Tenaris.Confab.Dopeless.Application.DTO.AssemblyInfo.cs
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Application.DTO\obj\Release\net7.0\Tenaris.Confab.Dopeless.Application.DTO.csproj.CoreCompileInputs.cache
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Application.DTO\obj\Release\net7.0\Tenaris.Confab.Dopeless.Application.DTO.dll
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Application.DTO\obj\Release\net7.0\refint\Tenaris.Confab.Dopeless.Application.DTO.dll
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Application.DTO\obj\Release\net7.0\Tenaris.Confab.Dopeless.Application.DTO.pdb
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Application.DTO\obj\Release\net7.0\ref\Tenaris.Confab.Dopeless.Application.DTO.dll

@@ -1,0 +1,79 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33213.308
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tenaris.Confab.Dopeless.API", "Tenaris.Confab.Dopeless.API\Tenaris.Confab.Dopeless.API.csproj", "{47486BD0-9B28-4646-AA5F-54715AAAA919}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tenaris.Confab.Dopeless.Domain", "Tenaris.Confab.Dopeless.Domain\Tenaris.Confab.Dopeless.Domain.csproj", "{53E023A0-5B66-441F-A7B2-796AD992651B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tenaris.Confab.Dopeless.Infrastructure.Repository", "Tenaris.Confab.Dopeless.Repositories\Tenaris.Confab.Dopeless.Infrastructure.Repository.csproj", "{37CD37B7-D392-447D-ADB2-746F940AA83D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tenaris.Confab.Dopeless.Domain.Services", "Tenaris.Confab.Dopeless.Services\Tenaris.Confab.Dopeless.Domain.Services.csproj", "{97F7AAAD-5A37-4246-B604-59136A4DFF5C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tenaris.Confab.Core.SRQ", "Tenaris.Confab.Core.SRQ\Tenaris.Confab.Core.SRQ.csproj", "{E8E104C6-40B9-46A9-8C35-65554D98471F}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tenaris.Confab.Dopeless.TestUnit", "Tenaris.Confab.Dopeless.TestUnit\Tenaris.Confab.Dopeless.TestUnit.csproj", "{E73473E5-5B1D-4DD9-B377-4F23D7E1E39A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tenaris.Confab.Dopeless.Domain.Core", "Tenaris.Confab.Dopeless.Domain.Core\Tenaris.Confab.Dopeless.Domain.Core.csproj", "{6A994283-7552-497B-8D46-AAB87DF50613}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tenaris.Confab.Dopeless.Application", "Tenaris.Confab.Dopeless.Application\Tenaris.Confab.Dopeless.Application.csproj", "{F8039747-926F-49C6-B430-FE92EF428939}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tenaris.Confab.Dopeless.Infrastructure.CrossCutting", "Tenaris.Confab.Dopeless.Infrastructure.CrossCutting.IOC\Tenaris.Confab.Dopeless.Infrastructure.CrossCutting.csproj", "{4ABECAFE-BFDD-4455-8029-EE06D6DB5EAE}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tenaris.Confab.Core.Log", "Tenaris.Confab.Core.Log\Tenaris.Confab.Core.Log.csproj", "{F6B24522-4268-4BB5-8301-0B76462B54AB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{47486BD0-9B28-4646-AA5F-54715AAAA919}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47486BD0-9B28-4646-AA5F-54715AAAA919}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47486BD0-9B28-4646-AA5F-54715AAAA919}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47486BD0-9B28-4646-AA5F-54715AAAA919}.Release|Any CPU.Build.0 = Release|Any CPU
+		{53E023A0-5B66-441F-A7B2-796AD992651B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53E023A0-5B66-441F-A7B2-796AD992651B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53E023A0-5B66-441F-A7B2-796AD992651B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53E023A0-5B66-441F-A7B2-796AD992651B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{37CD37B7-D392-447D-ADB2-746F940AA83D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37CD37B7-D392-447D-ADB2-746F940AA83D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37CD37B7-D392-447D-ADB2-746F940AA83D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37CD37B7-D392-447D-ADB2-746F940AA83D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{97F7AAAD-5A37-4246-B604-59136A4DFF5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97F7AAAD-5A37-4246-B604-59136A4DFF5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97F7AAAD-5A37-4246-B604-59136A4DFF5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97F7AAAD-5A37-4246-B604-59136A4DFF5C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E8E104C6-40B9-46A9-8C35-65554D98471F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E8E104C6-40B9-46A9-8C35-65554D98471F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E8E104C6-40B9-46A9-8C35-65554D98471F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E8E104C6-40B9-46A9-8C35-65554D98471F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E73473E5-5B1D-4DD9-B377-4F23D7E1E39A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E73473E5-5B1D-4DD9-B377-4F23D7E1E39A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E73473E5-5B1D-4DD9-B377-4F23D7E1E39A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E73473E5-5B1D-4DD9-B377-4F23D7E1E39A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6A994283-7552-497B-8D46-AAB87DF50613}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A994283-7552-497B-8D46-AAB87DF50613}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A994283-7552-497B-8D46-AAB87DF50613}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A994283-7552-497B-8D46-AAB87DF50613}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F8039747-926F-49C6-B430-FE92EF428939}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8039747-926F-49C6-B430-FE92EF428939}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8039747-926F-49C6-B430-FE92EF428939}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8039747-926F-49C6-B430-FE92EF428939}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4ABECAFE-BFDD-4455-8029-EE06D6DB5EAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4ABECAFE-BFDD-4455-8029-EE06D6DB5EAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4ABECAFE-BFDD-4455-8029-EE06D6DB5EAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4ABECAFE-BFDD-4455-8029-EE06D6DB5EAE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F6B24522-4268-4BB5-8301-0B76462B54AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6B24522-4268-4BB5-8301-0B76462B54AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6B24522-4268-4BB5-8301-0B76462B54AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6B24522-4268-4BB5-8301-0B76462B54AB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FFC54055-ACBD-4B37-8E54-A4347B6606F8}
+	EndGlobalSection
+EndGlobal

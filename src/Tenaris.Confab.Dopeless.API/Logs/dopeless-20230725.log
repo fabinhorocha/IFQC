@@ -1,0 +1,76 @@
+[2023-07-25 20:14:28.530 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-25 20:14:29.117 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-25 20:14:29.117 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-25 20:14:29.119 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-25 20:14:29.122 -03:00  INF]  Hosting environment: Development
+[2023-07-25 20:14:29.124 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-25 20:14:30.668 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-25 20:14:30.978 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-25 20:14:30.978 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 308.2746ms
+[2023-07-25 20:14:30.987 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 9.1358ms
+[2023-07-25 20:14:31.616 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-25 20:14:31.707 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 90.6847ms
+[2023-07-25 20:14:31.865 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-25 20:14:32.027 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 161.9272ms
+[2023-07-25 22:36:18.069 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-25 22:36:18.480 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-25 22:36:18.480 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-25 22:36:18.482 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-25 22:36:18.482 -03:00  INF]  Hosting environment: Development
+[2023-07-25 22:36:18.482 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-25 22:36:19.700 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-25 22:36:19.896 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 197.9381ms
+[2023-07-25 22:36:19.904 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-25 22:36:19.908 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 4.0081ms
+[2023-07-25 22:36:20.335 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-25 22:36:20.383 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 48.4563ms
+[2023-07-25 22:36:20.534 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-25 22:36:20.678 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 143.8437ms
+[2023-07-25 23:22:35.744 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-25 23:22:36.229 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-25 23:22:36.229 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-25 23:22:36.230 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-25 23:22:36.230 -03:00  INF]  Hosting environment: Development
+[2023-07-25 23:22:36.230 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-25 23:22:37.306 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-25 23:22:37.489 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 183.2497ms
+[2023-07-25 23:22:37.878 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-25 23:22:37.878 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-25 23:22:37.891 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 13.4788ms
+[2023-07-25 23:22:37.923 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 45.0903ms
+[2023-07-25 23:22:37.978 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-25 23:22:38.115 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 136.6861ms
+[2023-07-25 23:23:16.171 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/pipe/GetPieceInformation/[TRACKING_ENTRADA]ESTACAO[0].Handshake - -
+[2023-07-25 23:23:17.110 -03:00  INF]  Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo: '22/07/2023 01:12:21', Current time: '26/07/2023 02:23:17'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateTokenPayload(JwtSecurityToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateJWS(String token, TokenValidationParameters validationParameters, BaseConfiguration currentConfiguration, SecurityToken& signatureValidatedToken, ExceptionDispatchInfo& exceptionThrown)
+--- End of stack trace from previous location ---
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, JwtSecurityToken outerToken, TokenValidationParameters validationParameters, SecurityToken& signatureValidatedToken)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+[2023-07-25 23:23:17.161 -03:00  INF]  Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo: '22/07/2023 01:12:21', Current time: '26/07/2023 02:23:17'.
+[2023-07-25 23:23:17.178 -03:00  INF]  Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+[2023-07-25 23:23:17.188 -03:00  INF]  AuthenticationScheme: Bearer was challenged.
+[2023-07-25 23:23:17.202 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/pipe/GetPieceInformation/[TRACKING_ENTRADA]ESTACAO[0].Handshake - - - 401 0 - 1029.7674ms
+[2023-07-25 23:23:20.625 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/login application/json 66
+[2023-07-25 23:23:20.630 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-07-25 23:23:20.643 -03:00  INF]  Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO] Login(Tenaris.Confab.Dopeless.Application.DTO.RequestUserDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2023-07-25 23:23:21.653 -03:00  INF]  Valida_Login: {
+  "Cod": 20000.0,
+  "Msg": "Gravação realizada com sucesso !"
+}. 
+[2023-07-25 23:23:21.707 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO'.
+[2023-07-25 23:23:21.722 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API) in 1074.8334ms
+[2023-07-25 23:23:21.723 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-07-25 23:23:21.723 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/login application/json 66 - 200 - application/json;+charset=utf-8 1098.4456ms
+[2023-07-25 23:23:26.154 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/pipe/GetPieceInformation/[TRACKING_ENTRADA]ESTACAO[0].Handshake - -
+[2023-07-25 23:23:26.164 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.PipeController.GetPieceInformation (Tenaris.Confab.Dopeless.API)'
+[2023-07-25 23:23:26.168 -03:00  INF]  Route matched with {action = "GetPieceInformation", controller = "Pipe"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceInformationDTO] GetPieceInformation(System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.PipeController (Tenaris.Confab.Dopeless.API).
+[2023-07-25 23:23:56.359 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceInformationDTO'.
+[2023-07-25 23:23:56.364 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.PipeController.GetPieceInformation (Tenaris.Confab.Dopeless.API) in 30195.6867ms
+[2023-07-25 23:23:56.366 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.PipeController.GetPieceInformation (Tenaris.Confab.Dopeless.API)'
+[2023-07-25 23:23:56.367 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/pipe/GetPieceInformation/[TRACKING_ENTRADA]ESTACAO[0].Handshake - - - 200 - application/json;+charset=utf-8 30213.5618ms

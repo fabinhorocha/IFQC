@@ -1,0 +1,636 @@
+[2023-07-08 14:18:07.199 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-08 14:18:07.737 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-08 14:18:07.738 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-08 14:18:07.739 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-08 14:18:07.739 -03:00  INF]  Hosting environment: Development
+[2023-07-08 14:18:07.739 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-08 14:18:09.132 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-08 14:18:09.399 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 267.0507ms
+[2023-07-08 14:18:09.401 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-08 14:18:09.408 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 7.1767ms
+[2023-07-08 14:18:10.021 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-08 14:18:10.162 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 141.2336ms
+[2023-07-08 14:18:10.214 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-08 14:18:10.332 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 117.6917ms
+[2023-07-08 14:18:18.202 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/login application/json 66
+[2023-07-08 14:18:19.201 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 14:18:19.214 -03:00  INF]  Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO] Login(Tenaris.Confab.Dopeless.Application.DTO.RequestUserDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 14:18:20.265 -03:00  INF]  Valida_Login: {
+  "Cod": 20000.0,
+  "Msg": "Gravação realizada com sucesso !"
+}. 
+[2023-07-08 14:18:20.846 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO'.
+[2023-07-08 14:18:20.858 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API) in 1640.4115ms
+[2023-07-08 14:18:20.859 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 14:18:20.859 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/login application/json 66 - 200 - application/json;+charset=utf-8 2657.3086ms
+[2023-07-08 14:19:08.172 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 226
+[2023-07-08 14:19:08.213 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 14:19:08.214 -03:00  INF]  Route matched with {action = "PieceReaded", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceReaded(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 14:21:13.358 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-07-08 14:21:15.040 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-07-08 14:23:15.208 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-08 14:23:15.661 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-08 14:23:15.662 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-08 14:23:15.664 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-08 14:23:15.664 -03:00  INF]  Hosting environment: Development
+[2023-07-08 14:23:15.664 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-08 14:23:16.855 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-08 14:23:17.087 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 234.3066ms
+[2023-07-08 14:23:17.089 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-08 14:23:17.093 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 3.9217ms
+[2023-07-08 14:23:17.570 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-08 14:23:17.614 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 43.2247ms
+[2023-07-08 14:23:17.679 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-08 14:23:17.795 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 115.4796ms
+[2023-07-08 14:23:21.797 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 226
+[2023-07-08 14:23:22.427 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 14:23:22.459 -03:00  INF]  Route matched with {action = "PieceReaded", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceReaded(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 14:23:37.233 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22023,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-07-08 14:23:37.294 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "09",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-07-08 14:25:10.493 -03:00  INF]  GetConsumables -> PR_BUSCAR_ROTAXCONSUMIVEIS_SRQ: []. 
+[2023-07-08 14:32:03.938 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-08 14:32:04.324 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-08 14:32:04.324 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-08 14:32:04.326 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-08 14:32:04.326 -03:00  INF]  Hosting environment: Development
+[2023-07-08 14:32:04.326 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-08 14:32:05.637 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-08 14:32:05.823 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 185.5546ms
+[2023-07-08 14:32:05.825 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-08 14:32:05.829 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 3.8296ms
+[2023-07-08 14:32:06.301 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-08 14:32:06.358 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 57.3007ms
+[2023-07-08 14:32:06.420 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-08 14:32:06.568 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 148.4692ms
+[2023-07-08 14:32:14.840 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetSuppliersByConsumable/F/C/CASIN/49901 02 001/1 - -
+[2023-07-08 14:32:15.447 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetSuppliersByConsumable (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 14:32:15.485 -03:00  INF]  Route matched with {action = "GetSuppliersByConsumable", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetSuppliersByConsumable(System.String, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 14:32:58.287 -03:00  INF]  GetSuppliersByConsumable -> PR_BUSCAR_FORNECXTP_CONS_SRQ: {
+  "p_acao": "S",
+  "p_cada_cd": "1",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cd_superficie": "N",
+  "p_opcao_ret": 0.0,
+  "p_condicao": 1.0,
+  "p_potr_cd": null,
+  "CursorResult": []
+}. 
+[2023-07-08 14:33:07.659 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO'.
+[2023-07-08 14:33:07.702 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetSuppliersByConsumable (Tenaris.Confab.Dopeless.API) in 52198.6572ms
+[2023-07-08 14:33:07.704 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetSuppliersByConsumable (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 14:33:07.705 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetSuppliersByConsumable/F/C/CASIN/49901 02 001/1 - - - 200 - application/json;+charset=utf-8 52864.5080ms
+[2023-07-08 14:33:19.070 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetCodesMaterialBySupplier/F/C/CASIN/49901 02 001/1/1 - -
+[2023-07-08 14:33:19.082 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetCodesMaterialBySupplier (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 14:33:19.086 -03:00  INF]  Route matched with {action = "GetCodesMaterialBySupplier", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetCodesMaterialBySupplier(System.String, System.String, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 14:33:24.848 -03:00  INF]  GetCodesMaterialBySupplier -> PR_BUSCAR_CONSU_PARAM_SRQ: {
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cd_superficie": "N",
+  "p_cada_cd_tp_consumivel": "1",
+  "p_cada_cd_fornec_consumivel": "1",
+  "p_cod_material": null,
+  "p_lote_material": null,
+  "p_opcao_ret": 0.0,
+  "p_potr_cd": null,
+  "CursorResult": []
+}. 
+[2023-07-08 14:33:30.580 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO'.
+[2023-07-08 14:33:30.582 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetCodesMaterialBySupplier (Tenaris.Confab.Dopeless.API) in 11494.6331ms
+[2023-07-08 14:33:30.582 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetCodesMaterialBySupplier (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 14:33:30.582 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetCodesMaterialBySupplier/F/C/CASIN/49901 02 001/1/1 - - - 200 - application/json;+charset=utf-8 11511.5930ms
+[2023-07-08 14:33:38.539 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetBatchesMaterialBySupplier/F/C/CASIN/49901 02 001/1/1/1 - -
+[2023-07-08 14:33:38.540 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetBatchesMaterialBySupplier (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 14:33:38.545 -03:00  INF]  Route matched with {action = "GetBatchesMaterialBySupplier", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetBatchesMaterialBySupplier(System.String, System.String, System.String, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 14:33:43.388 -03:00  INF]  GetBatchesMaterialBySupplier -> PR_BUSCAR_CONSU_PARAM_SRQ: {
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cd_superficie": "N",
+  "p_cada_cd_tp_consumivel": "1",
+  "p_cada_cd_fornec_consumivel": "1",
+  "p_cod_material": "1",
+  "p_lote_material": null,
+  "p_opcao_ret": 0.0,
+  "p_potr_cd": null,
+  "CursorResult": []
+}. 
+[2023-07-08 14:33:46.130 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO'.
+[2023-07-08 14:33:46.130 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetBatchesMaterialBySupplier (Tenaris.Confab.Dopeless.API) in 7584.7531ms
+[2023-07-08 14:33:46.130 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetBatchesMaterialBySupplier (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 14:33:46.131 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetBatchesMaterialBySupplier/F/C/CASIN/49901 02 001/1/1/1 - - - 200 - application/json;+charset=utf-8 7591.6667ms
+[2023-07-08 14:33:53.731 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRouteConsumable/F/C/CASIN/49901 02 001/1 - -
+[2023-07-08 14:33:53.732 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRouteConsumable (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 14:33:53.734 -03:00  INF]  Route matched with {action = "GetRouteConsumable", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseRouteConsumableDTO] GetRouteConsumable(System.String, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 14:34:32.935 -03:00  ERR]  GetRouteConsumable: {
+  "p_usuario": null,
+  "p_tubo_dt_aa": 0,
+  "p_tubo_cd_fa": null,
+  "p_tubo_nr_se": 0,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_potr_cd": null,
+  "p_olar_patio": null,
+  "p_olar_quadra": null,
+  "p_olar_lote": null
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-00933: comando SQL não encerrado adequadamente
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteReader(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, OracleDataReaderImpl& rdrImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[] scnForExecution, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, Int64& internalInitialLOBFS, Int64 internalInitialJSONFS, OracleException& exceptionForArrayBindDML, OracleConnection connection, IEnumerable`1 adrianParsedStmt, Boolean isDescribeOnly, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteReader(Boolean requery, Boolean fillRequest, CommandBehavior behavior)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteReader()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1Repository.TB_BUSCAR_ROTAXCONSUMIVEIS_SRQ(BuscarConsuParamSRQModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1Repository.cs:line 451
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1Service.GetRouteConsumable(String pTypeConsumable, DadosPadraoTuboModel dataModel, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1Service.cs:line 992
+[2023-07-08 14:39:04.055 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-08 14:39:04.449 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-08 14:39:04.450 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-08 14:39:04.451 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-08 14:39:04.451 -03:00  INF]  Hosting environment: Development
+[2023-07-08 14:39:04.451 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-08 14:39:05.546 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-08 14:39:05.732 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 184.7005ms
+[2023-07-08 14:39:05.734 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-08 14:39:05.739 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 4.4793ms
+[2023-07-08 14:39:06.147 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-08 14:39:06.188 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 41.4727ms
+[2023-07-08 14:39:06.254 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-08 14:39:06.368 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 114.2930ms
+[2023-07-08 14:39:08.560 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRouteConsumable/F/C/CASIN/49901 02 001/1 - -
+[2023-07-08 14:39:08.914 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRouteConsumable (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 14:39:08.926 -03:00  INF]  Route matched with {action = "GetRouteConsumable", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseRouteConsumableDTO] GetRouteConsumable(System.String, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 14:39:43.342 -03:00  ERR]  GetRouteConsumable: {
+  "p_usuario": null,
+  "p_tubo_dt_aa": 0,
+  "p_tubo_cd_fa": null,
+  "p_tubo_nr_se": 0,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_potr_cd": null,
+  "p_olar_patio": null,
+  "p_olar_quadra": null,
+  "p_olar_lote": null
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-00933: comando SQL não encerrado adequadamente
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteReader(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, OracleDataReaderImpl& rdrImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[] scnForExecution, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, Int64& internalInitialLOBFS, Int64 internalInitialJSONFS, OracleException& exceptionForArrayBindDML, OracleConnection connection, IEnumerable`1 adrianParsedStmt, Boolean isDescribeOnly, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteReader(Boolean requery, Boolean fillRequest, CommandBehavior behavior)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteReader()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1Repository.TB_BUSCAR_ROTAXCONSUMIVEIS_SRQ(BuscarConsuParamSRQModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1Repository.cs:line 451
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1Service.GetRouteConsumable(String pTypeConsumable, DadosPadraoTuboModel dataModel, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1Service.cs:line 992
+[2023-07-08 14:47:05.527 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-08 14:47:05.877 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-08 14:47:05.878 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-08 14:47:05.879 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-08 14:47:05.879 -03:00  INF]  Hosting environment: Development
+[2023-07-08 14:47:05.879 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-08 14:47:06.841 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-08 14:47:07.040 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 199.0921ms
+[2023-07-08 14:47:07.050 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-08 14:47:07.053 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 3.7986ms
+[2023-07-08 14:47:07.442 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-08 14:47:07.487 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 44.0497ms
+[2023-07-08 14:47:07.541 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-08 14:47:07.673 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 131.4854ms
+[2023-07-08 14:47:09.748 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRouteConsumable/F/C/CASIN/49901 02 001/1 - -
+[2023-07-08 14:47:10.064 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRouteConsumable (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 14:47:10.079 -03:00  INF]  Route matched with {action = "GetRouteConsumable", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseRouteConsumableDTO] GetRouteConsumable(System.String, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 14:48:40.080 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-08 14:48:40.479 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-08 14:48:40.480 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-08 14:48:40.481 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-08 14:48:40.481 -03:00  INF]  Hosting environment: Development
+[2023-07-08 14:48:40.481 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-08 14:48:41.730 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-08 14:48:41.940 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 209.3153ms
+[2023-07-08 14:48:41.942 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-08 14:48:41.950 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 8.4710ms
+[2023-07-08 14:48:42.407 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-08 14:48:42.450 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 43.1036ms
+[2023-07-08 14:48:42.511 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-08 14:48:42.626 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 114.8209ms
+[2023-07-08 14:48:54.812 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRouteConsumable/F/C/CASIN/49901 02 001/1 - -
+[2023-07-08 14:48:55.343 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRouteConsumable (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 14:48:55.374 -03:00  INF]  Route matched with {action = "GetRouteConsumable", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseRouteConsumableDTO] GetRouteConsumable(System.String, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 14:49:19.517 -03:00  ERR]  GetRouteConsumable: {
+  "p_usuario": null,
+  "p_tubo_dt_aa": 0,
+  "p_tubo_cd_fa": null,
+  "p_tubo_nr_se": 0,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_potr_cd": null,
+  "p_olar_patio": null,
+  "p_olar_quadra": null,
+  "p_olar_lote": null
+}
+System.InvalidOperationException: Sequence contains no elements
+   at System.Linq.ThrowHelper.ThrowNoElementsException()
+   at System.Linq.Enumerable.First[TSource](IEnumerable`1 source)
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1Repository.TB_BUSCAR_ROTAXCONSUMIVEIS_SRQ(BuscarConsuParamSRQModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1Repository.cs:line 469
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1Service.GetRouteConsumable(String pTypeConsumable, DadosPadraoTuboModel dataModel, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1Service.cs:line 992
+[2023-07-08 14:50:42.237 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-08 14:50:42.592 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-08 14:50:42.592 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-08 14:50:42.593 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-08 14:50:42.594 -03:00  INF]  Hosting environment: Development
+[2023-07-08 14:50:42.594 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-08 14:50:43.581 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-08 14:50:43.813 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-08 14:50:43.813 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 234.0005ms
+[2023-07-08 14:50:43.818 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 4.5212ms
+[2023-07-08 14:50:44.212 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-08 14:50:44.254 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 41.9172ms
+[2023-07-08 14:50:44.308 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-08 14:50:44.443 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 135.1257ms
+[2023-07-08 14:50:54.947 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRouteConsumable/F/C/CASIN/49901 02 001/1 - -
+[2023-07-08 14:50:55.530 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRouteConsumable (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 14:50:55.562 -03:00  INF]  Route matched with {action = "GetRouteConsumable", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseRouteConsumableDTO] GetRouteConsumable(System.String, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 14:51:12.925 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseRouteConsumableDTO'.
+[2023-07-08 14:51:12.947 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRouteConsumable (Tenaris.Confab.Dopeless.API) in 17376.4452ms
+[2023-07-08 14:51:12.950 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRouteConsumable (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 14:51:12.951 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetRouteConsumable/F/C/CASIN/49901 02 001/1 - - - 200 - application/json;+charset=utf-8 18003.6989ms
+[2023-07-08 15:00:48.478 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRouteConsumable/N/C/CASIN/49345 01 001/ARAME - -
+[2023-07-08 15:00:48.490 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRouteConsumable (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:00:48.491 -03:00  INF]  Route matched with {action = "GetRouteConsumable", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseRouteConsumableDTO] GetRouteConsumable(System.String, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 15:01:11.726 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseRouteConsumableDTO'.
+[2023-07-08 15:01:11.728 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRouteConsumable (Tenaris.Confab.Dopeless.API) in 23235.4591ms
+[2023-07-08 15:01:11.728 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRouteConsumable (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:01:11.729 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetRouteConsumable/N/C/CASIN/49345 01 001/ARAME - - - 200 - application/json;+charset=utf-8 23251.1972ms
+[2023-07-08 15:01:24.419 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRouteConsumable/N/C/CASIN/49345 01 001/ARAME - -
+[2023-07-08 15:01:24.421 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRouteConsumable (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:01:24.421 -03:00  INF]  Route matched with {action = "GetRouteConsumable", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseRouteConsumableDTO] GetRouteConsumable(System.String, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 15:03:01.377 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseRouteConsumableDTO'.
+[2023-07-08 15:03:01.378 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRouteConsumable (Tenaris.Confab.Dopeless.API) in 96956.5373ms
+[2023-07-08 15:03:01.379 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRouteConsumable (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:03:01.380 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetRouteConsumable/N/C/CASIN/49345 01 001/ARAME - - - 200 - application/json;+charset=utf-8 96960.5969ms
+[2023-07-08 15:03:05.494 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRouteConsumable/N/C/CASIN/49345 01 001/GRAXA - -
+[2023-07-08 15:03:05.496 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRouteConsumable (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:03:05.496 -03:00  INF]  Route matched with {action = "GetRouteConsumable", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseRouteConsumableDTO] GetRouteConsumable(System.String, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 15:04:14.942 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-08 15:04:15.402 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-08 15:04:15.402 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-08 15:04:15.403 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-08 15:04:15.403 -03:00  INF]  Hosting environment: Development
+[2023-07-08 15:04:15.404 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-08 15:04:16.251 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-08 15:04:16.554 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 301.9190ms
+[2023-07-08 15:04:16.562 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-08 15:04:16.568 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 5.4005ms
+[2023-07-08 15:04:17.033 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-08 15:04:17.076 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 42.7523ms
+[2023-07-08 15:04:17.136 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-08 15:04:17.264 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 128.0536ms
+[2023-07-08 15:04:18.167 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRouteConsumable/N/C/CASIN/49345 01 001/GRAXA - -
+[2023-07-08 15:04:18.419 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRouteConsumable (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:04:18.429 -03:00  INF]  Route matched with {action = "GetRouteConsumable", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseRouteConsumableDTO] GetRouteConsumable(System.String, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 15:05:03.921 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-08 15:05:04.222 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-08 15:05:04.223 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-08 15:05:04.224 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-08 15:05:04.224 -03:00  INF]  Hosting environment: Development
+[2023-07-08 15:05:04.224 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-08 15:05:05.156 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-08 15:05:05.415 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 259.2347ms
+[2023-07-08 15:05:05.416 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-08 15:05:05.422 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 5.8515ms
+[2023-07-08 15:05:05.842 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-08 15:05:05.874 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 31.7441ms
+[2023-07-08 15:05:05.941 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-08 15:05:06.070 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 128.8176ms
+[2023-07-08 15:05:08.709 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRouteConsumable/N/C/CASIN/49345 01 001/GRAXA - -
+[2023-07-08 15:05:09.003 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRouteConsumable (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:05:09.018 -03:00  INF]  Route matched with {action = "GetRouteConsumable", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseRouteConsumableDTO] GetRouteConsumable(System.String, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 15:05:28.752 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseRouteConsumableDTO'.
+[2023-07-08 15:05:28.787 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRouteConsumable (Tenaris.Confab.Dopeless.API) in 19759.8354ms
+[2023-07-08 15:05:28.789 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRouteConsumable (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:05:28.790 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetRouteConsumable/N/C/CASIN/49345 01 001/GRAXA - - - 200 - application/json;+charset=utf-8 20080.5421ms
+[2023-07-08 15:06:58.813 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetSuppliersByConsumable/N/C/CASIN/49345 01 001/GRAXA - -
+[2023-07-08 15:06:58.826 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetSuppliersByConsumable (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:06:58.831 -03:00  INF]  Route matched with {action = "GetSuppliersByConsumable", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetSuppliersByConsumable(System.String, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 15:07:09.175 -03:00  INF]  GetSuppliersByConsumable -> PR_BUSCAR_FORNECXTP_CONS_SRQ: {
+  "p_acao": "S",
+  "p_cada_cd": "GRAXA",
+  "p_apli_nr_obra": "49345",
+  "p_apli_nr_linha": "01",
+  "p_apli_ct_entre": "001",
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "N",
+  "p_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cd_superficie": "N",
+  "p_opcao_ret": 0.0,
+  "p_condicao": 1.0,
+  "p_potr_cd": null,
+  "CursorResult": [
+    {
+      "TDCA_CD": 127,
+      "CADA_CD": "KENDE",
+      "CADA_DESCR": "KENDEX OCTG ORANGE CORROSION"
+    }
+  ]
+}. 
+[2023-07-08 15:07:15.130 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO'.
+[2023-07-08 15:07:15.139 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetSuppliersByConsumable (Tenaris.Confab.Dopeless.API) in 16307.4047ms
+[2023-07-08 15:07:15.139 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetSuppliersByConsumable (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:07:15.140 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetSuppliersByConsumable/N/C/CASIN/49345 01 001/GRAXA - - - 200 - application/json;+charset=utf-8 16327.5462ms
+[2023-07-08 15:07:37.297 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetCodesMaterialBySupplier/N/C/CASIN/49345 01 001/GRAXA/KENDE - -
+[2023-07-08 15:07:37.302 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetCodesMaterialBySupplier (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:07:37.305 -03:00  INF]  Route matched with {action = "GetCodesMaterialBySupplier", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetCodesMaterialBySupplier(System.String, System.String, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 15:08:17.860 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-08 15:08:18.210 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-08 15:08:18.210 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-08 15:08:18.211 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-08 15:08:18.211 -03:00  INF]  Hosting environment: Development
+[2023-07-08 15:08:18.211 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-08 15:08:19.504 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-08 15:08:19.718 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 213.4624ms
+[2023-07-08 15:08:19.721 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-08 15:08:19.724 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 3.3175ms
+[2023-07-08 15:08:20.205 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-08 15:08:20.252 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 46.9403ms
+[2023-07-08 15:08:20.315 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-08 15:08:20.443 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 126.9626ms
+[2023-07-08 15:08:23.696 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetCodesMaterialBySupplier/N/C/CASIN/49345 01 001/GRAXA/KENDE - -
+[2023-07-08 15:08:24.303 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetCodesMaterialBySupplier (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:08:24.343 -03:00  INF]  Route matched with {action = "GetCodesMaterialBySupplier", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetCodesMaterialBySupplier(System.String, System.String, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 15:08:33.590 -03:00  INF]  GetCodesMaterialBySupplier -> PR_BUSCAR_CONSU_PARAM_SRQ: {
+  "p_apli_nr_obra": "49345",
+  "p_apli_nr_linha": "01",
+  "p_apli_ct_entre": "001",
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "N",
+  "p_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cd_superficie": "N",
+  "p_cada_cd_tp_consumivel": "GRAXA",
+  "p_cada_cd_fornec_consumivel": "KENDE",
+  "p_cod_material": null,
+  "p_lote_material": null,
+  "p_opcao_ret": 0.0,
+  "p_potr_cd": null,
+  "CursorResult": [
+    {
+      "ROTA_ID": 36344.0,
+      "ROTA_SEQ": 3.0,
+      "ROCO_ID": 845.0,
+      "CADA_CD_FORNEC_CONSUMIVEL": "KENDE",
+      "FORNECEDOR": "KENDEX OCTG ORANGE CORROSION",
+      "CADA_CD_TP_CONSUMIVEL": "GRAXA",
+      "TIPO_CONSUMIVEL": "GRAXA PARA ROSCA DE CONECTOR",
+      "COD_MATERIAL": "28002168",
+      "LOTE_MATERIAL": "28002168",
+      "ROCO_OBS": null,
+      "TUME_CD": "kg",
+      "ROCO_QTDE": 1.0,
+      "POTR_CD": null
+    }
+  ]
+}. 
+[2023-07-08 15:08:36.121 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO'.
+[2023-07-08 15:08:36.177 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetCodesMaterialBySupplier (Tenaris.Confab.Dopeless.API) in 11824.2289ms
+[2023-07-08 15:08:36.179 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetCodesMaterialBySupplier (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:08:36.180 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetCodesMaterialBySupplier/N/C/CASIN/49345 01 001/GRAXA/KENDE - - - 200 - application/json;+charset=utf-8 12483.4975ms
+[2023-07-08 15:09:06.163 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetBatchesMaterialBySupplier/N/C/CASIN/49345 01 001/GRAXA/KENDE/28002168 - -
+[2023-07-08 15:09:06.175 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetBatchesMaterialBySupplier (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:09:06.179 -03:00  INF]  Route matched with {action = "GetBatchesMaterialBySupplier", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetBatchesMaterialBySupplier(System.String, System.String, System.String, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 15:09:14.109 -03:00  INF]  GetBatchesMaterialBySupplier -> PR_BUSCAR_CONSU_PARAM_SRQ: {
+  "p_apli_nr_obra": "49345",
+  "p_apli_nr_linha": "01",
+  "p_apli_ct_entre": "001",
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "N",
+  "p_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cd_superficie": "N",
+  "p_cada_cd_tp_consumivel": "GRAXA",
+  "p_cada_cd_fornec_consumivel": "KENDE",
+  "p_cod_material": "28002168",
+  "p_lote_material": null,
+  "p_opcao_ret": 0.0,
+  "p_potr_cd": null,
+  "CursorResult": [
+    {
+      "ROTA_ID": 36344.0,
+      "ROTA_SEQ": 3.0,
+      "ROCO_ID": 845.0,
+      "CADA_CD_FORNEC_CONSUMIVEL": "KENDE",
+      "FORNECEDOR": "KENDEX OCTG ORANGE CORROSION",
+      "CADA_CD_TP_CONSUMIVEL": "GRAXA",
+      "TIPO_CONSUMIVEL": "GRAXA PARA ROSCA DE CONECTOR",
+      "COD_MATERIAL": "28002168",
+      "LOTE_MATERIAL": "28002168",
+      "ROCO_OBS": null,
+      "TUME_CD": "kg",
+      "ROCO_QTDE": 1.0,
+      "POTR_CD": null
+    }
+  ]
+}. 
+[2023-07-08 15:09:16.680 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO'.
+[2023-07-08 15:09:16.681 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetBatchesMaterialBySupplier (Tenaris.Confab.Dopeless.API) in 10501.6705ms
+[2023-07-08 15:09:16.682 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetBatchesMaterialBySupplier (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:09:16.682 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetBatchesMaterialBySupplier/N/C/CASIN/49345 01 001/GRAXA/KENDE/28002168 - - - 200 - application/json;+charset=utf-8 10518.6532ms
+[2023-07-08 15:10:14.728 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetBatchesMaterialBySupplier/N/C/CASIN/49345 01 001/GRAXA/KENDE/28002168 - -
+[2023-07-08 15:10:14.769 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetBatchesMaterialBySupplier (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:10:14.769 -03:00  INF]  Route matched with {action = "GetBatchesMaterialBySupplier", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetBatchesMaterialBySupplier(System.String, System.String, System.String, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 15:11:17.559 -03:00  INF]  GetBatchesMaterialBySupplier -> PR_BUSCAR_CONSU_PARAM_SRQ: {
+  "p_apli_nr_obra": "49345",
+  "p_apli_nr_linha": "01",
+  "p_apli_ct_entre": "001",
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "N",
+  "p_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cd_superficie": "N",
+  "p_cada_cd_tp_consumivel": "GRAXA",
+  "p_cada_cd_fornec_consumivel": "KENDE",
+  "p_cod_material": "28002168",
+  "p_lote_material": null,
+  "p_opcao_ret": 0.0,
+  "p_potr_cd": null,
+  "CursorResult": [
+    {
+      "ROTA_ID": 36344.0,
+      "ROTA_SEQ": 3.0,
+      "ROCO_ID": 845.0,
+      "CADA_CD_FORNEC_CONSUMIVEL": "KENDE",
+      "FORNECEDOR": "KENDEX OCTG ORANGE CORROSION",
+      "CADA_CD_TP_CONSUMIVEL": "GRAXA",
+      "TIPO_CONSUMIVEL": "GRAXA PARA ROSCA DE CONECTOR",
+      "COD_MATERIAL": "28002168",
+      "LOTE_MATERIAL": "28002168",
+      "ROCO_OBS": null,
+      "TUME_CD": "kg",
+      "ROCO_QTDE": 1.0,
+      "POTR_CD": null
+    }
+  ]
+}. 
+[2023-07-08 15:11:18.968 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO'.
+[2023-07-08 15:11:18.969 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetBatchesMaterialBySupplier (Tenaris.Confab.Dopeless.API) in 64199.1013ms
+[2023-07-08 15:11:18.969 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetBatchesMaterialBySupplier (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:11:18.970 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetBatchesMaterialBySupplier/N/C/CASIN/49345 01 001/GRAXA/KENDE/28002168 - - - 200 - application/json;+charset=utf-8 64241.1451ms
+[2023-07-08 15:11:25.364 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetCodesMaterialBySupplier/N/C/CASIN/49345 01 001/GRAXA/KENDE - -
+[2023-07-08 15:11:25.365 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetCodesMaterialBySupplier (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:11:25.365 -03:00  INF]  Route matched with {action = "GetCodesMaterialBySupplier", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetCodesMaterialBySupplier(System.String, System.String, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 15:11:54.084 -03:00  INF]  GetCodesMaterialBySupplier -> PR_BUSCAR_CONSU_PARAM_SRQ: {
+  "p_apli_nr_obra": "49345",
+  "p_apli_nr_linha": "01",
+  "p_apli_ct_entre": "001",
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "N",
+  "p_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cd_superficie": "N",
+  "p_cada_cd_tp_consumivel": "GRAXA",
+  "p_cada_cd_fornec_consumivel": "KENDE",
+  "p_cod_material": null,
+  "p_lote_material": null,
+  "p_opcao_ret": 0.0,
+  "p_potr_cd": null,
+  "CursorResult": [
+    {
+      "ROTA_ID": 36344.0,
+      "ROTA_SEQ": 3.0,
+      "ROCO_ID": 845.0,
+      "CADA_CD_FORNEC_CONSUMIVEL": "KENDE",
+      "FORNECEDOR": "KENDEX OCTG ORANGE CORROSION",
+      "CADA_CD_TP_CONSUMIVEL": "GRAXA",
+      "TIPO_CONSUMIVEL": "GRAXA PARA ROSCA DE CONECTOR",
+      "COD_MATERIAL": "28002168",
+      "LOTE_MATERIAL": "28002168",
+      "ROCO_OBS": null,
+      "TUME_CD": "kg",
+      "ROCO_QTDE": 1.0,
+      "POTR_CD": null
+    }
+  ]
+}. 
+[2023-07-08 15:11:54.097 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO'.
+[2023-07-08 15:11:54.097 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetCodesMaterialBySupplier (Tenaris.Confab.Dopeless.API) in 28731.7374ms
+[2023-07-08 15:11:54.098 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetCodesMaterialBySupplier (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:11:54.098 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetCodesMaterialBySupplier/N/C/CASIN/49345 01 001/GRAXA/KENDE - - - 200 - application/json;+charset=utf-8 28734.2525ms
+[2023-07-08 15:13:47.263 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-07-08 15:13:47.725 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-07-08 15:13:47.726 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-07-08 15:13:47.728 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-07-08 15:13:47.728 -03:00  INF]  Hosting environment: Development
+[2023-07-08 15:13:47.728 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-07-08 15:13:48.699 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-07-08 15:13:48.922 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 224.2774ms
+[2023-07-08 15:13:48.925 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-07-08 15:13:48.930 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 5.3832ms
+[2023-07-08 15:13:49.368 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-07-08 15:13:49.405 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 37.5884ms
+[2023-07-08 15:13:49.465 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-07-08 15:13:49.584 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 119.2531ms
+[2023-07-08 15:14:10.835 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetBatchesMaterialBySupplier/N/C/CASIN/49345 01 001/GRAXA/KENDE/28002168 - -
+[2023-07-08 15:14:11.377 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetBatchesMaterialBySupplier (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:14:11.416 -03:00  INF]  Route matched with {action = "GetBatchesMaterialBySupplier", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO] GetBatchesMaterialBySupplier(System.String, System.String, System.String, System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-07-08 15:14:25.922 -03:00  INF]  GetBatchesMaterialBySupplier -> PR_BUSCAR_CONSU_PARAM_SRQ: {
+  "p_apli_nr_obra": "49345",
+  "p_apli_nr_linha": "01",
+  "p_apli_ct_entre": "001",
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "N",
+  "p_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cd_superficie": "N",
+  "p_cada_cd_tp_consumivel": "GRAXA",
+  "p_cada_cd_fornec_consumivel": "KENDE",
+  "p_cod_material": "28002168",
+  "p_lote_material": null,
+  "p_opcao_ret": 0.0,
+  "p_potr_cd": null,
+  "CursorResult": [
+    {
+      "ROTA_ID": 36344.0,
+      "ROTA_SEQ": 3.0,
+      "ROCO_ID": 845.0,
+      "CADA_CD_FORNEC_CONSUMIVEL": "KENDE",
+      "FORNECEDOR": "KENDEX OCTG ORANGE CORROSION",
+      "CADA_CD_TP_CONSUMIVEL": "GRAXA",
+      "TIPO_CONSUMIVEL": "GRAXA PARA ROSCA DE CONECTOR",
+      "COD_MATERIAL": "28002168",
+      "LOTE_MATERIAL": "28002168",
+      "ROCO_OBS": null,
+      "TUME_CD": "kg",
+      "ROCO_QTDE": 1.0,
+      "POTR_CD": null
+    }
+  ]
+}. 
+[2023-07-08 15:15:05.062 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseGenericDTO'.
+[2023-07-08 15:15:05.099 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetBatchesMaterialBySupplier (Tenaris.Confab.Dopeless.API) in 53669.7594ms
+[2023-07-08 15:15:05.101 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetBatchesMaterialBySupplier (Tenaris.Confab.Dopeless.API)'
+[2023-07-08 15:15:05.101 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetBatchesMaterialBySupplier/N/C/CASIN/49345 01 001/GRAXA/KENDE/28002168 - - - 200 - application/json;+charset=utf-8 54266.8181ms

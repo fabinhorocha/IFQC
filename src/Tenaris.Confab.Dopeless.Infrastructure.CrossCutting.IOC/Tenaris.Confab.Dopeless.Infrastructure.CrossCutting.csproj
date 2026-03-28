@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Autofac" Version="6.5.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="7.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Tenaris.Confab.Core.Log\Tenaris.Confab.Core.Log.csproj" />
+    <ProjectReference Include="..\Tenaris.Confab.Dopeless.Application\Tenaris.Confab.Dopeless.Application.csproj" />
+    <ProjectReference Include="..\Tenaris.Confab.Dopeless.Services\Tenaris.Confab.Dopeless.Domain.Services.csproj" />
+  </ItemGroup>
+
+</Project>

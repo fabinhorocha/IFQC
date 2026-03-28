@@ -1,0 +1,4 @@
+C:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Services\bin\Debug\netcoreapp3.1\Tenaris.Confab.Dopeless.Domain.dll
+C:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Services\obj\Debug\netcoreapp3.1\Tenaris.Confab.Dopeless.Services.csprojAssemblyReference.cache
+C:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Services\obj\Debug\netcoreapp3.1\Tenaris.Confab.Dopeless.Services.AssemblyInfoInputs.cache
+C:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Services\obj\Debug\netcoreapp3.1\Tenaris.Confab.Dopeless.Services.AssemblyInfo.cs

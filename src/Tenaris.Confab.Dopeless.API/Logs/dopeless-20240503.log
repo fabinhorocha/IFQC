@@ -1,0 +1,162 @@
+[2024-05-03 11:01:00.254 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-05-03 11:01:00.739 -03:00  INF]  Now listening on: https://localhost:5001
+[2024-05-03 11:01:00.739 -03:00  INF]  Now listening on: http://localhost:5000
+[2024-05-03 11:01:00.740 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2024-05-03 11:01:00.740 -03:00  INF]  Hosting environment: Development
+[2024-05-03 11:01:00.740 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2024-05-03 11:01:01.399 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2024-05-03 11:01:01.593 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 196.0266ms
+[2024-05-03 11:01:01.602 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2024-05-03 11:01:01.602 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2024-05-03 11:01:01.609 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12385 application/javascript;+charset=utf-8 6.9576ms
+[2024-05-03 11:01:01.619 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 17.2995ms
+[2024-05-03 11:01:01.688 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2024-05-03 11:01:01.803 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 114.8976ms
+[2024-05-03 11:04:38.952 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-05-03 11:04:39.286 -03:00  INF]  Now listening on: https://localhost:5001
+[2024-05-03 11:04:39.286 -03:00  INF]  Now listening on: http://localhost:5000
+[2024-05-03 11:04:39.288 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2024-05-03 11:04:39.288 -03:00  INF]  Hosting environment: Development
+[2024-05-03 11:04:39.288 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2024-05-03 11:04:39.696 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2024-05-03 11:04:39.873 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 177.3475ms
+[2024-05-03 11:04:39.879 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2024-05-03 11:04:39.879 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2024-05-03 11:04:39.898 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12385 application/javascript;+charset=utf-8 18.5022ms
+[2024-05-03 11:04:39.904 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 24.3069ms
+[2024-05-03 11:04:39.965 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2024-05-03 11:04:40.077 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 111.2552ms
+[2024-05-03 11:06:24.309 -03:00  INF]  Request starting HTTP/2 POST https://localhost:5001/pipe/GetPositionStation application/json 190
+[2024-05-03 11:06:25.263 -03:00  INF]  Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+[2024-05-03 11:06:25.266 -03:00  INF]  AuthenticationScheme: Bearer was challenged.
+[2024-05-03 11:06:25.267 -03:00  INF]  Request finished HTTP/2 POST https://localhost:5001/pipe/GetPositionStation application/json 190 - 401 0 - 957.6154ms
+[2024-05-03 11:07:00.291 -03:00  INF]  Request starting HTTP/2 POST https://localhost:5001/login application/json 57
+[2024-05-03 11:07:00.300 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2024-05-03 11:07:00.318 -03:00  INF]  Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO] Login(Tenaris.Confab.Dopeless.Application.DTO.RequestUserDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2024-05-03 11:07:05.334 -03:00  INF]  Valida_Login: {
+  "Cod": 20000.0,
+  "Msg": "Gravação realizada com sucesso !"
+}. 
+[2024-05-03 11:07:05.650 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO'.
+[2024-05-03 11:07:05.669 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API) in 5345.5885ms
+[2024-05-03 11:07:05.671 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2024-05-03 11:07:05.671 -03:00  INF]  Request finished HTTP/2 POST https://localhost:5001/login application/json 57 - 200 - application/json;+charset=utf-8 5379.7834ms
+[2024-05-03 11:07:17.762 -03:00  INF]  Request starting HTTP/2 POST https://localhost:5001/pipe/GetPositionStation application/json 190
+[2024-05-03 11:07:17.764 -03:00  INF]  Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+[2024-05-03 11:07:17.764 -03:00  INF]  AuthenticationScheme: Bearer was challenged.
+[2024-05-03 11:07:17.765 -03:00  INF]  Request finished HTTP/2 POST https://localhost:5001/pipe/GetPositionStation application/json 190 - 401 0 - 3.1686ms
+[2024-05-03 11:07:18.889 -03:00  INF]  Request starting HTTP/2 POST https://localhost:5001/pipe/GetPositionStation application/json 190
+[2024-05-03 11:07:18.890 -03:00  INF]  Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+[2024-05-03 11:07:18.890 -03:00  INF]  AuthenticationScheme: Bearer was challenged.
+[2024-05-03 11:07:18.890 -03:00  INF]  Request finished HTTP/2 POST https://localhost:5001/pipe/GetPositionStation application/json 190 - 401 0 - 0.8312ms
+[2024-05-03 11:09:30.961 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-05-03 11:09:31.336 -03:00  INF]  Now listening on: https://localhost:5001
+[2024-05-03 11:09:31.336 -03:00  INF]  Now listening on: http://localhost:5000
+[2024-05-03 11:09:31.338 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2024-05-03 11:09:31.338 -03:00  INF]  Hosting environment: Development
+[2024-05-03 11:09:31.338 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2024-05-03 11:09:31.785 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2024-05-03 11:09:31.971 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 187.3008ms
+[2024-05-03 11:09:31.981 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2024-05-03 11:09:31.982 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2024-05-03 11:09:31.993 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12385 application/javascript;+charset=utf-8 10.8912ms
+[2024-05-03 11:09:32.003 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 22.2438ms
+[2024-05-03 11:09:32.072 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2024-05-03 11:09:32.192 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 119.9696ms
+[2024-05-03 11:09:53.856 -03:00  INF]  Request starting HTTP/2 POST https://localhost:5001/pipe/GetPositionStation application/json 190
+[2024-05-03 11:09:53.964 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.PipeController.GetPositionStation (Tenaris.Confab.Dopeless.API)'
+[2024-05-03 11:09:53.981 -03:00  INF]  Route matched with {action = "GetPositionStation", controller = "Pipe"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePositionStationDTO] GetPositionStation(Tenaris.Confab.Dopeless.Application.DTO.RequestStructureFactory) on controller Tenaris.Confab.Dopeless.API.Controllers.PipeController (Tenaris.Confab.Dopeless.API).
+[2024-05-03 11:10:31.693 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePositionStationDTO'.
+[2024-05-03 11:10:31.699 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.PipeController.GetPositionStation (Tenaris.Confab.Dopeless.API) in 37715.0599ms
+[2024-05-03 11:10:31.700 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.PipeController.GetPositionStation (Tenaris.Confab.Dopeless.API)'
+[2024-05-03 11:10:31.700 -03:00  INF]  Request finished HTTP/2 POST https://localhost:5001/pipe/GetPositionStation application/json 190 - 200 - application/json;+charset=utf-8 37844.9209ms
+[2024-05-03 11:11:13.138 -03:00  INF]  Request starting HTTP/2 POST https://localhost:5001/pipe/GetPositionStation application/json 195
+[2024-05-03 11:11:13.144 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.PipeController.GetPositionStation (Tenaris.Confab.Dopeless.API)'
+[2024-05-03 11:11:13.144 -03:00  INF]  Route matched with {action = "GetPositionStation", controller = "Pipe"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePositionStationDTO] GetPositionStation(Tenaris.Confab.Dopeless.Application.DTO.RequestStructureFactory) on controller Tenaris.Confab.Dopeless.API.Controllers.PipeController (Tenaris.Confab.Dopeless.API).
+[2024-05-03 11:12:08.277 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePositionStationDTO'.
+[2024-05-03 11:12:08.278 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.PipeController.GetPositionStation (Tenaris.Confab.Dopeless.API) in 55133.4871ms
+[2024-05-03 11:12:08.278 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.PipeController.GetPositionStation (Tenaris.Confab.Dopeless.API)'
+[2024-05-03 11:12:08.278 -03:00  INF]  Request finished HTTP/2 POST https://localhost:5001/pipe/GetPositionStation application/json 195 - 200 - application/json;+charset=utf-8 55147.9561ms
+[2024-05-03 11:25:27.854 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-05-03 11:25:28.395 -03:00  INF]  Now listening on: https://localhost:5001
+[2024-05-03 11:25:28.396 -03:00  INF]  Now listening on: http://localhost:5000
+[2024-05-03 11:25:28.398 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2024-05-03 11:25:28.398 -03:00  INF]  Hosting environment: Development
+[2024-05-03 11:25:28.398 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2024-05-03 11:25:34.834 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2024-05-03 11:25:35.044 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2024-05-03 11:25:35.046 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 213.3822ms
+[2024-05-03 11:25:35.055 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12386 application/javascript;+charset=utf-8 10.5374ms
+[2024-05-03 11:25:35.058 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2024-05-03 11:25:35.091 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 32.9687ms
+[2024-05-03 11:25:35.266 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2024-05-03 11:25:35.401 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 135.0428ms
+[2024-05-03 11:26:35.159 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/pipe/GetPositionStation application/json 203
+[2024-05-03 11:26:36.686 -03:00  INF]  Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo: '16/04/2024 14:17:54', Current time: '03/05/2024 14:26:36'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateTokenPayload(JwtSecurityToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateJWS(String token, TokenValidationParameters validationParameters, BaseConfiguration currentConfiguration, SecurityToken& signatureValidatedToken, ExceptionDispatchInfo& exceptionThrown)
+--- End of stack trace from previous location ---
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, JwtSecurityToken outerToken, TokenValidationParameters validationParameters, SecurityToken& signatureValidatedToken)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+[2024-05-03 11:26:36.721 -03:00  INF]  Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo: '16/04/2024 14:17:54', Current time: '03/05/2024 14:26:36'.
+[2024-05-03 11:26:36.724 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.PipeController.GetPositionStation (Tenaris.Confab.Dopeless.API)'
+[2024-05-03 11:26:36.734 -03:00  INF]  Route matched with {action = "GetPositionStation", controller = "Pipe"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePositionStationDTO] GetPositionStation(Tenaris.Confab.Dopeless.Application.DTO.RequestStructureFactory) on controller Tenaris.Confab.Dopeless.API.Controllers.PipeController (Tenaris.Confab.Dopeless.API).
+[2024-05-03 11:26:43.540 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePositionStationDTO'.
+[2024-05-03 11:26:43.551 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.PipeController.GetPositionStation (Tenaris.Confab.Dopeless.API) in 6814.0175ms
+[2024-05-03 11:26:43.551 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.PipeController.GetPositionStation (Tenaris.Confab.Dopeless.API)'
+[2024-05-03 11:26:43.552 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/pipe/GetPositionStation application/json 203 - 200 - application/json;+charset=utf-8 8392.6755ms
+[2024-05-03 11:27:15.924 -03:00  INF]  User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2024-05-03 11:27:16.325 -03:00  INF]  Now listening on: https://localhost:5001
+[2024-05-03 11:27:16.325 -03:00  INF]  Now listening on: http://localhost:5000
+[2024-05-03 11:27:16.327 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2024-05-03 11:27:16.327 -03:00  INF]  Hosting environment: Development
+[2024-05-03 11:27:16.327 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2024-05-03 11:27:16.984 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2024-05-03 11:27:17.159 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 176.9548ms
+[2024-05-03 11:27:17.165 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2024-05-03 11:27:17.165 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2024-05-03 11:27:17.186 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12386 application/javascript;+charset=utf-8 20.3503ms
+[2024-05-03 11:27:17.198 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 32.4786ms
+[2024-05-03 11:27:17.257 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2024-05-03 11:27:17.385 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 128.3442ms
+[2024-05-03 11:27:23.766 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/pipe/GetPositionStation application/json 203
+[2024-05-03 11:27:24.054 -03:00  INF]  Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo: '16/04/2024 14:17:54', Current time: '03/05/2024 14:27:24'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateTokenPayload(JwtSecurityToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateJWS(String token, TokenValidationParameters validationParameters, BaseConfiguration currentConfiguration, SecurityToken& signatureValidatedToken, ExceptionDispatchInfo& exceptionThrown)
+--- End of stack trace from previous location ---
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, JwtSecurityToken outerToken, TokenValidationParameters validationParameters, SecurityToken& signatureValidatedToken)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+[2024-05-03 11:27:24.105 -03:00  INF]  Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo: '16/04/2024 14:17:54', Current time: '03/05/2024 14:27:24'.
+[2024-05-03 11:27:24.118 -03:00  INF]  Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+[2024-05-03 11:27:24.126 -03:00  INF]  AuthenticationScheme: Bearer was challenged.
+[2024-05-03 11:27:24.137 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/pipe/GetPositionStation application/json 203 - 401 0 - 371.1406ms
+[2024-05-03 11:27:28.758 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/login application/json 66
+[2024-05-03 11:27:28.763 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2024-05-03 11:27:28.783 -03:00  INF]  Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO] Login(Tenaris.Confab.Dopeless.Application.DTO.RequestUserDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2024-05-03 11:27:37.396 -03:00  INF]  Valida_Login: {
+  "Cod": 20000.0,
+  "Msg": "Gravação realizada com sucesso !"
+}. 
+[2024-05-03 11:27:37.471 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO'.
+[2024-05-03 11:27:37.485 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API) in 8696.7873ms
+[2024-05-03 11:27:37.486 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2024-05-03 11:27:37.487 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/login application/json 66 - 200 - application/json;+charset=utf-8 8728.1743ms
+[2024-05-03 11:27:42.785 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/pipe/GetPositionStation application/json 203
+[2024-05-03 11:27:42.800 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.PipeController.GetPositionStation (Tenaris.Confab.Dopeless.API)'
+[2024-05-03 11:27:42.802 -03:00  INF]  Route matched with {action = "GetPositionStation", controller = "Pipe"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePositionStationDTO] GetPositionStation(Tenaris.Confab.Dopeless.Application.DTO.RequestStructureFactory) on controller Tenaris.Confab.Dopeless.API.Controllers.PipeController (Tenaris.Confab.Dopeless.API).
+[2024-05-03 11:27:43.017 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePositionStationDTO'.
+[2024-05-03 11:27:43.021 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.PipeController.GetPositionStation (Tenaris.Confab.Dopeless.API) in 218.4517ms
+[2024-05-03 11:27:43.021 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.PipeController.GetPositionStation (Tenaris.Confab.Dopeless.API)'
+[2024-05-03 11:27:43.022 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/pipe/GetPositionStation application/json 203 - 200 - application/json;+charset=utf-8 236.5581ms

@@ -1,0 +1,449 @@
+[2023-06-16 06:10:38.636 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-16 06:10:39.003 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-16 06:10:39.004 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-16 06:10:39.005 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-16 06:10:39.005 -03:00  INF]  Hosting environment: Development
+[2023-06-16 06:10:39.005 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-16 06:10:40.376 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-16 06:10:40.545 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 169.7452ms
+[2023-06-16 06:10:40.551 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-16 06:10:40.557 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 5.2552ms
+[2023-06-16 06:10:40.945 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-16 06:10:40.982 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 36.9788ms
+[2023-06-16 06:10:41.133 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-16 06:10:41.236 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 103.4211ms
+[2023-06-16 06:14:56.984 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/login application/json 66
+[2023-06-16 06:14:57.850 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-06-16 06:14:57.864 -03:00  INF]  Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO] Login(Tenaris.Confab.Dopeless.Application.DTO.RequestUserDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2023-06-16 06:14:58.858 -03:00  INF]  Valida_Login: {
+  "Cod": 20000.0,
+  "Msg": "Gravação realizada com sucesso !"
+}. 
+[2023-06-16 06:14:59.139 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO'.
+[2023-06-16 06:14:59.152 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API) in 1284.8227ms
+[2023-06-16 06:14:59.154 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-06-16 06:14:59.155 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/login application/json 66 - 200 - application/json;+charset=utf-8 2171.1731ms
+[2023-06-16 06:15:20.168 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 601
+[2023-06-16 06:15:20.218 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-16 06:15:20.220 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-16 06:15:20.274 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 022003",
+  "OrderName": null,
+  "Plant": "F",
+  "ProductType": "C",
+  "Thread": "CASIN",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": false,
+  "askForConfirmationMTE": false,
+  "Inspections": [],
+  "Accessories": null,
+  "Notes": [
+    {
+      "StationOrigin": "ENTFB",
+      "Note": "OBS ENTRADA",
+      "StationDest": "ENTFB"
+    },
+    {
+      "StationOrigin": "ENTFB",
+      "Note": "OBS TORQUEADEIRA",
+      "StationDest": "TORQ"
+    }
+  ],
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": null,
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2023-06-16 06:15:20.660 -03:00  ERR]  ConfirmPieceEntry -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22003,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001"
+}. Tubo não pertence a aplicação informada.
+[2023-06-16 06:15:20.687 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2023-06-16 06:15:20.693 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API) in 472.9249ms
+[2023-06-16 06:15:20.694 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-16 06:15:20.694 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 601 - 400 - application/json;+charset=utf-8 526.1346ms
+[2023-06-16 06:16:22.800 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-16 06:16:23.122 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-16 06:16:23.122 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-16 06:16:23.123 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-16 06:16:23.123 -03:00  INF]  Hosting environment: Development
+[2023-06-16 06:16:23.123 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-16 06:16:24.343 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-16 06:16:24.510 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 167.2406ms
+[2023-06-16 06:16:24.516 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-16 06:16:24.520 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 3.9848ms
+[2023-06-16 06:16:24.906 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-16 06:16:24.960 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 53.8852ms
+[2023-06-16 06:16:25.008 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-16 06:16:25.124 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 115.6966ms
+[2023-06-16 06:16:27.028 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 634
+[2023-06-16 06:16:27.922 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-16 06:16:27.941 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-16 06:16:30.731 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 022003",
+  "OrderName": null,
+  "Plant": "F",
+  "ProductType": "C",
+  "Thread": "CASIN",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": false,
+  "askForConfirmationMTE": false,
+  "Inspections": [],
+  "Accessories": null,
+  "Notes": [
+    {
+      "StationOrigin": "ENTFB",
+      "Note": "OBS ENTRADA",
+      "StationDest": "ENTFB"
+    },
+    {
+      "StationOrigin": "ENTFB",
+      "Note": "OBS TORQUEADEIRA",
+      "StationDest": "TORQ"
+    }
+  ],
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": null,
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2023-06-16 06:17:18.038 -03:00  ERR]  ConfirmPieceEntry -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22003,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001"
+}. Tubo não pertence a aplicação informada.
+[2023-06-16 06:17:38.421 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2023-06-16 06:17:38.469 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API) in 70515.0656ms
+[2023-06-16 06:17:38.470 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-16 06:17:38.470 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 634 - 400 - application/json;+charset=utf-8 71442.0716ms
+[2023-06-16 06:18:07.519 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 632
+[2023-06-16 06:18:07.523 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-16 06:18:07.524 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-16 06:18:09.567 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 022003",
+  "OrderName": "49901 02 001",
+  "Plant": "F",
+  "ProductType": "C",
+  "Thread": "CASIN",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": false,
+  "askForConfirmationMTE": false,
+  "Inspections": [],
+  "Accessories": null,
+  "Notes": [
+    {
+      "StationOrigin": "ENTFB",
+      "Note": "OBS ENTRADA",
+      "StationDest": "ENTFB"
+    },
+    {
+      "StationOrigin": "ENTFB",
+      "Note": "OBS TORQUEADEIRA",
+      "StationDest": "TORQ"
+    }
+  ],
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": null,
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2023-06-16 06:18:17.481 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22003,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-06-16 06:18:17.506 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-16 06:18:17.559 -03:00  INF]  CheckNewInput -> PR_VERIFICA_NOVA_ENTRADA: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22003,
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 0.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-16 06:18:17.611 -03:00  INF]  CheckTrackingMTE -> PR_VERIFICA_PASSAGEM_COM_MTE: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22003,
+  "p_ret_cod": 0.0,
+  "p_ret_msg": null
+}. 
+[2023-06-16 06:18:18.148 -03:00  ERR]  ConsistUDT -> PR_CONSISTIR_UDT_BENEF_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_potr_cd": "ENTFB",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22003,
+  "p_tubo_qt_kg": null,
+  "p_tubo_qt_mm_co": null,
+  "p_tipo_acao": "VALIDAR",
+  "p_resposta_operador": 0.0,
+  "p_matricula_contorno": -1.0,
+  "p_senha_contorno": "",
+  "p_matricula_contorno_dimens": -1.0,
+  "p_senha_contorno_dimens": null,
+  "p_udt_dt_aa_principal": null,
+  "p_udt_cd_fa_principal": null,
+  "p_udt_nr_se_principal": null,
+  "p_erro_dimensional": null,
+  "p_ret_cod": 2.0,
+  "p_ret_msg": "Deseja realizar o retorno da UDT para este posto?",
+  "p_question": 0.0,
+  "p_numero_resposta": null
+}. Deseja realizar o retorno da UDT para este posto?
+[2023-06-16 06:18:38.254 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2023-06-16 06:18:38.266 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API) in 30741.4213ms
+[2023-06-16 06:18:38.266 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-16 06:18:38.269 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 632 - 400 - application/json;+charset=utf-8 30750.1412ms
+[2023-06-16 06:18:58.090 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 632
+[2023-06-16 06:18:58.090 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-16 06:18:58.091 -03:00  INF]  Route matched with {action = "PieceEntry", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceEntry(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-16 06:19:00.433 -03:00  INF]  PieceEntry: {
+  "PieceNumber": "23 T 022003",
+  "OrderName": "49901 02 001",
+  "Plant": "F",
+  "ProductType": "C",
+  "Thread": "CASIN",
+  "Station": "ENTFB",
+  "Courtyard": null,
+  "Court": null,
+  "Part": null,
+  "ConfirmNewInput": false,
+  "AskForConfirmation": false,
+  "AskForConfirmationReturn": false,
+  "askForConfirmationMTE": false,
+  "Inspections": [],
+  "Accessories": null,
+  "Notes": [
+    {
+      "StationOrigin": "ENTFB",
+      "Note": "OBS ENTRADA",
+      "StationDest": "ENTFB"
+    },
+    {
+      "StationOrigin": "ENTFB",
+      "Note": "OBS TORQUEADEIRA",
+      "StationDest": "TORQ"
+    }
+  ],
+  "RegisterMTEData": null,
+  "RegisterPulmaoData": null,
+  "AskConfirmTransfAplic": false,
+  "AskConfirmTransfTuboXAplic": false,
+  "AskForConfirmationPulmaoD": false,
+  "AskForConfirmationPulmaoG": false
+}. 
+[2023-06-16 06:19:21.269 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22003,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-06-16 06:19:24.103 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-16 06:21:06.285 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2023-06-16 06:21:06.285 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API) in 128194.4654ms
+[2023-06-16 06:21:06.288 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceEntry (Tenaris.Confab.Dopeless.API)'
+[2023-06-16 06:21:06.290 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceEntry application/json 632 - 200 - application/json;+charset=utf-8 128199.0104ms
+[2023-06-16 06:22:37.106 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 191
+[2023-06-16 06:22:37.107 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2023-06-16 06:22:37.109 -03:00  INF]  Route matched with {action = "PieceReaded", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceReaded(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-16 06:22:53.643 -03:00  ERR]  ConfirmPieceEntry -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 21662,
+  "p_apli_nr_obra": "49874",
+  "p_apli_nr_linha": "45",
+  "p_apli_ct_entre": "001"
+}. Tubo não pertence a aplicação informada.
+[2023-06-16 06:23:01.456 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2023-06-16 06:23:01.487 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API) in 24377.7486ms
+[2023-06-16 06:23:01.487 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2023-06-16 06:23:01.487 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 191 - 400 - application/json;+charset=utf-8 24381.4795ms
+[2023-06-16 06:23:04.485 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 226
+[2023-06-16 06:23:04.485 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2023-06-16 06:23:04.486 -03:00  INF]  Route matched with {action = "PieceReaded", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceReaded(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-16 06:23:17.175 -03:00  ERR]  ConfirmPieceEntry -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 21662,
+  "p_apli_nr_obra": "49874",
+  "p_apli_nr_linha": "45",
+  "p_apli_ct_entre": "001"
+}. Tubo não pertence a aplicação informada.
+[2023-06-16 06:23:27.648 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2023-06-16 06:23:32.689 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API) in 28203.7377ms
+[2023-06-16 06:23:32.689 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2023-06-16 06:23:32.690 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 226 - 400 - application/json;+charset=utf-8 28204.9562ms
+[2023-06-16 06:23:37.363 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 226
+[2023-06-16 06:23:37.364 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2023-06-16 06:23:37.365 -03:00  INF]  Route matched with {action = "PieceReaded", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceReaded(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-16 06:23:51.422 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22003,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-06-16 06:23:53.406 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-16 06:23:55.044 -03:00  ERR]  RegisterMTE -> PR_EXISTE_PULMAO: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22003,
+  "p_tipo": "DEF",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "UDT está registrada em um pulmão com pendência de defeito de inspeção. Deseja realizar a passagem no posto?"
+}. UDT está registrada em um pulmão com pendência de defeito de inspeção. Deseja realizar a passagem no posto?. Deseja continuar ?
+[2023-06-16 06:24:48.973 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-16 06:24:49.298 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-16 06:24:49.298 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-16 06:24:49.299 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-16 06:24:49.300 -03:00  INF]  Hosting environment: Development
+[2023-06-16 06:24:49.300 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-16 06:24:50.330 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-16 06:24:50.511 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 181.9911ms
+[2023-06-16 06:24:50.513 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-16 06:24:50.518 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 4.8478ms
+[2023-06-16 06:24:50.911 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-16 06:24:50.953 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 41.4199ms
+[2023-06-16 06:24:51.016 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-16 06:24:51.139 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 122.8419ms
+[2023-06-16 06:24:57.928 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 226
+[2023-06-16 06:24:58.226 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2023-06-16 06:24:58.242 -03:00  INF]  Route matched with {action = "PieceReaded", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceReaded(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-16 06:25:14.464 -03:00  INF]  GetApplication -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 22003,
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001"
+}. 
+[2023-06-16 06:25:15.190 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49901",
+  "p_apli_nr_linha": "02",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-16 06:25:29.214 -03:00  INF]  GetNotes -> PR_RETORNA_OBS_UDT_DESTINO: {
+  "P_EMPR_CD": "COIN",
+  "P_FABR_CD": "F",
+  "P_CADA_CD_TP_FABRICA": "C",
+  "P_TIPR_CD": "CASIN",
+  "P_CADA_CD_SUPERFICIE": "N",
+  "P_POTR_CD": "ENTFB",
+  "P_TUBO_DT_AA": 23,
+  "P_TUBO_CD_FA": "T",
+  "P_TUBO_NR_SE": 22003,
+  "CursorResult": [
+    {
+      "OBSU_DT": "2023-06-16T06:20:18",
+      "ORIGEM": "ENTRADA  FÁBRICA / ENTRANCE FACTORY",
+      "OBSU_OBSERVACAO": "OBS ENTRADA",
+      "POTR_NM": "ENTRADA  FÁBRICA / ENTRANCE FACTORY"
+    }
+  ]
+}. 
+[2023-06-16 06:25:36.369 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2023-06-16 06:25:36.422 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API) in 38172.1047ms
+[2023-06-16 06:25:36.423 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2023-06-16 06:25:36.424 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 226 - 200 - application/json;+charset=utf-8 38496.0721ms

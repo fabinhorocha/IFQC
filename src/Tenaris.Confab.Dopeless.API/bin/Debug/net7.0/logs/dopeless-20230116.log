@@ -1,0 +1,55 @@
+[2023-01-16 22:02:58.858 -03:00  INF]  User profile is available. Using 'C:\Users\fabin\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-01-16 22:02:59.435 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-01-16 22:02:59.441 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-01-16 22:02:59.441 -03:00  INF]  Hosting environment: Production
+[2023-01-16 22:02:59.441 -03:00  INF]  Content root path: C:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API\bin\Debug\net7.0
+[2023-01-16 22:03:40.974 -03:00  INF]  Request starting HTTP/1.1 POST http://localhost:5000/v1/login application/json 83
+[2023-01-16 22:03:41.000 -03:00  WRN]  Failed to determine the https port for redirect.
+[2023-01-16 22:03:41.173 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-01-16 22:03:41.255 -03:00  INF]  Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] Login(Tenaris.Confab.Dopeless.Domain.User) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2023-01-16 22:03:41.475 -03:00  INF]  Teste
+[2023-01-16 22:03:41.482 -03:00  WRN]  Teste
+[2023-01-16 22:03:41.872 -03:00  INF]  Executing ObjectResult, writing value of type '<>f__AnonymousType1`2[[Tenaris.Confab.Dopeless.Domain.User, Tenaris.Confab.Dopeless.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.String, System.Private.CoreLib, Version=7.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[2023-01-16 22:03:41.924 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API) in 660.0441ms
+[2023-01-16 22:03:41.927 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-01-16 22:03:41.930 -03:00  INF]  Request finished HTTP/1.1 POST http://localhost:5000/v1/login application/json 83 - 200 - application/json;+charset=utf-8 963.4607ms
+[2023-01-16 22:05:15.146 -03:00  INF]  Request starting HTTP/1.1 GET http://localhost:5000/WeatherForecast - -
+[2023-01-16 22:05:15.299 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.WeatherForecastController.Get (Tenaris.Confab.Dopeless.API)'
+[2023-01-16 22:05:15.311 -03:00  INF]  Route matched with {action = "Get", controller = "WeatherForecast"}. Executing controller action with signature System.Collections.Generic.IEnumerable`1[Tenaris.Confab.Dopeless.API.WeatherForecast] Get() on controller Tenaris.Confab.Dopeless.API.Controllers.WeatherForecastController (Tenaris.Confab.Dopeless.API).
+[2023-01-16 22:05:15.317 -03:00  INF]  Executing ObjectResult, writing value of type 'Tenaris.Confab.Dopeless.API.WeatherForecast[]'.
+[2023-01-16 22:05:15.357 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.WeatherForecastController.Get (Tenaris.Confab.Dopeless.API) in 46.1163ms
+[2023-01-16 22:05:15.358 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.WeatherForecastController.Get (Tenaris.Confab.Dopeless.API)'
+[2023-01-16 22:05:15.358 -03:00  INF]  Request finished HTTP/1.1 GET http://localhost:5000/WeatherForecast - - - 200 - application/json;+charset=utf-8 212.6408ms
+[2023-01-16 22:05:32.427 -03:00  INF]  Request starting HTTP/1.1 POST http://localhost:5000/v1/loginSRQ application/json 88
+[2023-01-16 22:05:32.439 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.LoginSRQ (Tenaris.Confab.Dopeless.API)'
+[2023-01-16 22:05:32.441 -03:00  INF]  Route matched with {action = "LoginSRQ", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] LoginSRQ(Tenaris.Confab.Dopeless.Domain.User) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2023-01-16 22:05:47.909 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.LoginSRQ (Tenaris.Confab.Dopeless.API) in 15467.4791ms
+[2023-01-16 22:05:47.911 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.LoginSRQ (Tenaris.Confab.Dopeless.API)'
+[2023-01-16 22:05:47.951 -03:00  ERR]  Connection id "0HMNO4QM3A470", Request id "0HMNO4QM3A470:00000003": An unhandled exception was thrown by the application.
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): A solicitação de conexão sofreu timeout
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at Tenaris.Confab.Core.SRQ.AuthenticationRepository.PR_GRAVAR_USUARIO_LOGADO_SRQ(String UserCode, Single& ErrorCode, String& ErrorMessage) in C:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\AuthenticationRepository.cs:line 109
+   at Tenaris.Confab.Core.SRQ.AuthenticationRepository.VALIDA_LOGIN(VerificarLoginSRQModel model) in C:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\AuthenticationRepository.cs:line 59
+   at Tenaris.Confab.Dopeless.Services.UserService.LoginSRQ(User user) in C:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.Services\UserService.cs:line 34
+   at Tenaris.Confab.Dopeless.API.Controllers.LoginController.LoginSRQ(User model) in C:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API\Controllers\LoginController.cs:line 51
+   at lambda_method5(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|6_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.ProcessRequests[TContext](IHttpApplication`1 application)
+[2023-01-16 22:05:47.955 -03:00  INF]  Request finished HTTP/1.1 POST http://localhost:5000/v1/loginSRQ application/json 88 - 500 0 - 15527.3622ms

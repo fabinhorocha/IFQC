@@ -1,0 +1,15 @@
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\bin\Release\net7.0\Tenaris.Confab.Core.SRQ.deps.json
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\bin\Release\net7.0\Tenaris.Confab.Core.SRQ.dll
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\bin\Release\net7.0\Tenaris.Confab.Core.SRQ.pdb
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\obj\Release\net7.0\Tenaris.Confab.Core.SRQ.csproj.AssemblyReference.cache
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\obj\Release\net7.0\Tenaris.Confab.Core.SRQ.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\obj\Release\net7.0\Tenaris.Confab.Core.SRQ.AssemblyInfoInputs.cache
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\obj\Release\net7.0\Tenaris.Confab.Core.SRQ.AssemblyInfo.cs
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\obj\Release\net7.0\Tenaris.Confab.Core.SRQ.csproj.CoreCompileInputs.cache
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\obj\Release\net7.0\Tenaris.Confab.Core.SRQ.dll
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\obj\Release\net7.0\refint\Tenaris.Confab.Core.SRQ.dll
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\obj\Release\net7.0\Tenaris.Confab.Core.SRQ.pdb
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\obj\Release\net7.0\ref\Tenaris.Confab.Core.SRQ.dll
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\bin\Release\net7.0\Tenaris.Confab.Core.Log.dll
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\bin\Release\net7.0\Tenaris.Confab.Core.Log.pdb
+D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\obj\Release\net7.0\Tenaris.Confab.Core.SRQ.csproj.CopyComplete

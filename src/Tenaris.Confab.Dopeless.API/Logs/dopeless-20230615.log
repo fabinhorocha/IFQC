@@ -1,0 +1,381 @@
+[2023-06-15 08:38:02.237 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-15 08:38:02.672 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-15 08:38:02.672 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-15 08:38:02.673 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-15 08:38:02.674 -03:00  INF]  Hosting environment: Development
+[2023-06-15 08:38:02.674 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-15 08:38:04.993 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-15 08:38:05.522 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 528.3175ms
+[2023-06-15 08:38:05.525 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-15 08:38:05.531 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 6.4113ms
+[2023-06-15 08:38:05.915 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-15 08:38:06.027 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 111.4273ms
+[2023-06-15 08:38:06.080 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-15 08:38:06.091 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/favicon-32x32.png - -
+[2023-06-15 08:38:06.106 -03:00  INF]  The file /favicon-32x32.png was not modified
+[2023-06-15 08:38:06.108 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/favicon-32x32.png - - - 304 - image/png 16.6093ms
+[2023-06-15 08:38:06.170 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 90.6637ms
+[2023-06-15 08:38:29.006 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/login application/json 66
+[2023-06-15 08:38:29.605 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-06-15 08:38:29.620 -03:00  INF]  Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO] Login(Tenaris.Confab.Dopeless.Application.DTO.RequestUserDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2023-06-15 08:38:30.742 -03:00  INF]  Valida_Login: {
+  "Cod": 20000.0,
+  "Msg": "Gravação realizada com sucesso !"
+}. 
+[2023-06-15 08:38:30.982 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO'.
+[2023-06-15 08:38:30.996 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API) in 1372.5486ms
+[2023-06-15 08:38:30.997 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-06-15 08:38:30.997 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/login application/json 66 - 200 - application/json;+charset=utf-8 1990.5388ms
+[2023-06-15 08:38:38.177 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 191
+[2023-06-15 08:38:38.224 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2023-06-15 08:38:38.225 -03:00  INF]  Route matched with {action = "PieceReaded", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceReaded(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-15 08:38:55.688 -03:00  ERR]  ConfirmPieceEntry -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 21662,
+  "p_apli_nr_obra": "49874",
+  "p_apli_nr_linha": "45",
+  "p_apli_ct_entre": "001"
+}. Tubo não pertence a aplicação informada.
+[2023-06-15 08:38:59.689 -03:00  INF]  Executing BadRequestObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO'.
+[2023-06-15 08:38:59.730 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API) in 21504.4087ms
+[2023-06-15 08:38:59.730 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2023-06-15 08:38:59.731 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 191 - 400 - application/json;+charset=utf-8 21553.3039ms
+[2023-06-15 08:39:25.764 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/inout/PieceReaded application/json 290
+[2023-06-15 08:39:25.767 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.InOutController.PieceReaded (Tenaris.Confab.Dopeless.API)'
+[2023-06-15 08:39:25.767 -03:00  INF]  Route matched with {action = "PieceReaded", controller = "InOut"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponsePieceDTO] PieceReaded(Tenaris.Confab.Dopeless.Application.DTO.RequestPieceDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.InOutController (Tenaris.Confab.Dopeless.API).
+[2023-06-15 08:39:39.741 -03:00  ERR]  ConfirmPieceEntry -> PR_RECUPERAR_APLICXTUBO: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 21662,
+  "p_apli_nr_obra": "49874",
+  "p_apli_nr_linha": "45",
+  "p_apli_ct_entre": "001"
+}. Tubo não pertence a aplicação informada.
+[2023-06-15 08:39:51.483 -03:00  INF]  CheckRouteFactory -> PR_VERIFICAR_ROTA_FABRICA_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_cada_cd_tp_fabrica": "C",
+  "p_tipr_cd": "CASIN",
+  "p_cada_cd_superficie": "N",
+  "p_apli_nr_obra": "49874",
+  "p_apli_nr_linha": "45",
+  "p_apli_ct_entre": "001",
+  "p_potr_cd": "ENTFB",
+  "p_ret_cod": 1.0,
+  "p_ret_msg": "OK"
+}. 
+[2023-06-15 08:39:53.204 -03:00  ERR]  RegisterPulmao: {
+  "p_tubo_dt_aa": 23,
+  "p_tubo_cd_fa": "T",
+  "p_tubo_nr_se": 21662,
+  "p_apli_nr_obra": "49874",
+  "p_apli_nr_linha": "45",
+  "p_apli_ct_entre": "001"
+}
+Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-20001: ERRO NA PROCEDURE PKG_CONTROLAR_TUBOS_PULMAO_SRQ.PR_APROVAR_TUBO_PULMAO, contacte o suporte! ORA-01403: dados não encontrados
+ORA-06512: em "SRQF1.PKG_CONTROLAR_TUBOS_PULMAO_SRQ", line 2163
+ORA-06512: em line 1
+   at OracleInternal.ServiceObjects.OracleConnectionImpl.VerifyExecution(Int32& cursorId, Boolean bThrowArrayBindRelatedErrors, SqlStatementType sqlStatementType, Int32 arrayBindCount, OracleException& exceptionForArrayBindDML, Boolean& hasMoreRowsInDB, Boolean bFirstIterationDone)
+   at OracleInternal.ServiceObjects.OracleCommandImpl.ExecuteNonQuery(String commandText, OracleParameterCollection paramColl, CommandType commandType, OracleConnectionImpl connectionImpl, Int32 longFetchSize, Int64 clientInitialLOBFS, OracleDependencyImpl orclDependencyImpl, Int64[]& scnFromExecution, OracleParameterCollection& bindByPositionParamColl, Boolean& bBindParamPresent, OracleException& exceptionForArrayBindDML, OracleConnection connection, Boolean isFromEF)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.BaseRepository.GenericProcExecutator(OracleConnection dbConn, String procname, BaseModel model, Boolean withCursor) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\BaseRepository.cs:line 190
+   at Tenaris.Confab.Core.SRQ.Infrastrucuture.Data.Repositorys.SRQF1_ControlarTubosPulmaoRepository.PR_APROVAR_TUBO_PULMAO(AprovarTuboPulmaoModel model, OracleConnection dbConn) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Infrastrucuture\Data\Repositories\SRQF1_ControlarTubosPulmaoRepository.cs:line 37
+   at Tenaris.Confab.Core.SRQ.Domain.Services.SRQF1_BeneficiamentosService.CheckPulmao(String pPlant, RecuperarAplicXTuboModel application, OracleConnection dbConn, Boolean& askConfirmPulmaoD, Boolean& askConfirmPulmaoG, Error& errorMessage) in D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Core.SRQ\Domain\Services\SRQF1_BeneficiamentosService.cs:line 1463
+[2023-06-15 08:39:59.659 -03:00  ERR]  GetPIE -> PR_BUSCAR_DOC_PIE_SRQ: {
+  "p_empr_cd": "COIN",
+  "p_fabr_cd": "F",
+  "p_tipr_cd": "CASIN",
+  "p_lopr_cd": "",
+  "p_apli_nr_obra": "49874",
+  "p_apli_nr_linha": "45",
+  "p_apli_ct_entre": "001",
+  "p_opcao_ret": 0.0,
+  "CursorResult": []
+}. Ocorreu um erro ao tentar buscar o PIE no SRQ.
+[2023-06-15 08:40:18.584 -03:00  INF]  GetNotes -> PR_RETORNA_OBS_UDT_DESTINO: {
+  "P_EMPR_CD": "COIN",
+  "P_FABR_CD": "F",
+  "P_CADA_CD_TP_FABRICA": "C",
+  "P_TIPR_CD": "CASIN",
+  "P_CADA_CD_SUPERFICIE": "N",
+  "P_POTR_CD": "ENTFB",
+  "P_TUBO_DT_AA": 23,
+  "P_TUBO_CD_FA": "T",
+  "P_TUBO_NR_SE": 21662,
+  "CursorResult": []
+}. 
+[2023-06-15 21:25:54.689 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-15 21:25:55.049 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-15 21:25:55.049 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-15 21:25:55.050 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-15 21:25:55.050 -03:00  INF]  Hosting environment: Development
+[2023-06-15 21:25:55.050 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-15 21:26:02.591 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-15 21:26:02.848 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 259.4914ms
+[2023-06-15 21:26:02.850 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-15 21:26:02.855 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 5.1893ms
+[2023-06-15 21:26:03.506 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-15 21:26:03.643 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 135.6046ms
+[2023-06-15 21:26:03.825 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-15 21:26:04.078 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 253.0374ms
+[2023-06-15 21:29:28.677 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/order/GetRoute/F/C/CASIN/orderNumber?pieceNumber=49901%2002%20001 - -
+[2023-06-15 21:29:29.162 -03:00  INF]  Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+[2023-06-15 21:29:29.167 -03:00  INF]  AuthenticationScheme: Bearer was challenged.
+[2023-06-15 21:29:29.168 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/order/GetRoute/F/C/CASIN/orderNumber?pieceNumber=49901%2002%20001 - - - 401 0 - 490.5156ms
+[2023-06-15 21:32:02.520 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-15 21:32:02.971 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-15 21:32:02.971 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-15 21:32:02.973 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-15 21:32:02.973 -03:00  INF]  Hosting environment: Development
+[2023-06-15 21:32:02.973 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-15 21:32:03.833 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-15 21:32:04.008 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 175.3893ms
+[2023-06-15 21:32:04.009 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-15 21:32:04.014 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 4.2105ms
+[2023-06-15 21:32:30.613 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-15 21:32:31.025 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-15 21:32:31.026 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-15 21:32:31.027 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-15 21:32:31.027 -03:00  INF]  Hosting environment: Development
+[2023-06-15 21:32:31.027 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-15 21:32:32.332 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-15 21:33:09.872 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-15 21:33:10.202 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-15 21:33:10.202 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-15 21:33:10.207 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-15 21:33:10.208 -03:00  INF]  Hosting environment: Development
+[2023-06-15 21:33:10.208 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-15 21:33:11.387 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-15 21:33:11.574 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 187.9895ms
+[2023-06-15 21:33:11.584 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-15 21:33:11.589 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 4.8335ms
+[2023-06-15 21:33:12.054 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-15 21:33:12.082 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 28.8695ms
+[2023-06-15 21:33:12.142 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-15 21:33:12.254 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 111.5460ms
+[2023-06-15 21:33:51.148 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/order/GetRoute/F/C/CASIN/orderNumber?orderNumber=49901%2002%20001 - -
+[2023-06-15 21:33:51.270 -03:00  INF]  Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+[2023-06-15 21:33:51.274 -03:00  INF]  AuthenticationScheme: Bearer was challenged.
+[2023-06-15 21:33:51.275 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/order/GetRoute/F/C/CASIN/orderNumber?orderNumber=49901%2002%20001 - - - 401 0 - 127.4639ms
+[2023-06-15 21:35:09.369 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRoute//F/C/CASIN/49901 02 001 - -
+[2023-06-15 21:35:09.684 -03:00  INF]  Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo: '15/06/2023 13:38:30', Current time: '16/06/2023 00:35:09'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateTokenPayload(JwtSecurityToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateJWS(String token, TokenValidationParameters validationParameters, BaseConfiguration currentConfiguration, SecurityToken& signatureValidatedToken, ExceptionDispatchInfo& exceptionThrown)
+--- End of stack trace from previous location ---
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, JwtSecurityToken outerToken, TokenValidationParameters validationParameters, SecurityToken& signatureValidatedToken)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+[2023-06-15 21:35:09.724 -03:00  INF]  Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo: '15/06/2023 13:38:30', Current time: '16/06/2023 00:35:09'.
+[2023-06-15 21:35:09.733 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetRoute//F/C/CASIN/49901 02 001 - - - 404 0 - 363.6890ms
+[2023-06-15 21:35:30.884 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-15 21:35:31.354 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-15 21:35:31.355 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-15 21:35:31.360 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-15 21:35:31.361 -03:00  INF]  Hosting environment: Development
+[2023-06-15 21:35:31.361 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-15 21:35:32.354 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-15 21:35:32.523 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 170.0595ms
+[2023-06-15 21:35:32.525 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-15 21:35:32.531 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 6.0486ms
+[2023-06-15 21:35:32.952 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-15 21:35:32.984 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 31.3495ms
+[2023-06-15 21:35:33.045 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-15 21:35:33.147 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 101.3996ms
+[2023-06-15 21:35:34.714 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRoute//F/C/CASIN/49901 02 001 - -
+[2023-06-15 21:35:34.919 -03:00  INF]  Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo: '15/06/2023 13:38:30', Current time: '16/06/2023 00:35:34'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateTokenPayload(JwtSecurityToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateJWS(String token, TokenValidationParameters validationParameters, BaseConfiguration currentConfiguration, SecurityToken& signatureValidatedToken, ExceptionDispatchInfo& exceptionThrown)
+--- End of stack trace from previous location ---
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, JwtSecurityToken outerToken, TokenValidationParameters validationParameters, SecurityToken& signatureValidatedToken)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+[2023-06-15 21:35:34.946 -03:00  INF]  Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo: '15/06/2023 13:38:30', Current time: '16/06/2023 00:35:34'.
+[2023-06-15 21:35:34.953 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetRoute//F/C/CASIN/49901 02 001 - - - 404 0 - 238.9794ms
+[2023-06-15 21:35:52.311 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRoute//F/C/CASIN/49901 02 001 - -
+[2023-06-15 21:35:52.315 -03:00  INF]  Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo: '15/06/2023 13:38:30', Current time: '16/06/2023 00:35:52'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateTokenPayload(JwtSecurityToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateJWS(String token, TokenValidationParameters validationParameters, BaseConfiguration currentConfiguration, SecurityToken& signatureValidatedToken, ExceptionDispatchInfo& exceptionThrown)
+--- End of stack trace from previous location ---
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, JwtSecurityToken outerToken, TokenValidationParameters validationParameters, SecurityToken& signatureValidatedToken)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+[2023-06-15 21:35:52.315 -03:00  INF]  Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo: '15/06/2023 13:38:30', Current time: '16/06/2023 00:35:52'.
+[2023-06-15 21:35:52.316 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetRoute//F/C/CASIN/49901 02 001 - - - 404 0 - 4.7248ms
+[2023-06-15 21:36:02.091 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRoute/F/C/CASIN/49901 02 001 - -
+[2023-06-15 21:36:02.092 -03:00  INF]  Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo: '15/06/2023 13:38:30', Current time: '16/06/2023 00:36:02'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateTokenPayload(JwtSecurityToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateJWS(String token, TokenValidationParameters validationParameters, BaseConfiguration currentConfiguration, SecurityToken& signatureValidatedToken, ExceptionDispatchInfo& exceptionThrown)
+--- End of stack trace from previous location ---
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, JwtSecurityToken outerToken, TokenValidationParameters validationParameters, SecurityToken& signatureValidatedToken)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+[2023-06-15 21:36:02.093 -03:00  INF]  Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo: '15/06/2023 13:38:30', Current time: '16/06/2023 00:36:02'.
+[2023-06-15 21:36:02.099 -03:00  INF]  Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+[2023-06-15 21:36:02.104 -03:00  INF]  AuthenticationScheme: Bearer was challenged.
+[2023-06-15 21:36:02.104 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetRoute/F/C/CASIN/49901 02 001 - - - 401 0 - 13.4077ms
+[2023-06-15 21:36:06.354 -03:00  INF]  Request starting HTTP/1.1 POST https://localhost:5001/login application/json 66
+[2023-06-15 21:36:06.357 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-06-15 21:36:06.371 -03:00  INF]  Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO] Login(Tenaris.Confab.Dopeless.Application.DTO.RequestUserDTO) on controller Tenaris.Confab.Dopeless.API.Controllers.LoginController (Tenaris.Confab.Dopeless.API).
+[2023-06-15 21:36:07.426 -03:00  INF]  Valida_Login: {
+  "Cod": 20000.0,
+  "Msg": "Gravação realizada com sucesso !"
+}. 
+[2023-06-15 21:36:07.480 -03:00  INF]  Executing OkObjectResult, writing value of type 'Tenaris.Confab.Dopeless.Application.DTO.ResponseUserDTO'.
+[2023-06-15 21:36:07.492 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API) in 1117.8995ms
+[2023-06-15 21:36:07.493 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.LoginController.Login (Tenaris.Confab.Dopeless.API)'
+[2023-06-15 21:36:07.493 -03:00  INF]  Request finished HTTP/1.1 POST https://localhost:5001/login application/json 66 - 200 - application/json;+charset=utf-8 1139.3950ms
+[2023-06-15 21:36:11.608 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRoute/F/C/CASIN/49901 02 001 - -
+[2023-06-15 21:36:11.623 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRoute (Tenaris.Confab.Dopeless.API)'
+[2023-06-15 21:36:11.627 -03:00  INF]  Route matched with {action = "GetRoute", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.GenericDTO] GetRoute(System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-06-15 21:36:21.324 -03:00  INF]  GetRoute -> PR_EXIBIR_ROTA_APLICACAO: {
+  "P_EMPR_CD": "COIN",
+  "P_FABR_CD": "F",
+  "P_CADA_CD_TP_FABRICA": "C",
+  "P_TIPR_CD": "CASIN",
+  "P_CADA_CD_SUPERFICIE": "N",
+  "P_APLI_NR_OBRA": "49901",
+  "P_APLI_NR_LINHA": "001",
+  "P_APLI_CT_ENTRE": "02",
+  "P_LOPR_CD": "",
+  "CursorResult": []
+}. 
+[2023-06-15 21:36:29.542 -03:00  INF]  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Tenaris.Confab.Dopeless.Application.DTO.GenericDTO, Tenaris.Confab.Dopeless.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[2023-06-15 21:36:29.543 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRoute (Tenaris.Confab.Dopeless.API) in 17915.704ms
+[2023-06-15 21:36:29.543 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRoute (Tenaris.Confab.Dopeless.API)'
+[2023-06-15 21:36:29.561 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetRoute/F/C/CASIN/49901 02 001 - - - 200 - application/json;+charset=utf-8 17952.7944ms
+[2023-06-15 21:38:46.296 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-15 21:38:46.742 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-15 21:38:46.742 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-15 21:38:46.751 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-15 21:38:46.752 -03:00  INF]  Hosting environment: Development
+[2023-06-15 21:38:46.752 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-15 21:38:47.690 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-15 21:38:47.874 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 183.6287ms
+[2023-06-15 21:38:47.874 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-15 21:38:47.879 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 4.7614ms
+[2023-06-15 21:38:48.351 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-15 21:38:48.388 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 37.1911ms
+[2023-06-15 21:38:48.443 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-15 21:38:48.559 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 115.7200ms
+[2023-06-15 21:38:53.644 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRoute/F/C/CASIN/49901 02 001 - -
+[2023-06-15 21:38:53.974 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRoute (Tenaris.Confab.Dopeless.API)'
+[2023-06-15 21:38:53.994 -03:00  INF]  Route matched with {action = "GetRoute", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.GenericDTO] GetRoute(System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-06-15 21:39:39.732 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-15 21:39:40.037 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-15 21:39:40.037 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-15 21:39:40.039 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-15 21:39:40.039 -03:00  INF]  Hosting environment: Development
+[2023-06-15 21:39:40.039 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-15 21:39:41.186 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-15 21:39:41.354 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 168.9380ms
+[2023-06-15 21:39:41.356 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-15 21:39:41.360 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 3.7292ms
+[2023-06-15 21:39:41.762 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-15 21:39:41.793 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 31.6179ms
+[2023-06-15 21:39:41.859 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-15 21:39:41.966 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 107.0890ms
+[2023-06-15 21:39:43.363 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRoute/F/C/CASIN/49901 02 001 - -
+[2023-06-15 21:39:43.562 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRoute (Tenaris.Confab.Dopeless.API)'
+[2023-06-15 21:39:43.572 -03:00  INF]  Route matched with {action = "GetRoute", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.GenericDTO] GetRoute(System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-06-15 21:40:12.671 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-15 21:40:12.998 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-15 21:40:12.999 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-15 21:40:13.000 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-15 21:40:13.000 -03:00  INF]  Hosting environment: Development
+[2023-06-15 21:40:13.000 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-15 21:40:14.124 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-15 21:40:14.298 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 174.4110ms
+[2023-06-15 21:40:14.299 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-15 21:40:14.303 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 3.9095ms
+[2023-06-15 21:40:14.677 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-15 21:40:14.711 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 33.8356ms
+[2023-06-15 21:40:14.767 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-15 21:40:14.879 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 112.3859ms
+[2023-06-15 21:40:16.411 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRoute/F/C/CASIN/49901 02 001 - -
+[2023-06-15 21:40:16.637 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRoute (Tenaris.Confab.Dopeless.API)'
+[2023-06-15 21:40:16.648 -03:00  INF]  Route matched with {action = "GetRoute", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.GenericDTO] GetRoute(System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-06-15 21:40:53.866 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-15 21:40:54.185 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-15 21:40:54.185 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-15 21:40:54.187 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-15 21:40:54.187 -03:00  INF]  Hosting environment: Development
+[2023-06-15 21:40:54.187 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-15 21:40:55.253 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-15 21:40:55.440 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 187.5882ms
+[2023-06-15 21:40:55.836 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-15 21:40:55.836 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-15 21:40:55.850 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 13.2350ms
+[2023-06-15 21:40:55.874 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 37.7246ms
+[2023-06-15 21:40:55.936 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-15 21:40:56.038 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 101.7031ms
+[2023-06-15 21:40:58.959 -03:00  INF]  Request starting HTTP/1.1 GET https://localhost:5001/order/GetRoute/F/C/CASIN/49901 02 001 - -
+[2023-06-15 21:40:59.169 -03:00  INF]  Executing endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRoute (Tenaris.Confab.Dopeless.API)'
+[2023-06-15 21:40:59.179 -03:00  INF]  Route matched with {action = "GetRoute", controller = "Order"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[Tenaris.Confab.Dopeless.Application.DTO.GenericDTO] GetRoute(System.String, System.String, System.String, System.String) on controller Tenaris.Confab.Dopeless.API.Controllers.OrderController (Tenaris.Confab.Dopeless.API).
+[2023-06-15 21:41:06.504 -03:00  INF]  GetRoute -> PR_EXIBIR_ROTA_APLICACAO: {
+  "P_EMPR_CD": "COIN",
+  "P_FABR_CD": "F",
+  "P_CADA_CD_TP_FABRICA": "C",
+  "P_TIPR_CD": "CASIN",
+  "P_CADA_CD_SUPERFICIE": "N",
+  "P_APLI_NR_OBRA": "49901",
+  "P_APLI_NR_LINHA": "02",
+  "P_APLI_CT_ENTRE": "001",
+  "P_LOPR_CD": "",
+  "CursorResult": [
+    {
+      "ROPO_SEQ_ORDEM": 1,
+      "ROPO_IN_OBRIGATORIO": "S",
+      "POTR_CD": "ENTFB",
+      "POTR_NM": "ENTRADA  FÁBRICA / ENTRANCE FACTORY",
+      "SEL": 0.0
+    },
+    {
+      "ROPO_SEQ_ORDEM": 2,
+      "ROPO_IN_OBRIGATORIO": "S",
+      "POTR_CD": "TORQ",
+      "POTR_NM": "TORQUEADEIRA WETHERFOR",
+      "SEL": 0.0
+    },
+    {
+      "ROPO_SEQ_ORDEM": 3,
+      "ROPO_IN_OBRIGATORIO": "S",
+      "POTR_CD": "SAIFB",
+      "POTR_NM": "SAÍDA FÁBRICA / FACTORY OUTPUT",
+      "SEL": 0.0
+    }
+  ]
+}. 
+[2023-06-15 21:41:08.613 -03:00  INF]  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Tenaris.Confab.Dopeless.Application.DTO.GenericDTO, Tenaris.Confab.Dopeless.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[2023-06-15 21:41:08.632 -03:00  INF]  Executed action Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRoute (Tenaris.Confab.Dopeless.API) in 9447.1281ms
+[2023-06-15 21:41:08.633 -03:00  INF]  Executed endpoint 'Tenaris.Confab.Dopeless.API.Controllers.OrderController.GetRoute (Tenaris.Confab.Dopeless.API)'
+[2023-06-15 21:41:08.634 -03:00  INF]  Request finished HTTP/1.1 GET https://localhost:5001/order/GetRoute/F/C/CASIN/49901 02 001 - - - 200 - application/json;+charset=utf-8 9674.5970ms
+[2023-06-15 21:59:35.784 -03:00  INF]  User profile is available. Using 'C:\Users\fabio\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2023-06-15 21:59:36.243 -03:00  INF]  Now listening on: https://localhost:5001
+[2023-06-15 21:59:36.243 -03:00  INF]  Now listening on: http://localhost:5000
+[2023-06-15 21:59:36.245 -03:00  INF]  Application started. Press Ctrl+C to shut down.
+[2023-06-15 21:59:36.245 -03:00  INF]  Hosting environment: Development
+[2023-06-15 21:59:36.245 -03:00  INF]  Content root path: D:\Users\fabin\Documents\Projetos\Dopeless\Tenaris.Confab.Dopeless.API
+[2023-06-15 21:59:44.504 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+[2023-06-15 21:59:44.809 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 305.4247ms
+[2023-06-15 21:59:44.810 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+[2023-06-15 21:59:44.816 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 12024 application/javascript;+charset=utf-8 5.1964ms
+[2023-06-15 21:59:45.296 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - -
+[2023-06-15 21:59:45.363 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 67.8494ms
+[2023-06-15 21:59:45.465 -03:00  INF]  Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+[2023-06-15 21:59:45.591 -03:00  INF]  Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 126.2646ms
